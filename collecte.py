@@ -47,23 +47,55 @@ DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 
 def bundle_avec_intermediaires():
     """Le site officiel n'envoie pas son certificat intermediaire.
-    On le telecharge depuis l'adresse indiquee dans son propre certificat (AIA),
-    puis on l'ajoute aux autorites de confiance habituelles (certifi).
-    La verification HTTPS reste complete : seules les racines de certifi
-    sont considerees comme sures."""
+    On lit dans son certificat l'adresse officielle de l'autorite emettrice (AIA),
+    on telecharge le ou les intermediaires, puis on les ajoute aux autorites de
+    confiance habituelles (certifi). La verification HTTPS de la requete reste
+    complete : seules les racines de certifi sont considerees comme sures."""
     import ssl
     import certifi
-    from aia import AIASession
+    from cryptography import x509
+    from cryptography.hazmat.primitives.serialization import Encoding
+    from cryptography.x509.oid import AuthorityInformationAccessOID, ExtensionOID
 
-    chaine = list(AIASession().aia_chase("www.casablanca-bourse.com"))
-    intermediaires = chaine[1:-1] if len(chaine) >= 3 else []
+    def url_emetteur(cert):
+        try:
+            aia = cert.extensions.get_extension_for_oid(
+                ExtensionOID.AUTHORITY_INFORMATION_ACCESS).value
+        except x509.ExtensionNotFound:
+            return None
+        for d in aia:
+            if d.access_method == AuthorityInformationAccessOID.CA_ISSUERS:
+                return d.access_location.value
+        return None
+
+    def charger(donnees):
+        try:
+            return x509.load_der_x509_certificate(donnees)
+        except ValueError:
+            return x509.load_pem_x509_certificate(donnees)
+
+    # Certificat public du site (simple lecture, sert seulement a trouver l'AIA)
+    feuille = x509.load_pem_x509_certificate(
+        ssl.get_server_certificate(("www.casablanca-bourse.com", 443)).encode())
+
+    intermediaires = []
+    cert = feuille
+    for _ in range(3):
+        url = url_emetteur(cert)
+        if not url:
+            break
+        cert = charger(requests.get(url, timeout=30).content)
+        if cert.issuer == cert.subject:  # racine auto-signee : jamais ajoutee
+            break
+        intermediaires.append(cert.public_bytes(Encoding.PEM).decode("ascii"))
+
+    if not intermediaires:
+        raise RuntimeError("aucun certificat intermediaire trouve")
     chemin = os.path.join(DATA, "..", "ca_bundle.pem")
     with open(certifi.where(), encoding="ascii") as f:
         racines = f.read()
     with open(chemin, "w", encoding="ascii") as f:
-        f.write(racines)
-        for der in intermediaires:
-            f.write("\n" + ssl.DER_cert_to_PEM_cert(der))
+        f.write(racines + "\n" + "\n".join(intermediaires))
     return chemin
 
 
