@@ -1,0 +1,8 @@
+{
+  "collecte_utc": "2026-12-15T17:15:16+00:00",
+  "source": "https://www.casablanca-bourse.com/api/proxy/fr/api/bourse/dashboard/ticker",
+  "cours": "differes de 15 minutes",
+  "ok": false,
+  "erreur": "HTTPSConnectionPool(host='www.casablanca-bourse.com', port=443): Max retries exceeded with url: /api/proxy/fr/api/bourse/dashboard/ticker?marche=59&class%5B%5D=50 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+  "lignes": 0
+}
