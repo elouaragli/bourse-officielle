@@ -54,7 +54,7 @@ def bundle_avec_intermediaires():
     import ssl
     import certifi
     from cryptography import x509
-    from cryptography.hazmat.primitives.serialization import Encoding
+    from cryptography.hazmat.primitives.serialization import Encoding, pkcs7
     from cryptography.x509.oid import AuthorityInformationAccessOID, ExtensionOID
 
     def url_emetteur(cert):
@@ -68,11 +68,25 @@ def bundle_avec_intermediaires():
                 return d.access_location.value
         return None
 
-    def charger(donnees):
-        try:
-            return x509.load_der_x509_certificate(donnees)
-        except ValueError:
-            return x509.load_pem_x509_certificate(donnees)
+    def charger(url):
+        r = requests.get(url, timeout=30)
+        donnees = r.content
+        essais = [
+            lambda d: [x509.load_der_x509_certificate(d)],
+            lambda d: [x509.load_pem_x509_certificate(d)],
+            lambda d: pkcs7.load_der_pkcs7_certificates(d),
+            lambda d: pkcs7.load_pem_pkcs7_certificates(d),
+        ]
+        for essai in essais:
+            try:
+                certs = essai(donnees)
+                if certs:
+                    return certs
+            except Exception:
+                pass
+        raise RuntimeError(
+            f"certificat illisible depuis {url} (HTTP {r.status_code}, "
+            f"type {r.headers.get('content-type')}, debut {donnees[:40]!r})")
 
     # Certificat public du site (simple lecture, sert seulement a trouver l'AIA)
     feuille = x509.load_pem_x509_certificate(
@@ -84,10 +98,12 @@ def bundle_avec_intermediaires():
         url = url_emetteur(cert)
         if not url:
             break
-        cert = charger(requests.get(url, timeout=30).content)
-        if cert.issuer == cert.subject:  # racine auto-signee : jamais ajoutee
+        trouves = [c for c in charger(url) if c.issuer != c.subject]  # jamais de racine
+        if not trouves:
             break
-        intermediaires.append(cert.public_bytes(Encoding.PEM).decode("ascii"))
+        for c in trouves:
+            intermediaires.append(c.public_bytes(Encoding.PEM).decode("ascii"))
+        cert = trouves[-1]
 
     if not intermediaires:
         raise RuntimeError("aucun certificat intermediaire trouve")
