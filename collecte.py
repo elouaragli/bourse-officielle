@@ -45,14 +45,45 @@ COLONNES = {
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 
 
+def bundle_avec_intermediaires():
+    """Le site officiel n'envoie pas son certificat intermediaire.
+    On le telecharge depuis l'adresse indiquee dans son propre certificat (AIA),
+    puis on l'ajoute aux autorites de confiance habituelles (certifi).
+    La verification HTTPS reste complete : seules les racines de certifi
+    sont considerees comme sures."""
+    import ssl
+    import certifi
+    from aia import AIASession
+
+    chaine = list(AIASession().aia_chase("www.casablanca-bourse.com"))
+    intermediaires = chaine[1:-1] if len(chaine) >= 3 else []
+    chemin = os.path.join(DATA, "..", "ca_bundle.pem")
+    with open(certifi.where(), encoding="ascii") as f:
+        racines = f.read()
+    with open(chemin, "w", encoding="ascii") as f:
+        f.write(racines)
+        for der in intermediaires:
+            f.write("\n" + ssl.DER_cert_to_PEM_cert(der))
+    return chemin
+
+
 def recuperer():
     derniere_erreur = None
+    verifier = True
     for essai in range(3):
         try:
-            r = requests.get(URL, params=PARAMS, headers=HEADERS, timeout=30)
+            r = requests.get(URL, params=PARAMS, headers=HEADERS, timeout=30, verify=verifier)
             if r.status_code == 200:
                 return r.json()["data"]["values"]
             derniere_erreur = f"HTTP {r.status_code}"
+        except requests.exceptions.SSLError as e:
+            derniere_erreur = str(e)
+            if verifier is True:
+                try:
+                    verifier = bundle_avec_intermediaires()
+                    continue
+                except Exception as e2:
+                    derniere_erreur = f"{e} / AIA : {e2}"
         except Exception as e:  # reseau, JSON, structure modifiee
             derniere_erreur = str(e)
         time.sleep(10 * (essai + 1))
