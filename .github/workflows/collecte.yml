@@ -1,0 +1,27 @@
+name: Collecte cours officiels
+
+on:
+  schedule:
+    - cron: "15 17 * * 1-5"   # vers 18h15 heure du Maroc, du lundi au vendredi
+  workflow_dispatch: {}        # bouton "Run workflow" pour lancer un test a la main
+
+permissions:
+  contents: write
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python collecte.py
+      - name: Enregistrer les donnees
+        run: |
+          git config user.name "collecte-bot"
+          git config user.email "collecte-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Cours officiels $(date -u +%Y-%m-%d)" || echo "Rien a enregistrer"
+          git push
