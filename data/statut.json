@@ -1,5 +1,5 @@
 {
-  "collecte_utc": "2026-12-16T08:01:38+00:00",
+  "collecte_utc": "2026-12-16T23:25:43+00:00",
   "source": "https://www.casablanca-bourse.com/api/proxy/fr/api/bourse/dashboard/ticker",
   "cours": "differes de 15 minutes",
   "ok": false,
