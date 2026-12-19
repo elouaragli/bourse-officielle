@@ -1,0 +1,197 @@
+{
+    "symbole": "LPH",
+    "collecte_utc": "2026-12-19T22:36:50+00:00",
+    "source": "wafabourse.com \/api\/proxy\/data\/JNNJ",
+    "graph": {
+        "http": 200,
+        "valide": true,
+        "donnees": [
+            {
+                "Seance": "25\/11\/2026 00:00:00",
+                "Cours": 300,
+                "Volume": 109343283.6500000059604644775390625
+            },
+            {
+                "Seance": "26\/11\/2026 00:00:00",
+                "Cours": 310,
+                "Volume": 27766801.5500000007450580596923828125
+            },
+            {
+                "Seance": "27\/11\/2026 00:00:00",
+                "Cours": 306,
+                "Volume": 14327356.15000000037252902984619140625
+            },
+            {
+                "Seance": "30\/11\/2026 00:00:00",
+                "Cours": 305.19999999999998863131622783839702606201171875,
+                "Volume": 7196681.90000000037252902984619140625
+            },
+            {
+                "Seance": "01\/12\/2026 00:00:00",
+                "Cours": 303.3500000000000227373675443232059478759765625,
+                "Volume": 12974499.25
+            },
+            {
+                "Seance": "02\/12\/2026 00:00:00",
+                "Cours": 304,
+                "Volume": 8215516.15000000037252902984619140625
+            },
+            {
+                "Seance": "03\/12\/2026 00:00:00",
+                "Cours": 310,
+                "Volume": 23897647.9499999992549419403076171875
+            },
+            {
+                "Seance": "04\/12\/2026 00:00:00",
+                "Cours": 320,
+                "Volume": 24336804.8000000007450580596923828125
+            },
+            {
+                "Seance": "07\/12\/2026 00:00:00",
+                "Cours": 320,
+                "Volume": 7134844.84999999962747097015380859375
+            },
+            {
+                "Seance": "08\/12\/2026 00:00:00",
+                "Cours": 320,
+                "Volume": 3382186.8500000000931322574615478515625
+            },
+            {
+                "Seance": "09\/12\/2026 00:00:00",
+                "Cours": 320,
+                "Volume": 9481330.25
+            },
+            {
+                "Seance": "10\/12\/2026 00:00:00",
+                "Cours": 321,
+                "Volume": 3906567.549999999813735485076904296875
+            },
+            {
+                "Seance": "11\/12\/2026 00:00:00",
+                "Cours": 320,
+                "Volume": 14728353.09999999962747097015380859375
+            },
+            {
+                "Seance": "14\/12\/2026 00:00:00",
+                "Cours": 320,
+                "Volume": 6044735.799999999813735485076904296875
+            },
+            {
+                "Seance": "15\/12\/2026 00:00:00",
+                "Cours": 320,
+                "Volume": 15138924
+            },
+            {
+                "Seance": "16\/12\/2026 00:00:00",
+                "Cours": 320,
+                "Volume": 7086756.84999999962747097015380859375
+            },
+            {
+                "Seance": "17\/12\/2026 00:00:00",
+                "Cours": 320,
+                "Volume": 9564782.3000000007450580596923828125
+            },
+            {
+                "Seance": "18\/12\/2026 00:00:00",
+                "Cours": 323,
+                "Volume": 22971748.25
+            }
+        ],
+        "brut": null
+    },
+    "mfs": {
+        "http": 200,
+        "valide": true,
+        "donnees": [
+            []
+        ],
+        "brut": null
+    },
+    "fiche": {
+        "http": 200,
+        "valide": true,
+        "donnees": [
+            {
+                "Symbol": "LPH",
+                "Libelle": "LAPROPHAN S.A",
+                "Ising": "MA0000012882",
+                "Presentation": "Fleuron et pionnier de l'industrie pharmaceutique au Maroc. Fondé en 1949 par le Dr Abderrahim Bennis, le groupe s'est transformé en une multinationale intégrée présente dans plus de 50 pays.",
+                "Logo": "",
+                "Secteur": "Industrie Pharmaceutique",
+                "DateIntroduction": "25\/11\/2026 00:00:00",
+                "NbrTitres": 17315725,
+                "Capitalisation": 5592979175,
+                "SiteInternet": "https:\/\/laprophan.com\/"
+            }
+        ],
+        "brut": null
+    },
+    "actionnaires": {
+        "http": 200,
+        "valide": true,
+        "donnees": [],
+        "brut": null
+    },
+    "infos": {
+        "http": 200,
+        "valide": true,
+        "donnees": [
+            {
+                "Symbol": "LPH",
+                "Libelle": "LAPROPHAN S.A",
+                "Cours": 323,
+                "DateCours": "18\/12\/2026 15:40:15",
+                "Ising": "MA0000012882",
+                "Cotation": "Active",
+                "Phase": "Market Close",
+                "VariationP": 0.939999999999999946709294817992486059665679931640625,
+                "VariationV": "",
+                "PTO": "",
+                "Ouverture": 316.1000000000000227373675443232059478759765625,
+                "VTO": "",
+                "SeuilHaut": 351.94999999999998863131622783839702606201171875,
+                "SeuilBas": 288.05000000000001136868377216160297393798828125,
+                "PlusHaut": 323,
+                "PlusBas": 316,
+                "CMP": 320.31999999999999317878973670303821563720703125,
+                "NbrTitre": 71715,
+                "NbrTransaction": 364,
+                "Volume": 22971748.25,
+                "PourcentageAchat": 29,
+                "PourcentageVente": 70,
+                "CoursVeille": 320,
+                "DateCoursDAnnee": "",
+                "CoursDAnnee": "",
+                "VariationPDAnnee": 0,
+                "VariationVPDAnnee": 0,
+                "PlusHautDAnnee": 323,
+                "PlusBasDAnnee": 300
+            }
+        ],
+        "brut": null
+    },
+    "indicateurs_1an": {
+        "http": 200,
+        "valide": true,
+        "donnees": [
+            {
+                "Symbol": "LPH",
+                "Libelle": "LAPROPHAN S.A",
+                "IdTypeValeur": 1,
+                "CoursDeReferance": 320,
+                "DernierCours": 323,
+                "Ouverture": 305,
+                "DateDernierCours": "18\/12\/2026 00:00:00",
+                "Variation": "",
+                "Volatilite": 1.217799999999999993605115378159098327159881591796875,
+                "QteEchangee": 1053095,
+                "Volume": 327498821.199999988079071044921875,
+                "PlusHaut": 320,
+                "DatePlusHaut": "11\/12\/2026 00:00:00",
+                "DatePlusBas": "25\/11\/2026 00:00:00",
+                "PlusBas": 300
+            }
+        ],
+        "brut": null
+    }
+}
