@@ -1,0 +1,12 @@
+{
+    "collecte_utc": "2026-12-19T20:52:37+00:00",
+    "source": "https://www.casablanca-bourse.com/live-market/actions",
+    "cours": "cours de cloture officiels",
+    "ok": true,
+    "erreur": null,
+    "lignes": 83,
+    "seance_libelle": "Séance clôturée • ... FR",
+    "seance_cloturee": true,
+    "date_source": "heure de la derniere transaction (5074 transactions lues)",
+    "date_seance": "2026-12-18"
+}
