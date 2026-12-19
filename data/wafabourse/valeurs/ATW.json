@@ -1,6 +1,6 @@
 {
     "symbole": "ATW",
-    "collecte_utc": "2026-12-19T22:19:30+00:00",
+    "collecte_utc": "2026-12-19T22:21:10+00:00",
     "source": "wafabourse.com \/api\/proxy\/data\/JNNJ",
     "graph": {
         "http": 200,
