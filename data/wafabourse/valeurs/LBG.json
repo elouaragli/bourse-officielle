@@ -1,0 +1,127 @@
+{
+    "symbole": "LBG",
+    "collecte_utc": "2026-12-19T22:36:35+00:00",
+    "source": "wafabourse.com \/api\/proxy\/data\/JNNJ",
+    "graph": {
+        "http": 200,
+        "valide": true,
+        "donnees": [
+            {
+                "Seance": "15\/12\/2026 00:00:00",
+                "Cours": 5019,
+                "Volume": 22259265
+            },
+            {
+                "Seance": "16\/12\/2026 00:00:00",
+                "Cours": 5019,
+                "Volume": 1663978
+            },
+            {
+                "Seance": "17\/12\/2026 00:00:00",
+                "Cours": 5020,
+                "Volume": 50200
+            },
+            {
+                "Seance": "18\/12\/2026 00:00:00",
+                "Cours": 5020,
+                "Volume": 5762960
+            }
+        ],
+        "brut": null
+    },
+    "mfs": {
+        "http": 200,
+        "valide": true,
+        "donnees": [
+            []
+        ],
+        "brut": null
+    },
+    "fiche": {
+        "http": 200,
+        "valide": true,
+        "donnees": [
+            {
+                "Symbol": "LBG",
+                "Libelle": "LABEL VIE GROUPE",
+                "Ising": "MA0000012908",
+                "Presentation": "Retail Holding est un groupe marocain de distribution et de services fondé en 2005, qui opère dans la franchise et le développement de marques internationales de référence. Présent sur 4 pays, autour d'un portefeuille d'activités diversifié et complémentaire.\r\nRetail Holding va absorber sa filiale cotée LabelVie et entrera à la Bourse de Casablanca le 15 décembre 2026 sous le nom de LabelVie Groupe.",
+                "Logo": "",
+                "Secteur": "Distributeurs",
+                "DateIntroduction": "15\/12\/2026 00:00:00",
+                "NbrTitres": 2225131,
+                "Capitalisation": 11170157620,
+                "SiteInternet": "https:\/\/retailholding.ma\/"
+            }
+        ],
+        "brut": null
+    },
+    "actionnaires": {
+        "http": 200,
+        "valide": true,
+        "donnees": [],
+        "brut": null
+    },
+    "infos": {
+        "http": 200,
+        "valide": true,
+        "donnees": [
+            {
+                "Symbol": "LBG",
+                "Libelle": "LABEL VIE GROUPE",
+                "Cours": 5020,
+                "DateCours": "18\/12\/2026 15:30:39",
+                "Ising": "MA0000012908",
+                "Cotation": "Active",
+                "Phase": "Market Close",
+                "VariationP": 0,
+                "VariationV": "",
+                "PTO": "",
+                "Ouverture": 5020,
+                "VTO": "",
+                "SeuilHaut": 6023,
+                "SeuilBas": 4017,
+                "PlusHaut": 5020,
+                "PlusBas": 5020,
+                "CMP": 5020,
+                "NbrTitre": 1148,
+                "NbrTransaction": 1,
+                "Volume": 5762960,
+                "PourcentageAchat": 1,
+                "PourcentageVente": 98,
+                "CoursVeille": 5020,
+                "DateCoursDAnnee": "",
+                "CoursDAnnee": "",
+                "VariationPDAnnee": 0,
+                "VariationVPDAnnee": 0,
+                "PlusHautDAnnee": 5020,
+                "PlusBasDAnnee": 5019
+            }
+        ],
+        "brut": null
+    },
+    "indicateurs_1an": {
+        "http": 200,
+        "valide": true,
+        "donnees": [
+            {
+                "Symbol": "LBG",
+                "Libelle": "LABEL VIE GROUPE",
+                "IdTypeValeur": 1,
+                "CoursDeReferance": 5020,
+                "DernierCours": 5020,
+                "Ouverture": 5019,
+                "DateDernierCours": "18\/12\/2026 00:00:00",
+                "Variation": "",
+                "Volatilite": 0,
+                "QteEchangee": 5924,
+                "Volume": 29736403,
+                "PlusHaut": 5020,
+                "DatePlusHaut": "18\/12\/2026 00:00:00",
+                "DatePlusBas": "16\/12\/2026 00:00:00",
+                "PlusBas": 5019
+            }
+        ],
+        "brut": null
+    }
+}
