@@ -673,7 +673,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&amp;l='+l:'';j.async=true;j.src=
 
 
 
-
         <!-- Pagination -->
         <div class="ai-pagination" id="ai-pagination"></div>
 
