@@ -1,0 +1,4 @@
+seance,timestamp,symbol,libelle,ouverture,dernierCours,coursReference,plusHaut,plusBas,titresEchanges,volumeEchanges,nbTransactions,capitalisation,variation,emetteur,statut,mode_cotation
+18/12/2026,1797552000000,"LBG  ","LABEL VIE GROUPE",5020,5020,,5020,5020,1148,5762960,8,11170157620,,,,
+17/12/2026,1797465600000,"LBG  ","LABEL VIE GROUPE",5020,5020,,5020,5020,10,50200,1,11170157620,,,,
+16/12/2026,1797379200000,"LBG  ","LABEL VIE GROUPE",5389,5019,,5389,5019,331,1663978,21,11167932489,,,,
