@@ -1,8 +1,10 @@
 # SOCIETE METALLURGIQUE D'IMITER (SMI)
 
-Statut : Lu, à vérifier
+Statut : Vérifié
 
 Lu le 2026-12-21
+
+Vérifié le 2026-12-22
 
 Comptes sociaux uniquement (pas de consolidé publié). Montants en MDH.
 
@@ -28,7 +30,7 @@ Dette nette négative depuis 2023 : -339,6 MDH (2023), -311,8 MDH (2024), -539,8
 
 ## Risques
 
-Mono-produit exposé au cours de l'argent (repli vers 42-43 $/oz mi-décembre 2026 selon une source de marché non officielle) et au taux USD/MAD (résultat financier -13,7 MDH en 2025 sur pertes de change). Baisse des teneurs (152,1 g/t en 2025 contre 164,8 en 2023) et production en retrait en 2026. Exécution des projets Imiter Centre et Igoudrane (horizon 2030) et capex en hausse. Pertes de couverture (-3,74 M$ en 2025, -3,48 M$ en 2024, -14,06 M$ en 2021). Fiscalité : IS porté à 27,5 % ; exercices 2022-2025 non prescrits (RFA 2025 p. 55). Stress hydrique (RFA 2025 p. 35). Dépendance au groupe : trésorerie placée chez Managem (563,7 MDH), frais d'assistance Managem 41,5 MDH, rémunération Al Mada 0,425 % du CA, redevance ONHYM 6 % du bénéfice d'exploitation (36,9 MDH en 2025). Flottant réduit (~14,7 %).
+Mono-produit exposé au cours de l'argent (repli vers 42-43 $/oz mi-décembre 2026 selon une source de marché non officielle) et au taux USD/MAD (résultat financier -13,7 MDH en 2025 sur pertes de change). Baisse des teneurs (152,1 g/t en 2025 contre 164,8 en 2023) et production en retrait en 2026. Exécution des projets Imiter Centre et Igoudrane (horizon 2030) et capex en hausse. Pertes de couverture (-3,74 M$ en 2025, -3,48 M$ en 2024, -14,06 M$ en 2021). Fiscalité : hausse de l'IS (loi de finances 2023), taux passé de 20 % à 27,5 % en 2024 (RFA 2024 p. 39) puis nouvelle hausse en 2025 (charge d'impôt 191,1 MDH pour un résultat avant impôts de 588,2 MDH, soit 32,5 % ; impôt théorique 31,3 % du résultat courant imposable ; RFA 2025 p. 41, 44 et 55) ; exercices 2022-2025 non prescrits (RFA 2025 p. 55). Stress hydrique (RFA 2025 p. 35). Dépendance au groupe : trésorerie placée chez Managem (563,7 MDH), frais d'assistance Managem 41,5 MDH, rémunération Al Mada 0,425 % du CA, redevance ONHYM 6 % du bénéfice d'exploitation (36,9 MDH en 2025). Flottant réduit (~14,7 %).
 
 ## Arguments pour
 
@@ -73,6 +75,7 @@ Les points de vigilance sont donc la dépendance au cours de l'argent et au doll
 - **Incohérence** : Dates de paiement du dividende : la résolution AGO indique un paiement le 1er juillet 2026 (dividende 2025) et le 01/07/2025 (dividende 2024), alors que les avis de la Bourse 075/26 et 092/25 fixent le paiement au 24/07/2026 et au 08/07/2025. Les montants de Dividendes.csv (150, 80, 80, 50 MAD) sont corrects.
 - **Incohérence** : RFS S1 2026 p. 4 : les en-têtes « S1 2025 / S1 2026 » du tableau sont inversés (852 MDH affiché sous S1 2025). Capex S1 2025 indiqué 98 MDH (CP T2 2025) puis 90 MDH (comparatif du CP T2 2026).
 - **Fait marquant** : Dividendes.csv ligne 24 (remarque « suspension probable » pour 2021) : confirmé, aucun dividende au titre de 2021 (perte de -66,5 MDH, CP 2021 et AGO 03/06/2022) ni de 2022 (CP 2022 : « ne pas distribuer » ; report à nouveau 2023 = report 2022 + RN 2022).
+- **Correction (vérification du 2026-12-22)** : Risques : taux d'IS précisé (20 % → 27,5 % en 2024, puis 32,5 % de charge effective en 2025 ; RFA 2024 p. 39, RFA 2025 p. 41, 44, 55). Dividendes ligne 24 : suspension confirmée au titre de 2021 et de 2022 (CP résultats 2021 et 2022).
 - **Fait marquant** : La « trésorerie » de SMI est essentiellement un compte courant placé chez Managem (cash pooling rémunéré à 4,24 % en 2025) : 563,7 MDH fin 2025 sur 539,8 MDH de dette nette négative (RFA 2025 p. 43 et rapport spécial CAC p. 65).
 
 ## Sources

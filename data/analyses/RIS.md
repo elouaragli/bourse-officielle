@@ -1,8 +1,10 @@
 # RISMA (RIS)
 
-Statut : Lu, à vérifier
+Statut : Vérifié
 
 Lu le 2026-12-21
+
+Vérifié le 2026-12-22
 
 ## Activité
 
@@ -27,7 +29,7 @@ Consolidé IFRS. CA : 2020 503,0 MDH ; 2021 524,9 (+4 %) ; 2022 1 036,6 (+97 %) 
 
 ## Dividende
 
-Aucun dividende au titre de 2019 à 2022 (crise Covid puis reconstitution du report à nouveau : perte sociale 2021 de 123,5 MDH et résultat 2022 de 125,2 MDH affectés en report à nouveau, AGO 2022 et 2023). Dividende initié à 6 MAD au titre de 2023 (85,96 MDH, 35 % du RNPG), porté à 7 MAD pour 2024 (100,3 MDH, 55 %) puis à 9 MAD pour 2025 (144,1 MDH sur 16 012 132 actions, jouissance 01/01/2025 des actions nouvelles, 53 % du RNPG 2025 ; 47,8 % sur l'ancien nombre d'actions). Pas de dividende exceptionnel. Avis 091/24, 122/25, 056/26. La société affiche l'ambition d'un « dividende régulier et d'une croissance par addition de nouvelles unités » (CAP 2030, CP S1 2026). Couverture 2025 : résultat social 180,6 MDH et report à nouveau 166,1 MDH, soit 337,7 MDH distribuables (AGO 2026).
+Aucun dividende au titre de 2019 à 2022 (crise Covid puis reconstitution du report à nouveau : perte sociale 2021 de 123,5 MDH et résultat 2022 de 125,2 MDH affectés en report à nouveau, AGO 2022 et 2023). Dividende initié à 6 MAD au titre de 2023 (85,96 MDH, 35 % du RNPG), porté à 7 MAD pour 2024 (100,3 MDH, 55 %) puis à 9 MAD pour 2025 (144,1 MDH sur 16 012 132 actions, jouissance 01/01/2025 des actions nouvelles, 53 % du RNPG 2025 ; 47,8 % sur l'ancien nombre d'actions). Pas de dividende exceptionnel. Avis 091/24, 122/25, 056/26. La société affiche l'ambition d'un « dividende régulier et d'une croissance par addition de nouvelles unités » (CAP 2030, CP S1 2026). Couverture 2025 : résultat social 180,6 MDH, moins 9,0 MDH de dotation à la réserve légale, plus report à nouveau 166,1 MDH, soit 337,7 MDH distribuables, dont 144,1 MDH distribués (convocation AGO 2026 p. 4-5).
 
 ## Solidité financière
 
@@ -59,7 +61,7 @@ Ces investissements (936 MDH en 2025 selon la société) ont fait remonter la de
 
 Le modèle opérationnel change aussi. Le contrat-cadre du 2 avril 2026 convertit 21 hôtels du mandat de gestion Accor à la franchise, et Risma devient exploitant de ses hôtels. La direction annonce une baisse des redevances et un effet positif sur l'EBE, sans chiffrage public. Le projet d'acquisition de l'hôtel Bavaro à Dakhla (85 MDH) a été signé puis abandonné faute de réalisation des conditions suspensives. Le plan CAP 2030 vise 28 hôtels, ce qui suppose de nouvelles acquisitions ou constructions ; les travaux du Sofitel Tanger ont commencé en septembre 2026.
 
-Au premier semestre 2026, le CA est de 863 MDH (+15 % à périmètre comparable), l'EBE de 359 MDH (+22 %) et le RNPG publié de 313 MDH. Ce RNPG comprend 169 MDH de plus-values de cession. Hors éléments exceptionnels, il s'établit à 144 MDH (+22 %), malgré le passage à l'IS au taux plein : la charge d'impôt retraitée est de 50 MDH contre 15 MDH, les déficits reportables étant consommés. La guidance 2026, confirmée en novembre, prévoit un CA et un résultat net courant en hausse. Les commissaires aux comptes (Fidaroc Grant Thornton et Forvis Mazars) ont certifié sans réserve les comptes de 2021 à 2025. Leur examen limité du S1 2026 comporte une observation sur la vérification fiscale de CMG (IS, TVA, IR 2021-2025). Risma avait déjà soldé un contrôle fiscal en mars 2025 (redressement de 10 MDH).
+Au premier semestre 2026, le CA est de 863 MDH (+15 % à périmètre comparable), l'EBE de 359 MDH (+22 %) et le RNPG publié de 313 MDH. Ce RNPG comprend 169 MDH de plus-values de cession. Hors éléments exceptionnels, il s'établit à 144 MDH (+22 %), malgré le passage à l'IS au taux plein : la charge d'impôt retraitée est de 50 MDH contre 15 MDH, les déficits reportables étant consommés. La guidance 2026, confirmée en novembre, prévoit un CA et un résultat net courant en hausse. Les commissaires aux comptes ont certifié sans réserve les comptes de 2021 à 2025 (Fidaroc Grant Thornton, associé à Deloitte Audit pour 2021-2022, à Mazars Audit et Conseil pour 2023, puis à Forvis Mazars pour 2024-2025). Leur examen limité du S1 2026 (Fidaroc Grant Thornton et Forvis Mazars) comporte une observation sur la vérification fiscale de CMG (IS, TVA, IR 2021-2025). Risma avait déjà soldé un contrôle fiscal en mars 2025 (redressement de 10 MDH).
 
 Pour l'actionnaire, la politique de dividende est récente. Rien n'a été distribué au titre de 2019 à 2022, puis 6 MAD pour 2023, 7 MAD pour 2024 et 9 MAD pour 2025 (144,1 MDH, environ 53 % du RNPG 2025, les actions nouvelles portant jouissance au 1er janvier 2025). Le dividende est couvert par le résultat (1,9 fois) et par le flux de trésorerie d'exploitation (542 MDH en 2025). Après les investissements hors CMG de 2025 (412 MDH, terrain de Tanger compris), il restait environ 130 MDH, moins que les 168,7 MDH de dividendes payés. Les engagements hors bilan donnés atteignent 4 044 MDH.
 
@@ -76,6 +78,7 @@ La comparaison avec la feuille Fiches ne révèle aucune erreur significative su
 - **Fait marquant** : Cession du Sofitel Casablanca Tour Blanche à Albatros (Pickalbatros) pour 450 MDH, finalisée le 07/05/2026 : +169 MDH de RNPG au S1 2026 ; dette nette de 1 968 MDH (12/2025) à 949 MDH (09/2026).
 - **Fait marquant** : Franchise Accor pour 21 hôtels depuis le 01/04/2026 (Risma exploite ses hôtels) ; IS au taux plein dès 2026 ; projet Bavaro Dakhla (85 MDH) abandonné ; vérification fiscale de CMG (exercices 2021-2025) avec observation des CAC au S1 2026.
 - **Correction** : Aucune correction importante sur les lignes Fiches 29, 144, 145 et 178. Compléments proposés : BPA 2024 12,77 et 2025 18,82 ; endettement net / FP 0,84 (2023), 0,64 (2024), 1,09 (2025) ; évolution du CA 2022 de 0,975 ; ROE 2022 de 0,125 sur FP de clôture (0,142 dans la feuille, sur FP d'ouverture) ; source officielle RFA 2024 pour la ligne 178.
+- **Correction vérification (2026-12-22)** : Dividende, couverture 2025 : 180,6 MDH de résultat social + 166,1 MDH de report à nouveau ne font pas 337,7 MDH ; le total distribuable de 337,7 MDH s'entend après la dotation de 9,0 MDH à la réserve légale (convocation AGO 2026 p. 4-5). Synthèse : les commissaires aux comptes 2021-2022 sont Fidaroc Grant Thornton et Deloitte Audit, ceux de 2023 Fidaroc Grant Thornton et Mazars Audit et Conseil.
 
 ## Comparaison avec la feuille Fiches
 
@@ -103,3 +106,5 @@ La comparaison avec la feuille Fiches ne révèle aucune erreur significative su
 - Avis dividendes : [056/26](https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2026/av-2026-056_fr.pdf), [122/25](https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2025/av-2025-122_fr_0.pdf), [091/24](https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2024/av-2024-091_fr.pdf)
 
 Les 80 PDF de la liste ont été lus (13 via OCR) ; le détail figure dans le JSON (lecture_pdf).
+
+Vérification indépendante du 2026-12-22 : les 80 PDF ont été retéléchargés et relus (13 via OCR). Tous les chiffres des onglets Fiches, Dividendes, Publications et Analyses ont été contrôlés : 2 corrections de texte dans l'analyse, aucune dans les chiffres de Fiches.

@@ -1,8 +1,10 @@
 # AFRIC INDUSTRIES (AFI)
 
-Statut : Lu, à vérifier
+Statut : Vérifié
 
 Lu le 2026-12-21
+
+Vérifié le 2026-12-22
 
 Comptes sociaux uniquement (pas de consolidé publié). Montants en MDH sauf mention contraire.
 
@@ -19,7 +21,7 @@ Comptes sociaux uniquement (pas de consolidé publié). Montants en MDH sauf men
 
 ## Activité
 
-Afric Industries (Tanger, créée en 1981, cotée depuis le 05/01/2012 à 240 DH) fabrique des papiers abrasifs (marque « Mangouste », capacité 5 millions de m²/an, usine de 10 000 m²) et, à titre secondaire, des accessoires en aluminium pour menuiserie (capacité 1 million de pièces/an), vendus surtout à sa maison mère. Filiale à 51 % d'Aluminium du Maroc (148 665 actions sur 291 500 ; flottant 142 703 actions, RFA 2025 p. 35). 44 salariés fin 2025 (RFA 2025 p. 3), 45 au S1 2026. CA 2025 : 43,95 MDH, dont abrasifs 38,02 MDH (Maroc 36,13 ; export 1,89) et aluminium 5,94 MDH (RFA 2025 p. 7). Elle détient aussi 4,06 % de La Roseraie de l'Atlas (hôtel Oberoi, Marrakech) pour 21,58 MDH, soit 38 % du total du bilan. Comptes sociaux uniquement, pas de consolidé. Classée « Bâtiment et matériaux de construction », mais son activité dépend surtout du second œuvre du bâtiment (ponçage, peinture) et de la carrosserie.
+Afric Industries (Tanger, créée en 1981, cotée depuis le 05/01/2012 à 240 DH) fabrique des papiers abrasifs (marque « Mangouste », capacité 5 millions de m²/an, usine de 10 000 m²) et, à titre secondaire, des accessoires en aluminium pour menuiserie (capacité 1 million de pièces/an), vendus surtout à sa maison mère. Filiale à 51 % d'Aluminium du Maroc (148 665 actions sur 291 500 ; flottant 142 793 actions, RFA 2025 p. 35). 44 salariés fin 2025 (RFA 2025 p. 3), 45 au S1 2026. CA 2025 : 43,95 MDH, dont abrasifs 38,02 MDH (Maroc 36,13 ; export 1,89) et aluminium 5,94 MDH (RFA 2025 p. 7). Elle détient aussi 4,06 % de La Roseraie de l'Atlas (hôtel Oberoi, Marrakech) pour 21,58 MDH, soit 38 % du total du bilan. Comptes sociaux uniquement, pas de consolidé. Classée « Bâtiment et matériaux de construction », mais son activité dépend surtout du second œuvre du bâtiment (ponçage, peinture) et de la carrosserie.
 
 ## Tendance sur 5 ans
 
@@ -27,7 +29,7 @@ Comptes sociaux, en MDH. CA : 2021 46,84 (+12 %) ; 2022 39,86 (-15 %) ; 2023 43,
 
 ## Dividende
 
-Dividende ordinaire versé chaque année : 20 DH (2019), 22 (2020), 22 (2021), 20 (2022), 20 (2023), 22 (2024), 20 (2025). Avis de la Bourse 039/20 à 053/26, tous déjà dans l'onglet Dividendes, sans écart. Pas de dividende exceptionnel ni d'opération sur le capital (291 500 actions de 50 DH, inchangé). Le taux de distribution est élevé : 121,7 % (2021), 94,2 % (2022), 130,8 % (2023), 64,7 % (2024), 77,4 % (2025) (RFA, affectation). Sur 2021-2025, 30,3 MDH distribués pour 33,4 MDH de bénéfices cumulés (91 %). Les années où le bénéfice ne suffisait pas, la distribution a puisé dans le report à nouveau (20,45 MDH fin 2021, 18,29 MDH fin 2023, 23,49 MDH après affectation 2025). Le dividende est payé en juin ou juillet ; le versement pèse sur la trésorerie du 2e trimestre (solde -0,14 MDH au 30/06/2026). Au cours de 323,15 DH (18/12/2026, onglet Classement), le DPA de 20 DH représente un rendement de 6,2 %.
+Dividende ordinaire versé chaque année : 20 DH (2019), 22 (2020), 22 (2021), 20 (2022), 20 (2023), 22 (2024), 20 (2025). Avis de la Bourse 039/20 à 053/26, tous déjà dans l'onglet Dividendes, sans écart. Pas de dividende exceptionnel ni d'opération sur le capital (291 500 actions de 50 DH, inchangé). Le taux de distribution est élevé : 121,7 % (2021), 94,2 % (2022), 130,8 % (2023), 64,7 % (2024), 77,4 % (2025) (RFA, affectation). Sur 2021-2025, 30,3 MDH distribués pour 33,4 MDH de bénéfices cumulés (91 %). Les années où le bénéfice ne suffisait pas, la distribution a puisé dans le report à nouveau (20,45 MDH fin 2021 ; 19,66 MDH fin 2023, ramené à 18,29 MDH après affectation du résultat 2023 ; 23,49 MDH après affectation 2025). Le dividende est payé en juin ou juillet ; le versement pèse sur la trésorerie du 2e trimestre (solde -0,14 MDH au 30/06/2026). Au cours de 323,15 DH (18/12/2026, onglet Classement), le DPA de 20 DH représente un rendement de 6,2 %.
 
 ## Solidité financière
 
@@ -63,7 +65,7 @@ Concentration sur un produit (abrasifs, 86 % du CA) et sur le marché marocain d
 
 Afric Industries est une petite société industrielle de Tanger, filiale à 51 % d'Aluminium du Maroc. Elle fabrique des papiers abrasifs sous la marque Mangouste, son métier historique (86 % du CA en 2025), et des accessoires en aluminium pour menuiserie. Elle ne publie que des comptes sociaux. Tous les chiffres ci-dessous en viennent (rapports financiers annuels 2021 à 2025, semestriel 2026, communiqués et avis de la Bourse) ; ils sont en millions de dirhams sauf mention contraire.
 
-Activité. Le chiffre d'affaires a culminé à 46,84 MDH en 2021, porté par la reprise après le Covid (abrasifs Maroc +18 %). Il a chuté à 39,86 MDH en 2022 (-15 %). Deux causes : le ralentissement des chantiers face à la hausse du prix des matériaux, et surtout l'arrêt unilatéral des achats algériens en mai 2022, alors que l'Algérie était cliente depuis plus de trente ans (RFA 2022 p. 8). Le CA s'est ensuite stabilisé autour de 43 MDH : 43,09 en 2023, 43,11 en 2024, 43,95 en 2025. En 2025, les abrasifs ont reculé de 2 % (38,02 MDH, dont 1,89 MDH à l'export contre 4,77 en 2021) ; l'aluminium a progressé de 36 % (5,94 MDH). En 2026, le premier trimestre a été mauvais (-21 %, pluies et Ramadan), puis le deuxième très bon (+33 %). À fin septembre, le cumul ne progresse que de 1 % (34,20 MDH). Le budget 2026 prévoyait 46,86 MDH (+7 %) (RFA 2025 p. 9) : il paraît difficile à atteindre au vu des neuf premiers mois.
+Activité. Le chiffre d'affaires a culminé à 46,84 MDH en 2021, porté par la reprise après le Covid (abrasifs Maroc +18 %). Il a chuté à 39,86 MDH en 2022 (-15 %). Deux causes : d'abord le ralentissement des chantiers face à la hausse du prix des matériaux (abrasifs Maroc -10 %, soit -3,84 MDH ; aluminium -23 %, soit -1,15 MDH), ensuite l'arrêt unilatéral des achats algériens en mai 2022, alors que l'Algérie était cliente depuis plus de trente ans (export d'abrasifs -42 %, soit -2,0 MDH) (RFA 2022 p. 7-8). Le CA s'est ensuite stabilisé autour de 43 MDH : 43,09 en 2023, 43,11 en 2024, 43,95 en 2025. En 2025, les abrasifs ont reculé de 2 % (38,02 MDH, dont 1,89 MDH à l'export contre 4,77 en 2021) ; l'aluminium a progressé de 36 % (5,94 MDH). En 2026, le premier trimestre a été mauvais (-21 %, pluies et Ramadan), puis le deuxième très bon (+33 %). À fin septembre, le cumul ne progresse que de 1 % (34,20 MDH). Le budget 2026 prévoyait 46,86 MDH (+7 %) (RFA 2025 p. 9) : il paraît difficile à atteindre au vu des neuf premiers mois.
 
 Rentabilité. Le résultat d'exploitation est passé de 12,54 MDH (2021) à 7,19 MDH (2023), sous l'effet de la baisse des volumes, du déstockage de 2023 et du coût des matières. Il est remonté à 9,59 MDH en 2024, puis à 11,15 MDH en 2025 (marge de 25,4 %), grâce à de meilleurs coûts de production et à une légère baisse des matières premières (RFA 2025 p. 8). Le semestre 2026 confirme cette tendance : 5,96 MDH (+20 %). Le résultat net est plus heurté, car les titres de La Roseraie de l'Atlas (LRA, hôtel Oberoi) ont été dépréciés de 5,17 MDH en 2021, puis repris en 2024. S'y ajoutent un redressement fiscal de 1,756 MDH, provisionné en 2023-2024, et la dépréciation du fonds commercial « adhésifs » (0,7 MDH par an de 2023 à 2027). Le RN ressort ainsi à 5,27, 6,19, 4,46, 9,92 et 7,53 MDH de 2021 à 2025. La société estime le RN 2025 en hausse de 18 % hors éléments exceptionnels de 2024 (RFA 2025 p. 8). Le RN du S1 2026 atteint 3,95 MDH (+25 %). Le ROE (RN sur fonds propres de clôture) varie de 10,1 % (2023) à 20,6 % (2024) ; il est de 15,3 % en 2025.
 
@@ -81,6 +83,11 @@ En résumé, Afric Industries est une petite société très solide financièrem
 - Fiches ligne 200 (2024) : BPA n.d. -> 34,02 ; évol. CA -> 0,000 ; ROE -> 0,206 ; dette nette/FP -> -0,136 (RFA 2024 p. 7, 11, 18-19).
 - Fiches lignes 38 et 39 (2022, 2023) : valeurs Wafabourse confirmées ; compléments : évol. CA 2022 -0,149, évol. RN 2022 0,174, dette nette/FP 0,088 (2022) et -0,137 (2023), ROE 2022 0,137.
 - Classement : PER à recalculer avec le RN 2025 (environ 12,5 au lieu de 9,5).
+
+## Vérification du 2026-12-22
+
+- 62 PDF relus (pages scannées par OCR 400 dpi) : chiffres des Fiches 2021 à S1 2026, des avis de dividende et des publications confirmés.
+- Corrections : flottant 142 703 → 142 793 actions (RFA 2025 p. 35) ; report à nouveau fin 2023 19,66 MDH, ramené à 18,29 MDH après affectation (RFA 2023 p. 10) ; baisse du CA 2022 attribuée d'abord au marché marocain (abrasifs Maroc -3,84 MDH, aluminium -1,15 MDH) puis à l'export algérien (-2,0 MDH) (RFA 2022 p. 7) ; Dividendes ligne 43 : remarque « acompte ou exceptionnel possible » levée (AGO du 12/05/2026 : distribution totale de 20 DH).
 
 ## Sources
 

@@ -6,8 +6,12 @@ Statuts : « Lu, à vérifier » (première lecture) puis « Vérifié » (relu 
 
 | Ticker | Société | Statut | Lu le | Vérifié le | PDF lus |
 |---|---|---|---|---|---|
-| [RIS](RIS.md) | RISMA | Lu, à vérifier | 2026-12-21 | – | 80 |
-| [SMI](SMI.md) | SOCIETE METALLURGIQUE D'IMITER | Lu, à vérifier | 2026-12-21 | – | 61 |
-| [LHM](LHM.md) | HOLCIM MAROC S.A (ex-LafargeHolcim Maroc) | Lu, à vérifier | 2026-12-21 | – | 69 |
-| [CIH](CIH.md) | CREDIT IMMOBILIER ET HOTELIER (CIH Bank) | Lu, à vérifier | 2026-12-21 | – | 114 |
-| [AFI](AFI.md) | AFRIC INDUSTRIES S.A. | Lu, à vérifier | 2026-12-21 | – | 62 |
+| [RIS](RIS.md) | RISMA | Vérifié | 2026-12-21 | 2026-12-22 | 80 |
+| [SMI](SMI.md) | SOCIETE METALLURGIQUE D'IMITER | Vérifié | 2026-12-21 | 2026-12-22 | 61 |
+| [LHM](LHM.md) | HOLCIM MAROC S.A (ex-LafargeHolcim Maroc) | Vérifié | 2026-12-21 | 2026-12-22 | 68 |
+| [CIH](CIH.md) | CREDIT IMMOBILIER ET HOTELIER (CIH Bank) | Vérifié | 2026-12-21 | 2026-12-22 | 114 |
+| [AFI](AFI.md) | AFRIC INDUSTRIES S.A. | Vérifié | 2026-12-21 | 2026-12-22 | 62 |
+| [IAM](IAM.md) | ITISSALAT AL-MAGHRIB (Maroc Telecom) | Lu, à vérifier | 2026-12-22 | – | 155 |
+| [VCN](VCN.md) | VICENNE | Lu, à vérifier | 2026-12-22 | – | 20 |
+| [MUT](MUT.md) | MUTANDIS SCA | Lu, à vérifier | 2026-12-22 | – | 120 |
+| [CMG](CMG.md) | CMGP GROUP | Lu, à vérifier | 2026-12-22 | – | 35 |
