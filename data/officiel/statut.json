@@ -1,5 +1,5 @@
 {
-    "collecte_utc": "2026-12-21T16:00:05+00:00",
+    "collecte_utc": "2026-12-22T16:00:01+00:00",
     "source": "https://www.casablanca-bourse.com/live-market/actions",
     "cours": "cours de cloture officiels",
     "ok": true,
@@ -7,8 +7,8 @@
     "lignes": 83,
     "seance_libelle": "Séance clôturée • ... FR",
     "seance_cloturee": true,
-    "date_source": "heure de la derniere transaction (2598 transactions lues)",
-    "date_seance": "2026-12-21",
-    "carnet_lignes": 384,
+    "date_source": "heure de la derniere transaction (3082 transactions lues)",
+    "date_seance": "2026-12-22",
+    "carnet_lignes": 382,
     "carnet_source": "wafabourse.com VALEUR-PROFONDEUR (5 niveaux, differe 15 min)"
 }
