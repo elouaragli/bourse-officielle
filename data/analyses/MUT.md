@@ -1,8 +1,10 @@
 # MUTANDIS SCA (MUT)
 
-Statut : Lu, à vérifier
+Statut : Vérifié
 
 Lu le 2026-12-22
+
+Vérifié le 2026-12-23
 
 Comptes consolidés IFRS (RNPG retenu). Montants en MDH. Pages = pages du fichier PDF (les RFA 2023-2025 sont mis en page en doubles pages).
 
@@ -16,11 +18,11 @@ Consolidé IFRS, MDH. CA : 2021 1 684,9 (+20,7 %, Season sur 5 mois) ; 2022 2 32
 
 ## Dividende
 
-Dividende ordinaire versé chaque année depuis l'IPO, jamais réduit ni suspendu, sans dividende exceptionnel : 7,5 MAD (exercice 2018), 8,5 MAD (exercices 2019 à 2022), 10,5 MAD (exercices 2023 à 2025, soit 98,1 MDH par an). Taux de distribution (DPA / BPA PG) : 113 % (2021), 79 % (2022), 86 % (2023), 61 % (2024), 77 % (2025 ; 69 % du RNC). Une partie a été prélevée sur la prime d'émission : 20,3 MDH sur 79,2 MDH pour le dividende 2022, puis 68,1 MDH sur 97,4 MDH pour le dividende 2023 (résultat social 2023 de 30,3 MDH). Les dividendes 2024 et 2025 sont payés sur le bénéfice social de la holding (197,9 et 178,4 MDH), lui-même porté par des plus-values non courantes (125 et 147 MDH, CMB puis CFG Bank). En 2025, le dividende est couvert 1,29 fois par le RNPG et 1,56 fois par le flux disponible (CFO 262,7 - capex 109,7 = 153,0 MDH). Sur 2021-2025 en cumul, le flux disponible (environ -144 MDH, années d'investissement) n'a pas couvert les 422,6 MDH de dividendes versés : l'écart a été comblé par l'augmentation de capital de 2022, la cession de CMB et la dette. L'associé commandité Mugest reçoit 1 % du montant distribué (0,98 MDH en 2026). Calendrier 2026 : détachement 01/07, paiement 10/07. Sources : avis Bourse 034/21, 056/22, 054/23, 041/24, 076/25, 061/26 ; CP post AGO du 03/04/2024 ; résolutions AGO 2023 et 2024 ; RFA 2025 p. 41, 52, 55.
+Dividende ordinaire versé chaque année depuis l'IPO, jamais réduit ni suspendu, sans dividende exceptionnel : 7,5 MAD (exercice 2018), 8,5 MAD (exercices 2019 à 2022), 10,5 MAD (exercices 2023 à 2025, soit 97,4 MDH pour 2023 puis 98,1 MDH pour 2024 et 2025). Taux de distribution (DPA / BPA PG) : 113 % (2021), 79 % (2022), 86 % (2023), 61 % (2024), 77 % (2025 ; 69 % du RNC). Une partie a été prélevée sur la prime d'émission : 20,3 MDH sur 79,2 MDH pour le dividende 2022, puis 68,1 MDH sur 97,4 MDH pour le dividende 2023 (résultat social 2023 de 30,3 MDH). Les dividendes 2024 et 2025 sont payés sur le bénéfice social de la holding (197,9 et 178,4 MDH), lui-même porté par des plus-values non courantes (125 et 147 MDH, CMB puis CFG Bank). En 2025, le dividende est couvert 1,29 fois par le RNPG et 1,56 fois par le flux disponible (CFO 262,7 - capex 109,7 = 153,0 MDH). Sur 2021-2025 en cumul, le flux disponible (environ -144 MDH, années d'investissement) n'a pas couvert les 422,5 MDH de dividendes versés : l'écart a été comblé par l'augmentation de capital de 2022, la cession de CMB et la dette. L'associé commandité Mugest reçoit 1 % du montant distribué (0,98 MDH en 2026). Calendrier 2026 : détachement 01/07, paiement 10/07. Sources : avis Bourse 034/21, 056/22, 054/23, 041/24, 076/25, 061/26 ; CP post AGO du 03/04/2024 ; résolutions AGO 2023 et 2024 ; RFA 2025 p. 41, 52, 55.
 
 ## Solidité financière
 
-Dette nette bancaire et obligataire (définition société, hors dettes de location) : 716 MDH fin 2021 (gearing DN/(DN+FP) 42 %), 739 (2022, 36 %), 1 102 (2023, 44 %), 850 (2024), 828 (2025, 35 %), 865 au 30/06/2026 (37 %), 949 au 30/09/2026. Dette nette / FP totaux : 0,73 (2021), 0,55 (2022), 0,78 (2023), 0,54 (2024), 0,53 (2025), 0,60 (S1 2026). Dette nette / EBE 2025 : 2,6 fois. Au bilan fin 2025 : dettes financières 1 249,0 MDH (dont emprunts obligataires 265,4 et banques créditrices 222,4) contre 259,7 de trésorerie et VMP, soit 989 MDH avec locations et intérêts courus. Flux : CFO 232,9 (2021), 13,3 (2022, BFR -235), 278,3 (2023), 275,9 (2024), 262,7 (2025), 44,0 (S1 2026) ; capex incorporels et corporels 372,8 (dont marque Season), 211,4, 254,8 (+293,5 Aïn Ifrane), 258,3, 109,7 ; 54,0 au S1 2026. Couverture 2025 : flux disponible 153,0 MDH = 1,56 fois le dividende ; RNPG = 1,29 fois. Actifs incorporels élevés : goodwill 495,5 et marques 430,0 MDH, soit environ 60 % des FP (test de dépréciation sans provision, question clé des CAC). Engagements : nantissement de 1 748 975 actions CFG Bank pour un crédit lombard de 100 MDH, nantissements de titres LGMC, lettres de confort pour Distra (crédit de 160 MDH) et LGMC. L'acquisition d'Enosis (1 550 MDH) n'est pas encore au bilan ; son financement n'est pas communiqué. Sources : CP résultats 2021-2025 ; RFA 2025 p. 17, 54-55, 62, 67-68 ; RFS S1 2026 p. 5, 13 ; CP S1 2026 p. 2, 11 ; CP T3 2026.
+Dette nette bancaire et obligataire (définition société, hors dettes de location) : 716 MDH fin 2021 (gearing DN/(DN+FP) 42 %), 739 (2022, 36 %), 1 102 (2023, 44 %), 850 (2024), 828 (2025, 35 %), 865 au 30/06/2026 (37 %), 949 au 30/09/2026. Dette nette / FP totaux : 0,73 (2021), 0,55 (2022), 0,78 (2023), 0,54 (2024), 0,53 (2025), 0,60 (S1 2026). Dette nette / EBE 2025 : 2,6 fois. Au bilan fin 2025 : dettes financières 1 249,0 MDH (dont emprunts obligataires 265,4 et banques créditrices 222,4) contre 259,7 de trésorerie et VMP, soit 989 MDH avec locations et intérêts courus. Flux : CFO 232,9 (2021), 13,3 (2022, BFR -235), 278,3 (2023), 275,9 (2024), 262,7 (2025), 44,0 (S1 2026) ; capex incorporels et corporels 372,8 (dont marque Season), 211,4, 254,8 (+293,5 Aïn Ifrane), 258,3, 109,7 ; 54,0 au S1 2026. Couverture 2025 : flux disponible 153,0 MDH = 1,56 fois le dividende ; RNPG = 1,29 fois. Actifs incorporels élevés : goodwill 495,5 et marques 430,0 MDH, soit environ 60 % des FP (test de dépréciation sans provision, question clé des CAC). Engagements : nantissement de 1 748 975 actions CFG Bank pour un crédit lombard de 100 MDH, nantissements de titres LGMC, lettres de confort pour Distra (crédit de 160 MDH) et LGMC. L'acquisition d'Enosis (1 550 MDH) n'est pas encore au bilan ; son financement n'est pas communiqué. Sources : CP résultats 2021-2025 ; RFA 2025 p. 17, 54-55, 59, 62, 67-68 ; RFS S1 2026 p. 5, 13 ; CP S1 2026 p. 2, 11 ; CP T3 2026.
 
 ## Événements
 
@@ -38,7 +40,7 @@ Dette nette bancaire et obligataire (définition société, hors dettes de locat
 
 5) Incidents industriels (Aïn Ifrane 2025), météo et concurrence des sodas pour les boissons.
 
-6) Volatilité de la participation CFG Bank, comptabilisée en juste valeur (-51,5 MDH brut au S1 2026, +35 MDH en 2025).
+6) Volatilité de la participation CFG Bank, comptabilisée en juste valeur : variation latente de -51,5 MDH brut au S1 2026 contre +28,2 MDH au S1 2025 (RFS S1 2026 p. 14) ; en 2025, dividende et mark-to-market de CFG ont ramené le résultat financier opérationnel de -47,9 à -13,8 MDH (RFA 2025 p. 17, 54).
 
 7) Fiscalité : exercices 2022-2025 non prescrits ; redressements passés (2021, 2023).
 
@@ -80,7 +82,7 @@ Dette nette bancaire et obligataire (définition société, hors dettes de locat
 
 5) Prévisions non tenues : EBE 2025 guidé à +10 %, réalisé à -10 % (CP 2024 ; CP 2025).
 
-6) Dividendes 2022 et 2023 en partie prélevés sur la prime d'émission (20,3 et 68,1 MDH) ; flux disponible cumulé 2021-2025 d'environ -144 MDH, contre 422,6 MDH de dividendes versés (RFA 2021-2025, tableaux de flux).
+6) Dividendes 2022 et 2023 en partie prélevés sur la prime d'émission (20,3 et 68,1 MDH) ; flux disponible cumulé 2021-2025 d'environ -144 MDH, contre 422,5 MDH de dividendes versés (RFA 2021-2025, tableaux de flux).
 
 7) Rentabilité modeste : ROE de 6 à 10 %, marge nette de 3,6 à 7,5 % sur 2021-2025.
 
@@ -102,7 +104,7 @@ De 2021 à 2023, le groupe change d'échelle par acquisitions et investissements
 
 L'événement majeur est l'acquisition de 100 % d'Enosis (Mio, Zen), signée le 04/12/2026 pour 1 550 MDH, contre 1 700 MDH dans la lettre d'intention de septembre. Enosis doit apporter environ 150 MDH d'EBITDA avant synergies, ce qui fait d'environ 10 fois l'EBITDA le multiple payé. Le pôle hygiène atteindrait environ 2 Mds MAD de CA et une part de marché estimée à 20 %, avec des sites à Berrechid et Jorf Lasfar. Sur le plan stratégique, l'opération renforce la catégorie la plus rentable du groupe. Sur le plan financier, elle change l'équilibre du bilan : le prix représente 76 % de la capitalisation boursière (2 034 MDH au 21/12/2026) et 1,6 fois la dette nette du 30/09/2026 (949 MDH). Le financement n'est pas précisé à ce jour. Un financement entièrement par dette porterait l'endettement autour de 5 fois l'EBE pro forma (calcul indicatif). Un financement par actions diluerait les actionnaires. Le paiement était annoncé pour la mi-décembre, mais aucun communiqué de réalisation ne figure dans les documents disponibles au 22/12/2026.
 
-Le dividende est le principal point d'appui pour un détenteur. Il n'a jamais été réduit depuis l'IPO (7,5, puis 8,5, puis 10,5 MAD depuis l'exercice 2023) et offre un rendement de 4,8 % au cours de 220 MAD. Sa couverture a cependant été tendue. Les dividendes 2022 et 2023 ont été en partie prélevés sur la prime d'émission, et ceux de 2024 et 2025 reposent sur des plus-values de la holding. Sur 2021-2025, les flux disponibles cumulés sont négatifs, alors que 422,6 MDH ont été distribués. Le maintien de 10,5 MAD dépendra donc du rendement d'Enosis et de son mode de financement.
+Le dividende est le principal point d'appui pour un détenteur. Il n'a jamais été réduit depuis l'IPO (7,5, puis 8,5, puis 10,5 MAD depuis l'exercice 2023) et offre un rendement de 4,8 % au cours de 220 MAD. Sa couverture a cependant été tendue. Les dividendes 2022 et 2023 ont été en partie prélevés sur la prime d'émission, et ceux de 2024 et 2025 reposent sur des plus-values de la holding. Sur 2021-2025, les flux disponibles cumulés sont négatifs, alors que 422,5 MDH ont été distribués. Le maintien de 10,5 MAD dépendra donc du rendement d'Enosis et de son mode de financement.
 
 En résumé, Mutandis présente des marques solides, une diversification géographique, une activité en reprise en 2026, un dividende régulier et des comptes sans réserve. En face, la rentabilité est modeste (ROE de 8 % en 2025), les prévisions ont été manquées en 2025, le résultat dépend d'éléments non récurrents (CFG, cessions), et une acquisition transformante n'a pas encore de financement connu. Au cours de 220 MAD, le titre vaut 16,1 fois le RNPG 2025, 14,5 fois le RNC et 1,3 fois les fonds propres. Les prochains points à suivre sont le communiqué de réalisation et de financement d'Enosis, les résultats annuels 2026 (vers février 2027) et le dividende qui sera proposé au titre de 2026.
 
@@ -118,7 +120,7 @@ En résumé, Mutandis présente des marques solides, une diversification géogra
 | 2025 | 2021.82 | 315.4 | 126.16 | 140 | 13.64 | 10.5 | 828 | 0.533 | 0.062 | 0.081 |
 | S1 2026 | 961.74 | 152.7 | -5.15 | 33 (industriel) | -0.56 | n.d. | 865 | 0.597 | -0.005 | n.d. |
 
-Flux (MDH) : CFO 232,9 / 13,3 / 278,3 / 275,9 / 262,7 ; capex incorporels et corporels 372,8 / 211,4 / 254,8 / 258,3 / 109,7 ; dividendes versés 68,7 / 79,2 / 79,2 / 97,4 / 98,1 (2021 à 2025). Cours officiel du 21/12/2026 : 220 MAD ; capitalisation 2 034 MDH ; PER 2025 16,1 (RNPG) ; rendement 4,8 %.
+Flux (MDH) : CFO 232,9 / 13,3 / 278,3 / 275,9 / 262,7 ; capex incorporels et corporels 372,8 / 211,4 / 254,8 / 258,3 / 109,7 ; dividendes versés 68,7 / 79,2 / 79,2 / 97,4 / 98,1 (2021 à 2025 ; total exact 422,5 MDH). Cours officiel du 21/12/2026 : 220 MAD ; capitalisation 2 034 MDH ; PER 2025 16,1 (RNPG) ; rendement 4,8 %.
 
 ## Alertes
 
@@ -130,6 +132,17 @@ Flux (MDH) : CFO 232,9 / 13,3 / 278,3 / 275,9 / 262,7 ; capex incorporels et cor
 - **Incohérence** : Alerte du 18/12/2026 (TradingView, BPA 5,74) : BPA officiel 2025 = 13,64 MAD (RNPG 126,16 MDH / 9 246 737 actions). Le chiffre TradingView est sans fondement dans les documents officiels ; Mutandis peut réintégrer le score sur la base de la fiche corrigée. (source : RFA 2025 p. 52 et 54)
 - **Lecture PDF** : Enosis : contrat définitif du 04/12/2026 pour 1 550 MDH (76 % de la capitalisation de 2 034 MDH au 21/12/2026), paiement prévu mi-décembre ; aucun communiqué de réalisation ni de financement dans l'index au 22/12/2026. Dette nette déjà à 949 MDH au 30/09/2026. RNPG S1 2026 négatif (-5,2 MDH) à cause de la moins-value latente sur CFG Bank. (source : CP 04/12/2026 ; CP T3 2026 ; RFS S1 2026 p. 14)
 - **Lecture PDF** : Dividendes partiellement prélevés sur la prime d'émission : 20,3 MDH sur 79,2 (dividende 2022) et 68,1 MDH sur 97,4 (dividende 2023, résultat social 2023 de 30,3 MDH). Dividendes 2024 et 2025 payés sur le bénéfice social, porté par des plus-values non courantes (125 et 147 MDH). Aucune baisse du DPA depuis l'IPO (7,5 puis 8,5 puis 10,5 MAD). (source : AGO 03/04/2023 et 03/04/2024 (résolutions) ; RFA 2025 p. 38, 52)
+
+## Vérification du 2026-12-23
+
+Contrôle indépendant des 41 états financiers (RFA, RFS et comptes 2011-2026) retéléchargés et relus, des 6 lignes Fiches (2021 à 2025 et S1 2026) et du texte d'analyse en entier, face aux pages d'origine et aux communiqués cités. Ratios recalculés (évolutions, marge nette = RNPG/CA, ROE = RNPG/FP part du groupe de clôture, dette nette bancaire/FP totaux, BPA = RNPG/9 246 737 actions, 7 996 737 en 2021, taux de distribution) : tous conformes.
+
+- Fiches 2025 (RNPG 126,16 MDH, BPA 13,64), 2024 (RNPG 159,41 MDH avec plus-value CMB Plastique ; évolutions calculées sur 2023 proforma, RFA 2024 p. 57), 2023, 2022, 2021 et S1 2026 : chiffres conformes. Seule la note 2021 est reformulée : « dont 406 MDH de dette d'acquisition Season » -> marque Season acquise pour 406 MDH, financée par dette (RFA 2021 p. 31 et 10).
+- Dividendes prélevés sur la prime d'émission confirmés : 20,34 MDH sur 79,19 (dividende 2022, RFA 2022 p. 33) et 68,13 MDH sur 97,38 (dividende 2023, RFA 2023 p. 40). Bénéfices sociaux 2023-2025 de 30,3, 197,9 et 178,4 MDH (RFA 2025 p. 52).
+- Analyse : dividendes versés 2021-2025 422,6 -> 422,5 MDH (somme exacte des tableaux de flux) ; « +35 MDH en 2025 » pour CFG Bank, introuvable dans les sources, remplacé par +28,2 MDH au S1 2025 et l'amélioration du résultat financier opérationnel (-47,9 -> -13,8 MDH) ; ajout de la page 59 (marques 430,0 MDH) aux sources.
+- Lecture PDF : RFS S1 2021, la colonne S1 2020 avait été reprise (CA 682,7 -> 689,2 MDH ; EBE 104,5 -> 99,4 ; RNC 36,6 -> 31,5 ; RNPG 32,9 -> 27,6 MDH, p. 17). Comptes consolidés S1 2013 : examen limité avec réserves et non « sans observation » (attestation p. 1, OCR) ; réserves ajoutées aussi pour S1 2012 et S1 2015. RFS S1 2026 : RN social de 83 MDH dans le rapport (p. 6) contre 88,4 MDH dans les états (p. 8 et 10).
+- Enosis (1 550 MDH, contrat du 04/12/2026) : l'index des communiqués (dernière entrée au 22/12/2026) ne contient aucun communiqué Mutandis postérieur au 04/12/2026 sur la réalisation ou le financement de l'acquisition. Le paiement annoncé pour mi-décembre reste non confirmé dans les documents disponibles.
+- Aucun PDF illisible : les fichiers en image (2011-2016, attestations des CAC 2021, 2023 et 2024) ont été relus par OCR.
 
 ## Sources
 
