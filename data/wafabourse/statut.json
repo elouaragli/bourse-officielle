@@ -1,11 +1,11 @@
 {
-  "collecte_utc": "2026-12-23T21:58:45+00:00",
+  "collecte_utc": "2026-12-24T22:02:26+00:00",
   "source": "wafabourse.com",
   "cours": "differes de 15 minutes",
   "journal": [
     "https://www.wafabourse.com/fr/market-tracking : HTTP 200, 3 tableau(x), 15 ligne(s)",
-    "https://www.wafabourse.com/fr/market-tracking/palmares : HTTP 200, 1 tableau(x), 27 ligne(s)"
+    "https://www.wafabourse.com/fr/market-tracking/palmares : HTTP 200, 1 tableau(x), 29 ligne(s)"
   ],
   "ok": true,
-  "lignes": 42
+  "lignes": 44
 }
