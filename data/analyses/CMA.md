@@ -1,10 +1,10 @@
 # CIMENTS DU MAROC (CMA)
 
-Statut : Vérifié
+Statut : Lu, à vérifier (relecture intégrale à faire)
 
 Lu le 2026-12-23
 
-Vérifié le 2026-12-24
+Vérifié le 2026-12-24 (ancienne méthode partielle)
 
 Comptes consolidés (normes marocaines), RNPG. Montants en MMAD. Filiale de Heidelberg Materials (51 %). 14 436 004 actions. Cours de référence : 1 260 MAD (22/12/2026).
 

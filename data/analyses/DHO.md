@@ -1,10 +1,10 @@
 # DELTA HOLDING (DHO)
 
-Statut : Vérifié
+Statut : Lu, à vérifier (relecture intégrale à faire)
 
 Lu le 2026-12-23
 
-Vérifié le 2026-12-24
+Vérifié le 2026-12-24 (ancienne méthode partielle)
 
 Comptes consolidés (normes marocaines), RNPG, montants en MDH ; comptes sociaux de la holding signalés comme tels. 87,6 millions d'actions. Cours de 43,00 MAD au 22/12/2026.
 

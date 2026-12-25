@@ -1,12 +1,10 @@
-# ITISSALAT AL-MAGHRIB – MAROC TELECOM (IAM)
+# ITISSALAT AL-MAGHRIB (Maroc Telecom) (IAM)
 
-Statut : Vérifié
+Statut : Lu, à vérifier
 
 Lu le 2026-12-22
 
-Vérifié le 2026-12-23
-
-Comptes consolidés IFRS. Montants en MDH. « RN » = résultat net part du groupe (RNPG) publié ; le RNPG ajusté (hors éléments exceptionnels, selon la société) est indiqué à part.
+Vérification intégrale en cours : 6 PDF relus en entier le 2026-12-25 (4 rapports, 2 communiqués), 48 rapports restants
 
 ## Activité
 
@@ -22,7 +20,7 @@ Politique officielle : « distribution régulière et significative », sans eng
 
 ## Solidité financière
 
-Dette nette consolidée publiée (y compris obligations locatives IFRS 16 d'environ 1,7 Md) : 14 397 MDH (2021), 16 355 (2022), 16 368 (2023), 22 436 (2024, hausse due au paiement de l'indemnité Wana), 17 610 (2025), 18 194 (30/06/2026) et 21 018 (30/09/2026, après le dividende). Rapportée aux capitaux propres totaux : 0,77 / 0,91 / 0,78 / 1,20 / 0,71 / 0,78. Dette nette/EBITDA (hors IFRS 16) : 0,8x (2023), 1,1x (2024), 0,9x (2025), 1,0x (septembre 2026). Structure de la dette fin 2025 : 19 603 MDH, dont 5 007 de concours bancaires courants, 12 921 de dettes financières (dont l'emprunt obligataire privé de 3 000 MDH à 2,37 %, échéance juin 2027, et un prêt IFC de 370 M EUR pour le Mali) et 1 675 d'obligations locatives ; trésorerie 1 966 MDH. Répartition par devise : MAD 6 122, FCFA et autres 9 708, EUR 3 773. Dette essentiellement à taux fixe. Au 30/06/2026, 12 998 MDH sont exigibles à moins d'un an, dont 6 213 de concours bancaires et l'obligataire de 3 004 (RFS S1 2026 p. 41). Le passif courant (39 054 MDH) dépasse largement l'actif courant (15 168 MDH), ce qui est structurel pour un opérateur qui encaisse avant de payer ses fournisseurs. Capitaux propres 24 785 MDH (part du groupe 20 478), dont 3 073 MDH de réserves non distribuables ; goodwill 9 094 MDH. Flux 2025 : CFO après impôts 18 499 MDH, acquisitions d'immobilisations 9 404, flux disponible ~9,1 Md, soit 2,6 fois le dividende de 3 516 MDH. Le RNPG publié couvre le dividende 2,0 fois et l'ajusté 1,6 fois. En 2024, le flux disponible était nul (-65) : l'indemnité et 3,5 Md de licences africaines ont été financés par la dette. Au S1 2026 : CFO 5 511, capex 4 725, soit un flux disponible de 786 MDH seulement, sous l'effet des impôts payés (3 962). Sources : RFA 2025 p. 23-25, 27, 56-57, 68 ; RFS S1 2026 p. 28-29, 41 ; CP T3 2026 ; DEU 2021 p. 181 ; DEU 2022 p. 142.
+Dette nette consolidée publiée (IFRS 16 compris) : 14 397 MDH (2021), 16 355 (2022), 16 368 (2023), 22 436 (2024, paiement de l'indemnité Wana), 17 610 (2025), 18 194 (06/2026), 21 018 (09/2026, après le dividende). Rapportée aux capitaux propres totaux : 0,77 / 0,91 / 0,78 / 1,20 / 0,71 / 0,78. Dette nette/EBITDA : 0,8x (2023), 1,1x (2024), 0,9x (2025), 1,0x (09/2026). Dette fin 2025 : 19 603 MDH, dont 5 007 de concours bancaires, 12 921 de dettes financières (obligataire privé de 3 000 MDH à 2,37 %, échéance juin 2027 ; prêts IFC garantis par IAM pour 370 M EUR au total, 285 pour le Mali et 85 pour le Tchad, DEU 2025 p. 249) et 1 675 de locations ; trésorerie 1 966 MDH. Au 30/06/2026, 12 998 MDH exigibles à moins d'un an ; le passif courant dépasse l'actif courant de 29 013 MDH, contre 23 886 fin 2025, dividende de 3 516 MDH à payer compris (RFS S1 2026 p. 23). Capitaux propres 24 785 MDH (part du groupe 20 478) ; goodwill 9 094 MDH. Engagements donnés : 4 489 MDH fin 2025, 6 441 au 30/06/2026 (p. 43). Flux 2025 : CFO après impôts 18 499 MDH, acquisitions d'immobilisations 9 404, flux disponible ~9,1 Md, soit 2,6 fois le dividende. Le RNPG publié couvre le dividende 2,0 fois, l'ajusté 1,6 fois. En 2024, flux disponible nul (-65), indemnité comprise ; licences africaines : 3,5 Md comptabilisés en 2024, mais 1 840 MDH payés en 2024 et 2 234 en 2025 (RFA 2025 p. 12). S1 2026 : flux disponible de 786 MDH, sous l'effet des impôts payés (3 962). Sources : RFA 2025 p. 12, 23-25, 27, 56-58, 68 ; DEU 2025 p. 249 ; RFS S1 2026 p. 23, 28-29, 41, 43 ; CP T3 2026 ; DEU 2021 p. 181 ; DEU 2022 p. 142.
 
 ## Événements
 
@@ -30,59 +28,15 @@ Dette nette consolidée publiée (y compris obligations locatives IFRS 16 d'envi
 
 ## Risques
 
-1) Réglementaire et concurrence au Maroc : l'ANRT peut infliger des sanctions jusqu'à 10 % du CA (le double en cas de récidive) pour pratiques anticoncurrentielles. Le coût cumulé des litiges a atteint 3,3 Md (2020), 2,45 Md (2022) et 6,37 Md MAD (2024, ramenés à 4,38 Md) (DEU 2025 p. 20-21). Le régulateur continue d'intervenir : symétrie des terminaisons d'appel au 01/02/2027, encadrement des coûts de la voix mobile, partage passif FTTH (RFS S1 2026 p. 4-5). 
-
-2) Érosion du Maroc : CA -2,0 % en 2024 et -2,4 % en 2025, EBITDA Maroc -6,6 % en 2025, ARPU mobile 43,3 MAD/mois (-4,7 % en 2024), parc mobile -2,9 % sur un an à fin septembre 2026 (RFA 2025 p. 11, 18 ; CP T3 2026). 
-
-3) Afrique subsaharienne : pression fiscale et réglementaire (Niger, Bénin, Togo, Mali), instabilité politique (Mali, Burkina Faso, Niger, Gabon), parc Mali -13,2 % en 2025, renouvellements de licences coûteux (2,2 Md MAD payés en 2025), coûts de l'énergie, dette des filiales en hausse (12 126 MDH fin 2025, 1,5x EBITDA ; 13 067 au 30/09/2026). 
-
-4) Cycle d'investissement : capex d'environ 25 % du CA hors licences en 2025 et 2026 (5G, FTTH) contre 15-21 % auparavant, ce qui comprime le flux disponible. 
-
-5) Dette à court terme : 12 998 MDH exigibles à moins d'un an au 30/06/2026, dont l'obligataire de 3 Md (juin 2027) et 6,2 Md de concours bancaires. 
-
-6) Litiges résiduels : REMACOTEM au Mali, où les préjudices ont été fixés à 2 823 MDH (dont 933 MDH pour Sotelma) et le pourvoi rejeté en mars 2023 (DEU 2022 p. 135) ; provisions pour litiges de 849 MDH fin 2025 (RFA 2025 p. 54). 
-
-7) Change : environ la moitié de la dette est en FCFA et l'activité Moov Africa est en ouguiya/FCFA ; écart de conversion de -427 MDH en 2024. 
-
-8) Actionnaire de contrôle (e& 53 %) et État (22 %) : flottant de 25 % et intérêts minoritaires importants (955 MDH de résultat en 2025). Goodwill de 9 094 MDH soumis à des tests de dépréciation.
+1) Régulation : l'ANRT peut infliger jusqu'à 10 % du CA (le double en cas de récidive). Coût des litiges : 3,3 Md (2020), 2,45 Md (2022), 6,37 Md MAD (2024, ramenés à 4,38). Symétrie des terminaisons d'appel au 01/02/2027, partage passif du FTTH (RFS S1 2026 p. 4-5). 2) Érosion au Maroc : CA -2,4 % et EBITDA -6,6 % en 2025 ; IAM n'est plus que troisième en part de marché mobile ANRT (32,29 % au T4 2025, contre 34,12 % pour Inwi et 33,59 % pour Orange ; 35,29 % en 2023) ; ADSL de 72,5 à 48,8 % en deux ans (DEU 2025 p. 120, 126). 3) Afrique : pression fiscale, instabilité, licences coûteuses (2,2 Md MAD payés en 2025). Mali : parc mobile -15,2 % sur un an à fin juin 2026 ; le goodwill de Sotelma (4 565 MDH, la moitié du total) perdrait sa marge avec +0,8 point de taux ou -12,6 % de flux terminal (DEU 2025 p. 202). IAM garantit 285 M EUR de prêt IFC à cette filiale détenue à 44 %, et 85 M EUR pour le Tchad (p. 249). 4) Dépréciations sociales de 1 150 MDH en 2025 (Centrafrique à 100 %, Niger 686 MDH). Moov Bénin, qui doit acquérir SBIN, perd 270 MDH et a une situation nette de -137 MDH (p. 246-247). 5) Capex d'environ 25 % du CA hors licences. 6) Dette à court terme : 12 998 MDH à moins d'un an au 30/06/2026. 7) Litiges résiduels : REMACOTEM au Mali (DEU 2022 p. 135), absent des rapports 2025 et S1 2026 ; provisions de 849 MDH. 8) Gouvernance : aucun administrateur indépendant au dépôt du DEU 2025, comité d'audit présidé par le directeur financier d'e& (p. 66) ; convention avec l'association Maroc Cultures, présidée par l'ancien président du Directoire, plafond porté de 4,5 à 28 MDH par an (p. 264) ; dirigeants : 58 MDH en 2025, plus 119 MDH d'indemnités de rupture (p. 77). 9) Change FCFA et ouguiya. 10) SBIN et Dataprotect : prix et financement non communiqués.
 
 ## Arguments pour
 
-1) Rentabilité opérationnelle élevée et stable : marge d'EBITDA de 50,4 % en 2025 (Maroc 55,4 %) et de 50,1 % sur 9M 2026 (RFA 2025 p. 9 ; CP T3 2026). 
-
-2) Retour à la croissance en 2026 : CA +5,4 % au S1 et +5,1 % sur 9M, Maroc +2,7 % sur 9M, EBITDA +4,9 %, RNPG +4,3 % hors effet Wana (RFS S1 2026 p. 11 ; CP T3 2026). 
-
-3) Le litige Wana, le plus lourd de l'histoire du groupe, est clos : coût net ramené de 6,37 à 4,38 Md MAD et transformé en partenariat d'infrastructures avec Inwi (CP 27/03/2025 ; RFA 2025 p. 68). 
-
-4) Endettement maîtrisé : dette nette/EBITDA 0,9x fin 2025 et 1,0x en septembre 2026, dette nette/FP 0,71, dette surtout à taux fixe, émission obligataire à 2,37 % (RFA 2025 p. 9, 56). 
-
-5) Dividende 2025 de 4,00 MAD, 2,8 fois celui de 2024, couvert 2,0 fois par le RNPG publié et 2,6 fois par le flux disponible 2025 (RFA 2025 p. 24-25 ; avis 047/26). 
-
-6) Diversification : Moov Africa réalise 52 % du CA (19 150 MDH, +5,3 % à change constant en 2025) avec la croissance de la data mobile et du mobile money (RFA 2025 p. 12). 
-
-7) Relais au Maroc : 5G lancée en novembre 2025, parc FTTH +35 % en 2025 puis +30 % au S1 2026, Data Fixe +12 % au S1 2026 (CP résultats 2025 du 13/02/2026 ; RFA 2025 p. 10 ; CP S1 2026). 
-
-8) Comptes certifiés sans réserve chaque année de 2021 à 2025 ; aucune observation en 2021, puis des observations sur le contrôle fiscal et la décision ANRT (2022), le litige Wana (2023, 2024) et, en 2025, la clôture des litiges du dégroupage et la cession de 7 % de Sotelma (DEU 2021 p. 151 ; DEU 2022 p. 152 ; DEU 2023 p. 157 ; DEU 2024 p. 167 ; DEU 2025 p. 182). 
-
-9) Valorisation, calculée sur le cours de 87,5 MAD du 21/12/2026 : PER 11,0x le BPA publié 2025 et 13,6x l'ajusté ; rendement de 4,6 % sur le dividende de 4 MAD.
+1) Rentabilité opérationnelle élevée et stable : marge d'EBITDA de 50,4 % en 2025 (Maroc 55,4 %) et de 50,1 % sur 9M 2026 (RFA 2025 p. 9 ; CP T3 2026). 2) Retour à la croissance en 2026 : CA +5,4 % au S1 et +5,1 % sur 9M, Maroc +2,7 % sur 9M, EBITDA +4,9 %, RNPG +4,3 % hors effet Wana (RFS S1 2026 p. 11 ; CP T3 2026). 3) Le litige Wana, le plus lourd de l'histoire du groupe, est clos : coût net ramené de 6,37 à 4,38 Md MAD et transformé en partenariat d'infrastructures avec Inwi (CP 27/03/2025 ; RFA 2025 p. 68). 4) Endettement maîtrisé : dette nette/EBITDA 0,9x fin 2025 et 1,0x en septembre 2026, dette nette/FP 0,71, dette surtout à taux fixe, émission obligataire à 2,37 % (RFA 2025 p. 9, 56). 5) Dividende 2025 de 4,00 MAD, 2,8 fois celui de 2024, couvert 2,0 fois par le RNPG publié et 2,6 fois par le flux disponible 2025 (RFA 2025 p. 24-25 ; avis 047/26). 6) Diversification : Moov Africa réalise 52 % du CA (19 150 MDH, +5,3 % à change constant en 2025) avec la croissance de la data mobile et du mobile money (RFA 2025 p. 12). 7) Relais au Maroc : 5G lancée en novembre 2025, parc FTTH +35 % en 2025 puis +30 % au S1 2026, Data Fixe +12 % au S1 2026 (CP résultats 2025 du 13/02/2026 ; RFA 2025 p. 10 ; CP S1 2026). 8) Comptes certifiés sans réserve chaque année de 2021 à 2025 ; aucune observation en 2021, puis des observations sur le contrôle fiscal et la décision ANRT (2022), le litige Wana (2023, 2024) et, en 2025, la clôture des litiges du dégroupage et la cession de 7 % de Sotelma (DEU 2021 p. 151 ; DEU 2022 p. 152 ; DEU 2023 p. 157 ; DEU 2024 p. 167 ; DEU 2025 p. 182). 9) Valorisation, calculée sur le cours de 87,5 MAD du 21/12/2026 : PER 11,0x le BPA publié 2025 et 13,6x l'ajusté ; rendement de 4,6 % sur le dividende de 4 MAD.
 
 ## Arguments contre
 
-1) Pas de croissance sur 5 ans : CA de 36 769 MDH en 2020 et de 36 681 MDH en 2025, RNPG ajusté de 6 014 (2021) à 5 649 (2025) (DEU 2021 p. 138 ; RFA 2025 p. 4, 15). 
-
-2) Activité marocaine en recul : CA Maroc -2,4 % et EBITDA Maroc -6,6 % en 2025 ; parc mobile -2,9 % à fin septembre 2026 (RFA 2025 p. 11 ; CP T3 2026). 
-
-3) Dividende très volatil et en baisse sur longue période : 6,83 MAD (2018), puis 2,19 (2022) et 1,43 (2024) ; la règle des 70 % répercute chaque amende sur l'actionnaire (avis Bourse 2020-2026). 
-
-4) Risque réglementaire récurrent : 3,3 + 2,45 + 4,38 Md MAD payés en litiges et sanctions depuis 2020, soit plus de 10 Md MAD (DEU 2021 p. 146 ; DEU 2022 p. 135 ; CP 27/03/2025). 
-
-5) Le RNPG publié 2025 (6 968) est gonflé par une recette non récurrente : l'ajusté (5 649) recule de 4,3 % et le RNPG 9M 2026 publié baisse de 30 % (RFA 2025 p. 15 ; CP T3 2026). 
-
-6) Investissements lourds : capex d'environ 25 % du CA hors licences (5G, fibre), flux disponible du S1 2026 limité à 786 MDH, dette nette remontée de 17 610 à 21 018 MDH entre décembre 2025 et septembre 2026 (RFS S1 2026 p. 29 ; CP T3 2026). 
-
-7) Exposition aux pays du Sahel et d'Afrique centrale (fiscalité, instabilité, licences) ; dette des filiales 1,5x leur EBITDA (RFA 2025 p. 12). 
-
-8) Écarts de communication : RNPG et RNPG ajusté 2024 différents selon les rapports (1 801 contre 1 792 ; 6 132 contre 5 938) ; dates de paiement du dividende contradictoires entre l'AGO et l'avis de la Bourse.
+1) Pas de croissance sur 5 ans : CA de 36 769 MDH en 2020 et de 36 681 en 2025, RNPG ajusté de 6 014 (2021) à 5 649 (2025). 2) Maroc en recul : CA -2,4 %, EBITDA -6,6 % en 2025 ; CA mobile -9,9 % en deux ans ; troisième part de marché mobile (DEU 2025 p. 120-121). 3) Dividende très volatil : 6,83 MAD (2018), 2,19 (2022), 1,43 (2024), 4,00 (2025). 4) Plus de 10 Md MAD payés en litiges et sanctions depuis 2020. 5) RNPG publié 2025 (6 968) gonflé par une recette non récurrente ; l'ajusté (5 649) recule de 4,9 % en publié et de 4,3 % à change constant (RFA 2025 p. 9). 6) S1 2026 : le « +8,1 % hors Wana » du RNPG repose sur une base 2025 d'environ 2 296 MDH, alors que l'ajusté publié un an plus tôt était de 2 959 ; face à ce chiffre, -16 % (calcul, RFS S1 2026 p. 11 ; S1 2025 p. 17). 7) Investissements lourds, flux disponible de 786 MDH au S1 2026, dette nette de 17 610 à 21 018 MDH entre décembre 2025 et septembre 2026. 8) Comptes sociaux 2025 : résultat courant -21,6 %, 1 150 MDH de dépréciations de filiales (DEU 2025 p. 238, 247). 9) 7 % de Sotelma cédés à l'État malien sans produit dans les comptes sociaux : moins-value de 431,5 MDH (p. 245). 10) Exposition au Sahel. 11) Chiffres comparatifs modifiés d'un rapport à l'autre (RNPG ajusté 2024 : 6 132 puis 5 938).
 
 ## Synthèse
 
@@ -124,24 +78,12 @@ Dette nette/FP = dette nette publiée (y compris IFRS 16) / capitaux propres tot
 
 Sources : DEU 2021 p. 146 ; DEU 2022 p. 146 ; RFA 2024 p. 9, 16 ; RFA 2025 p. 9, 15, 56 ; RFS S1 2026 p. 11, 41.
 
-## Alertes
+## PDF relus en entier le 2026-12-25
 
-- **Correction Fiches** : Fiches ligne 25 (IAM 2025) : RN 5 649 -> 6 968 MDH. 5 649 est le RNPG ajusté (hors rétrocession Wana de +1 320 MDH nets) ; le RNPG publié est 6 968 (BPA 7,93). Conséquences : BPA 6,43 -> 7,93 ; évol. RN -0,049 -> 2,869 ; marge 0,154 -> 0,190 ; dette nette/FP n.d. -> 0,711 ; ROE n.d. -> 0,340. Le RNPG ajusté est conservé dans les Notes. (source : RFA 2025 p. 4, 15, 24)
-- **Correction Fiches** : Fiches ligne 202 (IAM 2024) : RN 6 132 -> 1 801 MDH. 6 132 est le RNPG ajusté (hors indemnité Wana de 6,4 Md MAD) ; le RNPG publié est 1 801 (BPA 2,05). Aussi : CA 36 700 -> 36 699 ; évol. CA 0,012 (change constant) -> -0,002 ; évol. RN -0,01 -> -0,659 ; BPA n.d. -> 2,05 ; marge 0,167 -> 0,049 ; dette nette/FP n.d. -> 1,20 ; ROE n.d. -> 0,121. (source : RFA 2024 p. 4, 16 ; RFA 2025 p. 24)
-- **Correction Fiches** : Fiches ligne 102 (IAM 2022) : BPA 6,6 -> 3,13 MAD (RNPG 2 750 / 879,1 M actions) ; DPA 2,2 -> 2,19 MAD ; ROE 0,418 -> 0,198 ; ajout évol. CA -0,002, évol. RN -0,542, dette nette/FP 0,909. Fiches ligne 103 (2023) : BPA 6 -> 6,01 ; dette nette/FP 0,779. (source : DEU 2022 p. 138 ; RFA 2024 p. 4 ; avis 093/23)
-- **Correction Fiches** : Ajout de deux lignes Fiches IAM : exercice 2021 (CA 35 790, RNPG 6 008, BPA 6,83, DPA 4,78) et S1 2026 (CA 19 009, RNPG 2 482, BPA 2,82). Choix : la colonne Résultat net reprend le RNPG publié ; l'ajusté figure dans les Notes (écarts importants en 2022, 2024 et 2025 à cause des litiges ANRT et Wana). (source : DEU 2021 p. 138 ; RFS S1 2026 p. 23)
-- **Incohérence** : RNPG 2024 publié : 1 801 MDH dans les états financiers (RFA 2024 p. 4 et 24 ; RFA 2025 p. 4 et 24) mais 1 792 dans le tableau ajusté et l'annexe 1 du RFA 2025 (p. 9 et 15). RNPG ajusté 2024 : 6 132 dans le RFA 2024 (p. 9-16, ajustements Wana -4 146, IS -153, licences -31) puis 5 938 dans le RFA 2025 (p. 15, seul l'ajustement Wana est conservé). Le CA 2024 passe aussi de 36 699 à 36 704 et l'EBITDA de 19 197 à 19 188 dans le tableau de bord 2025. (source : RFA 2024 p. 9, 16 ; RFA 2025 p. 9, 15, 24)
-- **Incohérence** : Date de paiement du dividende 2025 : la résolution de l'AGO du 26/03/2026 et le DEU 2025 (p. 57) indiquent un paiement « à partir du 1er juin 2026 », alors que l'avis de la Bourse 047/26 fixe le détachement au 04/09/2026 et le paiement au 15/09/2026 (cohérent avec le tableau des flux S1 2026 : aucun dividende versé au 30/06). Montant de 4,00 MAD identique ; Dividendes.csv correct. (source : Avis convocation AGO 26/03/2026 ; DEU 2025 p. 57 ; avis 047/26 ; RFS S1 2026 p. 29)
-- **Lecture PDF** : Index ef : IAM_conso_S1_18.pdf est rangé en 2011 (titre « 2011 - Rapports consolidés 1er semestre ») mais contient les comptes consolidés du S1 2018. Doublons : IAM_RFS_S1_2020 = IAM_RFS_S1_2020_0, IAM_RFA_2019 = IAM_RFA_2019_0, IAM_2015 = IAM_2015_0. Avis_Maroc_Telecom_AGO_31_03_22.pdf porte sur l'AGO du 31/03/2023. IAM_2012.pdf (scan de journal) est illisible ; IAM_conso_2012.pdf, partiellement lisible le 22/12, a été relu par OCR à 300 dpi le 23/12 (compte de résultat et bilan lisibles). L'avis du programme de rachat 2025 n'est pas dans l'index (seul le contrat de liquidité 033/25 y figure). (source : index_ef.csv, index_cp.csv, index_avis.csv)
-
-## Vérification du 2026-12-23
-
-Contrôle indépendant : 52 PDF d'états financiers (2009 à S1 2026) retéléchargés et relus (OCR à 300 dpi pour les trois scans 2012-2013), communiqués cités retéléchargés (CP T3 2026 relu par OCR). Les six lignes Fiches (2021 à 2025 et S1 2026) sont conformes aux états financiers : CA, RNPG publié, BPA, évolutions, marge (RNPG/CA), ROE (RNPG/FP part du groupe), dette nette/FP recalculés. Fiche 2025 : RNPG publié 6 968 MDH (RFA 2025 p. 4, 24 ; 6 969 dans le tableau de bord p. 9 et l'annexe 1 p. 15, dont Wana +1 320), BPA 7,93, ROE 6 968/20 478 = 0,340, dette nette/FP 17 610/24 785 = 0,711, évol. RN 6 968/1 801 - 1 = +286,9 %. Fiche 2024 : RNPG 1 801 (RFA 2024 p. 4, 16), BPA 2,05, ROE 1 801/14 908 = 0,121, dette nette/FP 22 436/18 702 = 1,20.
-
-Corrections faites :
-- Fiche 2024 (Notes) : « capex 11 663 (dont licences 3 549) » mélangeait deux mesures -> capex décaissés 11 663 (RFA 2024 p. 26) ; capex comptables 11 164 dont fréquences et licences 3 549 (RFA 2024 p. 9).
-- Analyses : source du parc FTTH +35 % en 2025 = CP résultats 2025 du 13/02/2026 (et non le RFA 2025) ; BPA ajusté 2025 de 6,43 MAD signalé comme calculé (non publié) ; observations des CAC précisées (aucune en 2021 ; en 2025, aussi la cession de 7 % de Sotelma) ; date de paiement du dividende 2019 : 12/08/2020 selon l'avis 057/20 mais 02/06/2020 selon les DEU 2020, 2021 et 2025.
-- Lecture PDF : rapports semestriels S1 2022, S1 2024 et S1 2025 : la conclusion d'examen limité est sans réserve mais avec une observation (contrôle fiscal et ANRT ; litige Wana ; dégroupage et Sotelma) ; S1 2020 : RNPG publié 1 969 MDH ajouté, RNPG ajusté 3 006 = -0,5 % (+1,5 % à change constant) ; comptes consolidés 2012 relus (CA 29 849, RN 7 279, RNPG 6 705, BPA 7,6, FP part du groupe 16 294) ; REMACOTEM : 2 823 MDH pour l'ensemble des opérateurs, dont 933 MDH pour Sotelma.
+- [MAROC TELECOM - 2026 - Rapports 1er semestre](https://github.com/elouaragli/bourse-officielle/releases/download/ammc-ef-2026/Maroc_Telecom_RFS_S1_26.pdf). Pages lues : 50/50. CAC : examen limité sans réserve ni observation (p. 8-9). Litiges : provisions 800 MDH (p. 42). Engagements donnés : 6 441 MDH contre 4 489 (p. 43). Conventions : aucune nouvelle ; garantie du prêt IFC de Sotelma, Maroc Cultures, FRMA, e& (p. 18-20). Post-clôture : néant (p. 43). Le « +8,1 % hors Wana » du RNPG (p. 11) repose sur une base S1 2025 d'environ 2 296 MDH, contre 2 959 d'ajusté publié. p. 23-29 états, p. 41 dette.
+- [MAROC TELECOM - 2025 - Rapports annuels](https://github.com/elouaragli/bourse-officielle/releases/download/ammc-ef-2025/Maroc_Telecom_RFA_2025.pdf). Pages lues : 90/90. CAC : sans réserve, observation sur la clôture du dégroupage et Sotelma (p. 73-77, 85-89). Litiges : provisions 849 MDH (p. 54). Engagements donnés : 4 489 MDH (p. 67-68). Conventions : rapport spécial absent de cette version (voir ligne 492) ; dirigeants 177 MDH, dont 119 d'indemnités de fin de contrat (p. 66). Post-clôture : néant (p. 70). p. 23-25 états, p. 79-90 comptes sociaux. Corrections : 2026-12-25 : RNPG ajusté -4,3 % → -4,9 % publié, -4,3 % à change constant (p. 9) ; prêt IFC de 370 M EUR « Mali » → Mali et Tchad (p. 58) ; licences africaines 2024 : 3,5 Md comptabilisés, 1 840 MDH payés (p. 12).
+- [MAROC TELECOM - 2025 - Rapports annuels](https://github.com/elouaragli/bourse-officielle/releases/download/ammc-ef-2025/Maroc_Telecom_Document_enregistrement_universel_2025.pdf). Pages lues : 292/292. CAC : sans réserve, observation (p. 182-184, 232-234), rapport spécial p. 258-264. Litiges : seul Wana est cité, clos ; provisions 849 MDH (p. 213, 228). Engagements donnés : 4 489 MDH en consolidé, 6 744 en social, dont garanties IFC Mali 2 976 et Tchad 851 (p. 227, 249). Conventions : Maroc Cultures 28 MDH (p. 264), Gabon Telecom solde 448,8 MDH (p. 263), prêts et avances aux filiales. Exercices fiscaux 2022-2025 non prescrits (p. 254). Post-clôture : néant (p. 229). Corrections : 2026-12-25 : mêmes corrections que la ligne 491 (p. 12, 172, 174, 249).
+- [MAROC TELECOM - 2025 - Rapports 1er semestre](https://github.com/elouaragli/bourse-officielle/releases/download/ammc-ef-2025/Maroc_Telecom_RFS_2025_0.pdf). Pages lues : 49/49. CAC : examen limité sans réserve, observation dégroupage et Sotelma (p. 8-9). Litiges : Wana clos, +2 Md MAD (p. 40). Engagements donnés : 11 218 MDH (p. 41). Conventions : garantie IFC Sotelma (p. 18), Maroc Cultures jusqu'à 28 MDH par an (p. 20). Post-clôture : néant (p. 41). Corrections : Auparavant : ajout de l'observation des CAC (p. 8-9). 2026-12-25 : prêt IFC pour le Tchad et le Mali (p. 5).
 
 ## Sources
 
@@ -169,7 +111,7 @@ Corrections faites :
 - Avis Bourse 027/25 et 028/25 (suspension et reprise) : https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2025/av-2025-027_fr.pdf
 - Avis Bourse 028/26 (programme de rachat 2026-2027) : https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2026/av-2026-028_fr.pdf
 - Cours du 21/12/2026 (87,5 MAD, 879 095 340 titres) : data/officiel/cours_officiels.csv
-
-Liste complète des 155 PDF lus : voir lecture_pdf dans out/lecture_IAM.json.
 - CP Dataprotect 22/12/2026 (p. 1-2) : https://github.com/elouaragli/bourse-officielle/releases/download/ammc-cp-2026-2/CP_IAM_accord_controle_Dataprotect.pdf
 - CP SBIN 23/12/2026 (p. 1) : https://github.com/elouaragli/bourse-officielle/releases/download/ammc-cp-2026-2/CP_IAM_alliance_strategique_SBIN.pdf
+
+Faits et arguments chiffrés tirés des documents officiels, sans recommandation d'achat ou de vente.

@@ -1,10 +1,10 @@
 # SOCIETE METALLURGIQUE D'IMITER (SMI)
 
-Statut : Vérifié
+Statut : Lu, à vérifier (relecture intégrale à faire)
 
 Lu le 2026-12-21
 
-Vérifié le 2026-12-22
+Vérifié le 2026-12-22 (ancienne méthode partielle)
 
 Comptes sociaux uniquement (pas de consolidé publié). Montants en MDH.
 

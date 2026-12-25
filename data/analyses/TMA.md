@@ -1,10 +1,10 @@
 # TOTALENERGIES MARKETING MAROC (TMA)
 
-Statut : Vérifié
+Statut : Lu, à vérifier (relecture intégrale à faire)
 
 Lu le 2026-12-23
 
-Vérifié le 2026-12-24
+Vérifié le 2026-12-24 (ancienne méthode partielle)
 
 Comptes consolidés IFRS, RNPG. Montants en MDH sauf mention. Cotée depuis le 29/05/2015. 8 960 000 actions.
 

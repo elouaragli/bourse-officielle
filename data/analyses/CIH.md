@@ -1,6 +1,6 @@
 # CREDIT IMMOBILIER ET HOTELIER - CIH Bank (CIH)
 
-Statut : Vérifié  
+Statut : Lu, à vérifier (relecture intégrale à faire)
 Lu le 2026-12-21  
 Vérifié le 2026-12-22  
 Base : comptes consolidés IFRS (CA = PNB), montants en MDH.

@@ -1,10 +1,10 @@
 # CMGP GROUP (CMG)
 
-Statut : Vérifié
+Statut : Lu, à vérifier (relecture intégrale à faire)
 
 Lu le 2026-12-22
 
-Vérifié le 2026-12-23
+Vérifié le 2026-12-23 (ancienne méthode partielle)
 
 Comptes consolidés IFRS (sauf mention « social »). Montants en MDH. Historique officiel disponible depuis 2023 (introduction en bourse le 16/12/2024). Ne pas confondre avec « CMG », la filiale hôtelière de Risma.
 

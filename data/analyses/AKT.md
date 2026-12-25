@@ -1,10 +1,10 @@
 # AKDITAL (AKT)
 
-Statut : Vérifié
+Statut : Lu, à vérifier (relecture intégrale à faire)
 
 Lu le 2026-12-23
 
-Vérifié le 2026-12-24
+Vérifié le 2026-12-24 (ancienne méthode partielle)
 
 Comptes consolidés (normes marocaines), RNPG. Montants en MDH. Société cotée depuis le 14/12/2022. Les pages citées pour les RFA sont des pages PDF (une page PDF = deux pages imprimées).
 
