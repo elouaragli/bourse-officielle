@@ -11,7 +11,7 @@ Statuts : « Lu, à vérifier » (première lecture) puis « Vérifié » (tous 
 | [LHM](LHM.md) | HOLCIM MAROC S.A (ex-LafargeHolcim Maroc) | Vérifié | 2026-12-21 | 2026-12-25 | 69 |
 | [CIH](CIH.md) | CREDIT IMMOBILIER ET HOTELIER (CIH Bank) | Lu, à vérifier | 2026-12-21 | – | 114 |
 | [AFI](AFI.md) | AFRIC INDUSTRIES S.A. | Lu, à vérifier | 2026-12-21 | – | 62 |
-| [IAM](IAM.md) | ITISSALAT AL-MAGHRIB (Maroc Telecom) | Lu, à vérifier | 2026-12-22 | – | 157 |
+| [IAM](IAM.md) | ITISSALAT AL-MAGHRIB (Maroc Telecom) | Lu, à vérifier | 2026-12-22 | – | 157 (2 relus en entier le 2026-12-27) |
 | [VCN](VCN.md) | VICENNE | Vérifié | 2026-12-22 | 2026-12-25 | 20 |
 | [MUT](MUT.md) | MUTANDIS SCA | Vérifié | 2026-12-22 | 2026-12-25 | 120 |
 | [CMG](CMG.md) | CMGP GROUP | Lu, à vérifier | 2026-12-22 | – | 35 |
