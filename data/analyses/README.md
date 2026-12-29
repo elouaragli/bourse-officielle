@@ -16,7 +16,7 @@ Statuts : « Lu, à vérifier » (première lecture) puis « Vérifié » (tous 
 | [MUT](MUT.md) | MUTANDIS SCA | Vérifié | 2026-12-22 | 2026-12-25 | 120 |
 | [CMG](CMG.md) | CMGP GROUP | Lu, à vérifier | 2026-12-22 | – | 35 |
 | [CMA](CMA.md) | CIMENTS DU MAROC | Lu, à vérifier | 2026-12-23 | – | 139 |
-| [DHO](DHO.md) | DELTA HOLDING | Lu, à vérifier | 2026-12-23 | – | 126 |
+| [DHO](DHO.md) | DELTA HOLDING | Lu, à vérifier | 2026-12-23 | – | 126 (3 relus en entier le 2026-12-29 : RFS S1 2026, RFA 2025, RFS S1 2025) |
 | [AKT](AKT.md) | AKDITAL | Lu, à vérifier | 2026-12-23 | – | 65 |
 | [TMA](TMA.md) | TOTALENERGIES MARKETING MAROC | Lu, à vérifier | 2026-12-23 | – | 123 |
 | [NKL](NKL.md) | ENNAKL AUTOMOBILES | Lu, à vérifier | 2026-12-24 | – | 134 |

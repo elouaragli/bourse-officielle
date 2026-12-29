@@ -97,6 +97,26 @@ Au cours de 43,00 MAD (22/12/2026), la capitalisation atteint 3 767 MDH, soit 12
 - Publications, cellule E107 (CP S1 2026 p. 1 (le mot « record » n'y figure pas) ; carnets supérieurs : 5 512 MDH fin 2016 (CP S2-16 p. 1), 5 422 MDH fin 2018 (CP S2-18 p. 1))
 - Dividendes, cellule J255 (RFA 2021 p. 56)
 
+## Relecture complète du 2026-12-29 (RFS S1 2026, RFA 2025, RFS S1 2025)
+
+Pages lues : RFS S1 2026 37/37 ; RFA 2025 115/115 (lecture en trois blocs p. 1-40, 41-80, 81-115) ; RFS S1 2025 39/39. Les trois PDF passent à « Vérifié » dans la feuille ; la fiche reste « Lu, à vérifier » (documents 2009-2024 et communiqués non relus en entier). La feuille reste la référence : les corrections ci-dessous y sont aussi intégrées aux rubriques Dividende, Solidité financière et Risques.
+
+Corrections de texte :
+- Report à nouveau : « ramené de 641,3 à 620,3 MDH après affectation (RFA 2025 p. 40) » : 641,3 est introuvable dans le RFA 2025. 620,3 MDH est le report antérieur à l'affectation 2025 ; après affectation il est de 786,0 MDH (RFA 2025 p. 61), soit 785,998 MDH au bilan du 30/06/2026 (RFS S1 2026 p. 22).
+- Provisions pour risques et charges (381,2 MDH fin 2025) : la nature (pénalités de retard sur marchés) n'est pas détaillée dans les notes du RFA 2025 (p. 19), du RFS S1 2025 ni du RFS S1 2026.
+- Convention HF International (ligne de crédit jusqu'à 200 MDH) : absente du rapport spécial 2025 (p. 47-48), qui ne cite que des prestations ; source retenue : CP post AGM 2023.
+- Dividendes reçus des filiales en 2024 (149,6 MDH) : non retrouvés dans le RFA 2025, à contrôler dans le RFA 2024. BPA 2025 de 3,51 MAD : calculé, non imprimé.
+
+Annexes (litiges, engagements, conventions, CAC) :
+- CAC : aucune réserve ni observation. Consolidés 2025 sans réserve et sans question clé (p. 23-24, 17/03/2026) ; sociaux 2025 sans réserve avec un point clé sur les titres de participation (p. 42-43) ; examens limités S1 2025 (22/09/2025) et S1 2026 (17/09/2026) sans observation.
+- Engagements hors bilan : néant au social (RFA 2025 p. 34-35 ; RFS S1 2026 p. 29) ; pas d'état consolidé.
+- Litiges : aucune mention dans les comptes ; 6 litiges sociaux (salariés) en 2025 contre 7 en 2024 (RFA 2025 p. 106).
+- Conventions réglementées 2025 : aucune nouvelle ; prestations de la holding de 88,46 MDH (animation, appui et contrôle 87,06 ; fonctions support 1,41), supérieures à son CA social de 84,1 MDH (p. 47, 60).
+- Contrôle fiscal : aucune mention. Événements postérieurs : néant.
+- S1 2026 : dividendes reçus des filiales 163,8 MDH (285,9 au S1 2025) ; comptes courants sur filiales 1 211,7 MDH nets (956,9 fin 2025) ; BFR -246,9 MDH (fournisseurs 427,1 contre 593,0) ; autres provisions 368,5 MDH ; clients à plus d'un an 780,2 MDH bruts (RFS S1 2026 p. 12, 17-18, 21, 23).
+
+Incohérences internes aux documents : investissements 2025 de 125 MMAD au texte (p. 59, 81) contre 191,8 MDH au tableau de flux (p. 13) ; capital au 31/12/2024 totalisant 85,1 M de titres au lieu de 87,6 M (RFA 2025 p. 39) ; tableau de flux du S1 2025 sans ligne de dividendes à la mère alors que le total implique environ -224 MDH (RFS S1 2025 p. 12) ; acquisitions d'immobilisations 40,1 MDH au tableau de flux du S1 2026 contre 24 MMAD au texte (p. 12, 36).
+
 ## Documents utilisés
 
 RFA 2025 (p. 5-6, 10-27, 40-48, 52-62, 81, 109) ; RFA 2024 (p. 10-13, 16, 22-24, 28, 60-62) ; RFA 2023 (p. 10-13, 19, 21-22 OCR, 26, 39, 41 OCR, 57) ; RFA 2022 (p. 10-13, 21-22, 26, 57) ; RFA 2021 (p. 9-12, 18-21, 25, 38, 56) ; RFA 2020 (p. 9-12, 36, lecture rapide) ; RFS S1 2026 (p. 5-6, 9-12, 17-23, 33 OCR, 36-37) ; RFS S1 2025 (p. 11-12) ; RFS S1 2021-2024 (lecture rapide) ; CP résultats 2020-2025 ; CP S1 2021-2026 ; CP trimestriels 2021-2026 ; CP ISOSIGN (30/03 et 23/04/2024) ; CP post AGM 2020, 2023 et 2026 ; avis Bourse 059/22, 065/23, 071/24, 059/25, 080/25, 037/26 ; PDF 2009-2019 en lecture rapide ; cours_officiels.csv (22/12/2026).
