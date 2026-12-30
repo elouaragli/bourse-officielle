@@ -2,7 +2,7 @@ name: Collecte web (casablancabourse, MarocBoursier, AMMC, MASI)
 
 on:
   schedule:
-    - cron: "50 16 * * 1-5"   # vers 17h50 heure du Maroc, du lundi au vendredi (avant l'analyse de 18h40)
+    - cron: "45 15 * * 1-5"   # vers 16h45 heure du Maroc (apres la cloture), en avance car GitHub retarde souvent les taches planifiees
   workflow_dispatch: {}        # bouton "Run workflow" pour lancer un test a la main
   push:
     branches: [main]
