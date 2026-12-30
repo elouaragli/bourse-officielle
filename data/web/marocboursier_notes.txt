@@ -1,0 +1,845 @@
+Source : https://marocboursier.com/note/
+Collecte (UTC) : 2026-12-30T20:53:33+00:00
+
+MAROCBOURSIER
+MOROCCO VERIFIED INVESTING
+SÉANCE TERMINÉE
+Reprise jeudi à 9 h 30
+MASI
+16 310,72
++0.44%
+MASI 20
+1 214,62
++0.49%
+Graphiques & Actions
+Actualités
+Advanced Charts
+Notes MarocBoursier
+Sentiment
+Sondages
+Livre
+Chat Boursier
+Simulateurs
+Contact
+المستثمر المغربي
+MAROCBOURSIER
+✕
+CONNEXION / INSCRIPTION
+Graphiques & Actions
+Actualités
+Advanced Charts
+Notes MarocBoursier
+Sentiment
+Sondages
+Livre
+Chat Boursier
+Simulateurs
+Contact
+MAROCBOURSIER · NOTES
+Tableau des notes
+
+67 sociétés cotées, notées sur la même grille : qualité, prix, risque. Méthode publiée, couverture affichée.
+
+Photo du 30/12/2026
+66 sociétés notées sur 67
+MASI 16 310,72 · −12,6 % sur un an
+RÉPARTITION DES LETTRES
+Cliquez une lettre pour filtrer
+A
+20
+B
+11
+C
+8
+D
+15
+E
+12
+Rechercher une société
+Filtrer par groupe
+Tous les groupes
+Banques
+Assurances
+Foncières
+Promotion immobilière
+Construction
+Matériaux
+Santé
+Informatique
+Agroalimentaire
+Mines
+Énergie
+Distribution
+Transport
+Chimie
+Singleton
+67 sociétés
+Vue d’ensemble
+Valorisation
+Rentabilité
+Risque
+Performance
+
+Une lettre de A à E situe une société par rapport aux autres, à une date. Elle résume trois notes : Qualité 40 %, Prix 40 %, Risque 20 %. Chaque ligne mène à la page de la société.
+
+SOCIÉTÉ
+	
+LETTRE
+i
+	
+NOTE / 100
+↓
+i
+	
+GROUPE
+i
+	
+QUALITÉ
+i
+	
+PRIX
+i
+	
+RISQUE
+i
+	
+COUVERTURE
+i
+	
+ÉVOLUTION
+i
+
+
+SMI
+SMI
+	A	78,2	Mines	
+18,2	
+15,2	
+11,4	100 %	—
+
+ARD
+ARADEI
+	A	77,2	Foncières	
+17,4	
+15,8	
+10,8	100 %	—
+
+NKL
+Ennakl
+	A	75,5	Distribution	
+11,1	
+17,6	
+18,1	82 %	—
+
+SBM
+Boissons du Maroc
+	A	74,1	Agroalimentaire	
+15,7	
+14,4	
+13,9	82 %	—
+
+CMA
+Ciments du Maroc
+	A	68,9	Matériaux	
+15,1	
+11,5	
+15,7	82 %	—
+
+AFI
+Afric Industries
+	A	68,6	Matériaux	
+10,7	
+16,1	
+15,0	100 %	—
+
+MUT
+MUT
+	A	68,1	Agroalimentaire	
+10,5	
+16,4	
+14,3	73 %	—
+
+IAM
+Maroc Telecom
+	A	65,7	singleton	
+13,2	
+12,6	
+14,1	77 %	—
+
+LHM
+HOLCIM MAROC
+	A	64,2	Matériaux	
+11,4	
+13,2	
+15,0	100 %	—
+
+DHO
+Delta Holding
+	A	63,3	Construction	
+7,5	
+18,3	
+11,7	82 %	—
+
+ATW
+AWB
+	A	62,8	Banques	
+14,7	
+6,7	
+20,0	100 %	—
+
+VCN
+Vicenne
+	A	62,7	Santé	
+13,9	
+10,4	
+14,1	95 %	—
+
+S2M
+S2M
+	A	62,5	Informatique	
+16,2	
+10,6	
+8,9	95 %	—
+
+COL
+Colorado
+	A	61,9	Chimie	
+11,0	
+12,4	
+15,1	77 %	—
+
+TMA
+TotalEnergies
+	A	60,1	Énergie	
+9,5	
+14,0	
+13,1	100 %	—
+
+CMG
+CMGP
+	A	59,4	singleton	
+13,5	
+9,9	
+12,6	92 %	—
+
+IMO
+Immorente
+	A	59,4	Foncières	
+8,2	
+13,3	
+16,4	100 %	↑ B → A
+
+DRI
+Dari Couspate
+	A	59,0	Agroalimentaire	
+12,9	
+10,3	
+12,6	100 %	—
+
+ADI
+ALLIANCES
+	B	58,9	Promotion immobilière	
+10,1	
+13,6	
+11,5	69 %	—
+
+RIS
+Risma
+	A	58,9	singleton	
+13,9	
+10,1	
+10,9	100 %	—
+
+MAB
+Maghrebail
+	B	57,9	singleton	
+7,8	
+17,5	
+7,3	100 %	—
+
+CDM
+Crédit du Maroc
+	A	57,6	Banques	
+11,9	
+13,3	
+7,2	100 %	↑ B → A
+
+BOA
+BANK OF AFRICA
+	B	57,2	Banques	
+8,9	
+13,3	
+12,8	100 %	—
+
+CAP
+Cash Plus
+	B	57,0	singleton	
+16,2	
+5,0	
+14,6	100 %	↑ C → B
+
+DYT
+Disty
+	B	56,7	Informatique	
+9,0	
+13,8	
+11,1	100 %	—
+
+ALM
+ALM
+	B	55,9	Construction	
+8,8	
+15,0	
+8,3	73 %	—
+
+CIH
+CIH
+	B	55,7	Banques	
+6,7	
+16,7	
+8,9	93 %	—
+
+ATL
+AtlantaSanad
+	B	55,6	Assurances	
+9,7	
+10,0	
+16,2	100 %	↑ D → B
+
+OUL
+Oulmès
+	B	55,6	Agroalimentaire	
+15,2	
+11,3	
+2,6	100 %	—
+
+MSA
+Marsa Maroc
+	B	55,3	Transport	
+16,1	
+3,1	
+16,9	82 %	—
+
+ZDJ
+Zellidja
+	B	55,0	Distribution	
+12,0	
+14,2	
+2,6	100 %	—
+
+GAZ
+Afriquia Gaz
+	C	53,5	Énergie	
+8,3	
+11,9	
+13,1	100 %	↓ B → C
+
+CSR
+Cosumar
+	C	52,6	Agroalimentaire	
+8,6	
+10,2	
+15,0	82 %	↓ B → C
+
+CTM
+CTM
+	C	52,4	Transport	
+10,0	
+12,6	
+7,2	79 %	—
+
+M2M
+M2M
+	C	52,3	Informatique	
+12,5	
+10,6	
+6,1	95 %	—
+
+NEJ
+Auto Nejma
+	C	51,9	Distribution	
+15,7	
+5,8	
+8,9	100 %	—
+
+TGCC
+TGCC
+	C	51,5	Construction	
+11,7	
+6,7	
+14,7	82 %	↑ D → C
+
+T2S
+T2S
+	C	51,4	Santé	
+14,6	
+5,0	
+12,2	100 %	—
+
+CFG
+CFG
+	D	51,1	Banques	
+18,6	
+1,1	
+11,7	100 %	—
+
+AGM
+AGMA
+	D	49,9	singleton	
+12,9	
+8,9	
+6,3	100 %	—
+
+SRM
+SRM
+	C	49,9	Distribution	
+8,1	
+12,9	
+7,9	100 %	—
+
+AKT
+AKT
+	D	49,1	Santé	
+14,0	
+4,4	
+12,3	82 %	—
+
+SOT
+Sothema
+	D	49,1	Santé	
+13,1	
+5,5	
+11,9	82 %	—
+
+ADH
+ADDOHA
+	D	48,1	Promotion immobilière	
+11,1	
+7,2	
+11,5	82 %	—
+
+BCP
+Banque Populaire
+	D	47,8	Banques	
+4,2	
+11,1	
+17,2	93 %	—
+
+WAA
+Wafa Assurance
+	D	47,0	Assurances	
+10,6	
+7,5	
+10,8	100 %	↑ E → D
+
+DWY
+Disway
+	D	46,5	Informatique	
+6,2	
+11,2	
+11,7	100 %	—
+
+MLE
+Maroc Leasing
+	D	46,1	singleton	
+6,4	
+15,0	
+3,3	100 %	—
+
+SID
+Sonasid
+	D	45,5	Matériaux	
+8,4	
+8,0	
+12,7	100 %	—
+
+JET
+Jet Contractors
+	D	45,0	Construction	
+9,5	
+8,3	
+9,4	82 %	—
+
+MNG
+Managem
+	D	44,6	Mines	
+16,0	
+1,9	
+8,8	100 %	—
+
+SNA
+Stokvis
+	D	41,7	Distribution	
+9,2	
+5,8	
+11,7	55 %	↑ E → D
+
+CMT
+CMT
+	D	41,6	Mines	
+14,3	
+2,3	
+8,4	100 %	—
+
+ATH
+Auto Hall
+	D	40,6	Distribution	
+5,7	
+8,2	
+12,8	77 %	—
+
+HPS
+HPS
+	E	36,6	Informatique	
+8,1	
+3,8	
+12,8	100 %	—
+
+MOX
+Maghreb Oxygène
+	E	36,1	Chimie	
+5,8	
+10,0	
+4,5	100 %	—
+
+FBR
+Fenie Brossette
+	E	35,9	Distribution	
+7,9	
+4,8	
+10,5	100 %	—
+
+RDS
+DAR SAADA
+	E	35,8	Promotion immobilière	
+5,3	
+7,2	
+10,8	77 %	—
+
+SGTM
+SGTM
+	E	35,1	Construction	
+12,5	
+1,7	
+6,7	69 %	—
+
+TQM
+TAQA
+	E	33,6	Énergie	
+5,4	
+4,9	
+13,0	86 %	—
+
+SNP
+SNEP
+	E	31,8	Chimie	
+1,6	
+10,4	
+7,8	74 %	—
+
+SAH
+Sanlam Maroc
+	E	31,4	Assurances	
+11,4	
+1,7	
+5,2	93 %	—
+
+UMR
+UMR
+	E	29,4	Agroalimentaire	
+6,4	
+6,1	
+4,4	87 %	—
+
+BMCI
+BMCI
+	E	21,8	Banques	
+2,8	
+7,8	
+0,6	100 %	—
+
+EQD
+EQDOM
+	E	18,6	singleton	
+3,0	
+4,2	
+4,2	100 %	—
+
+LES
+Lesieur
+	E	13,1	Agroalimentaire	
+1,8	
+0,6	
+8,3	82 %	—
+
+IBC
+IB Maroc
+	–	n.d.	singleton	
+n.d.	
+n.d.	
+2,2	19 %	—
+
+n.d. — non disponible : la donnée devrait exister mais n'est pas publiée, ou pas encore. La mesure compte comme manquante.
+·
+n.s. — non significatif : la valeur existe mais n'a pas de sens, un rapport cours sur fonds propres quand les fonds propres sont négatifs, par exemple.
+·
+n.a. — non applicable : la mesure n'a pas de sens pour ce métier ou pour cette ancienneté de cotation, une croissance sur trois ans pour une société cotée depuis un an.
+
+LA COTE EN UN REGARD
+Rentabilité contre prix
+
+Chaque point est une société : sa rentabilité sur fonds propres en abscisse, son prix rapporté aux fonds propres en ordonnée. Les pointillés marquent les médianes de la cote.
+
+0,5×
+1×
+2×
+5×
+10×
+20×
+-40
+-30
+-20
+-10
+0
+10
+20
+30
+40
+50
+60
+ROE, % — EXERCICE DE RÉFÉRENCE
+P/B, ÉCHELLE LOGARITHMIQUE
+PEU RENTABLE, CHÈRE
+RENTABLE, CHÈRE
+PEU RENTABLE, BON MARCHÉ
+RENTABLE, BON MARCHÉ
+médiane ROE 14,5 %
+médiane P/B 2,66×
+ATW
+MNG
+IAM
+MSA
+BCP
+BOA
+LHM
+SGTM
+TQM
+TGCC
+A
+19
+B
+11
+C
+7
+D
+14
+E
+12
+
+63 points sur 67 sociétés. Hors carte : CMG (P/B n.d.), CTM (P/B n.d.), IBC (ROE n.d.), SNA (ROE n.s.) — ROE ou P/B sans objet ou non disponible.
+
+PAR GROUPE
+Les quatorze groupes de la cote
+
+Les lettres de chaque société du groupe, la note médiane, et la performance boursière pondérée par la capitalisation sur un an.
+
+GROUPE	SOCIÉTÉS	LETTRES	NOTE MÉDIANE	1 AN	ÉCART AU MASI
+Banques	7	
+A
+A
+B
+B
+D
+D
+E
+	55,7	−10,7 %	+1,9 pts
+Assurances	3	
+B
+D
+E
+	47,0	−0,3 %	+12,3 pts
+Foncières	2	
+A
+A
+	68,3	−1,2 %	+11,4 pts
+Promotion immobilière	3	
+B
+D
+E
+	48,1	−11,6 %	+1,0 pts
+Construction	5	
+A
+B
+C
+D
+E
+	51,5	−37,3 %	−24,7 pts
+Matériaux	4	
+A
+A
+A
+D
+	66,4	−19,6 %	−7,1 pts
+Santé	4	
+A
+C
+D
+D
+	50,3	−18,6 %	−6,0 pts
+Informatique	5	
+A
+B
+C
+D
+E
+	52,3	−12,1 %	+0,5 pts
+Agroalimentaire	7	
+A
+A
+A
+B
+C
+E
+E
+	55,6	−14,8 %	−2,2 pts
+Mines	3	
+A
+D
+D
+	44,6	+67,0 %	+79,5 pts
+Énergie	3	
+A
+C
+E
+	53,5	−32,2 %	−19,6 pts
+Distribution	7	
+A
+B
+C
+C
+D
+D
+E
+	49,9	−24,4 %	−11,8 pts
+Transport	2	
+B
+C
+	53,9	−18,9 %	−6,3 pts
+Chimie	3	
+A
+E
+E
+	36,1	−34,1 %	−21,6 pts
+DIVERGENCES
+Chère pour qui ?
+
+Une société peut sembler chère face aux autres et bon marché face à son propre passé, ou l’inverse. Les trois écarts les plus nets de chaque côté.
+
+Chères face à la cote, pas face à leur histoire
+E
+HPS
+HPS
+Cherté face à la cote
+81 / 100
+Cherté face à son histoire
+8 / 100
+D
+AKT
+AKT
+Cherté face à la cote
+78 / 100
+Cherté face à son histoire
+25 / 100
+E
+SNP
+SNEP
+Cherté face à la cote
+48 / 100
+Cherté face à son histoire
+0 / 100
+Bon marché face à la cote, chères face à leur histoire
+B
+ZDJ
+Zellidja
+Cherté face à la cote
+29 / 100
+Cherté face à son histoire
+83 / 100
+D
+DWY
+Disway
+Cherté face à la cote
+44 / 100
+Cherté face à son histoire
+79 / 100
+B
+ALM
+ALM
+Cherté face à la cote
+25 / 100
+Cherté face à son histoire
+58 / 100
+COMPRENDRE LA NOTE
+Quatre questions
+Pourquoi une lettre change-t-elle sans publication ?
+
+La note est relative : elle situe chaque société par rapport aux 65 autres, et les cours bougent à chaque séance. Une lettre peut aussi changer quand une voisine de groupe est réévaluée.
+
+Que veut dire « n.d. » ?
+
+Donnée non disponible. La note n’est calculée que si ses trois composantes — qualité, prix, risque — sont couvertes ; sinon elle n’est pas publiée, et la raison est affichée.
+
+À quel rythme la note bouge-t-elle ?
+
+Elle est recalculée à chaque séance. Les bornes des lettres ne changent que deux fois par an, fin mars et fin septembre, et une lettre ne change que si la note franchit sa borne d’au moins un point.
+
+Est-ce une recommandation ?
+
+Non. La note décrit une entreprise à une date, selon une méthode publiée ; elle ne prédit aucun cours et ne dit ni d’acheter ni de vendre.
+
+La note MarocBoursier décrit une entreprise à une date : rentabilité, prix relatif, solidité. Elle est calculée selon une méthode publiée, sur des données vérifiées, avec une couverture affichée. Elle est relative aux 67 sociétés de la base à cette date. Elle n'est pas une recommandation d'achat ou de vente, ne prédit aucun cours, et ne remplace pas la lecture du dossier de l'entreprise. Les chiffres, sans recommandation.
+
+Photo du 30/12/2026 · 66 sociétés notées sur 67 · bornes calibrées le 21/09/2026
+i
+Méthode
+MAROCBOURSIER
+
+Les chiffres, sans recommandation.
+
+OUTILS
+
+Graphiques & Actions
+Advanced Charts
+Notes MarocBoursier
+Sentiment
+Simulateurs
+Sondages
+
+LIRE
+
+Actualités
+Le livre
+المستثمر المغربي
+
+COMPTE
+
+Mon espace
+Chat Boursier
+Connexion
+
+SOCIÉTÉ
+
+Contact
+Conditions générales de vente
+الشروط العامة للبيع
+
+RÉSEAUX
+
+YouTube
+Instagram
+TikTok
+X
+
+Les contenus et les outils de MarocBoursier sont fournis à titre informatif. Ils ne constituent ni un conseil en investissement, ni une recommandation d’acheter, de conserver ou de vendre. L’investissement comporte des risques, dont un risque de perte en capital.
+
+© 2026 MarocBoursier SARL AU · RC Casablanca 730287 · ICE 003969389000051
