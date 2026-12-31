@@ -1,16 +1,16 @@
 Source : https://marocboursier.com/note/
-Collecte (UTC) : 2026-12-31T10:48:38+00:00
+Collecte (UTC) : 2026-12-31T21:32:00+00:00
 
 MAROCBOURSIER
 MOROCCO VERIFIED INVESTING
-SÉANCE EN COURS
-Clôture à 16 h 00
+SÉANCE TERMINÉE
+Reprise vendredi à 9 h 30
 MASI
-16 401,44
-+0.56%
+16 321,97
++0.07%
 MASI 20
-1 219,34
-+0.39%
+1 213,92
+-0.06%
 Graphiques & Actions
 Actualités
 Advanced Charts
@@ -40,15 +40,15 @@ Tableau des notes
 
 67 sociétés cotées, notées sur la même grille : qualité, prix, risque. Méthode publiée, couverture affichée.
 
-Photo du 30/12/2026
+Photo du 31/12/2026
 66 sociétés notées sur 67
-MASI 16 310,72 · −12,6 % sur un an
+MASI 16 321,97 · −13,4 % sur un an
 RÉPARTITION DES LETTRES
 Cliquez une lettre pour filtrer
 A
-20
+22
 B
-11
+9
 C
 8
 D
@@ -119,9 +119,9 @@ SMI
 
 ARD
 ARADEI
-	A	77,2	Foncières	
+	A	75,6	Foncières	
 17,4	
-15,8	
+15,0	
 10,8	100 %	—
 
 NKL
@@ -138,19 +138,19 @@ Boissons du Maroc
 14,4	
 13,9	82 %	—
 
-CMA
-Ciments du Maroc
-	A	68,9	Matériaux	
-15,1	
-11,5	
-15,7	82 %	—
-
 AFI
 Afric Industries
-	A	68,6	Matériaux	
+	A	68,9	Matériaux	
 10,7	
-16,1	
-15,0	100 %	—
+16,2	
+15,1	100 %	—
+
+CMA
+Ciments du Maroc
+	A	68,8	Matériaux	
+15,1	
+11,5	
+15,6	82 %	—
 
 MUT
 MUT
@@ -161,17 +161,17 @@ MUT
 
 IAM
 Maroc Telecom
-	A	65,7	singleton	
+	A	66,3	singleton	
 13,2	
-12,6	
+12,9	
 14,1	77 %	—
 
 LHM
 HOLCIM MAROC
-	A	64,2	Matériaux	
+	A	64,4	Matériaux	
 11,4	
 13,2	
-15,0	100 %	—
+15,2	100 %	—
 
 DHO
 Delta Holding
@@ -180,19 +180,19 @@ Delta Holding
 18,3	
 11,7	82 %	—
 
+VCN
+Vicenne
+	A	62,9	Santé	
+13,9	
+10,5	
+14,1	95 %	—
+
 ATW
 AWB
 	A	62,8	Banques	
 14,7	
 6,7	
 20,0	100 %	—
-
-VCN
-Vicenne
-	A	62,7	Santé	
-13,9	
-10,4	
-14,1	95 %	—
 
 S2M
 S2M
@@ -201,12 +201,19 @@ S2M
 10,6	
 8,9	95 %	—
 
-COL
-Colorado
-	A	61,9	Chimie	
-11,0	
-12,4	
-15,1	77 %	—
+CMG
+CMGP
+	A	61,0	singleton	
+13,5	
+10,7	
+12,6	92 %	—
+
+RIS
+Risma
+	A	60,5	singleton	
+13,9	
+10,9	
+10,9	100 %	—
 
 TMA
 TotalEnergies
@@ -215,19 +222,19 @@ TotalEnergies
 14,0	
 13,1	100 %	—
 
-CMG
-CMGP
-	A	59,4	singleton	
-13,5	
-9,9	
-12,6	92 %	—
+MAB
+Maghrebail
+	A	59,5	singleton	
+7,8	
+18,3	
+7,3	100 %	—
 
-IMO
-Immorente
-	A	59,4	Foncières	
-8,2	
-13,3	
-16,4	100 %	↑ B → A
+BOA
+BANK OF AFRICA
+	A	59,4	Banques	
+8,9	
+14,4	
+12,8	100 %	—
 
 DRI
 Dari Couspate
@@ -238,38 +245,38 @@ Dari Couspate
 
 ADI
 ALLIANCES
-	B	58,9	Promotion immobilière	
+	B	58,5	Promotion immobilière	
 10,1	
-13,6	
+13,4	
 11,5	69 %	—
 
-RIS
-Risma
-	A	58,9	singleton	
-13,9	
-10,1	
-10,9	100 %	—
+IMO
+Immorente
+	A	57,8	Foncières	
+8,2	
+12,5	
+16,4	100 %	↑ B → A
 
-MAB
-Maghrebail
-	B	57,9	singleton	
-7,8	
-17,5	
-7,3	100 %	—
+COL
+Colorado
+	A	57,7	Chimie	
+11,0	
+10,4	
+14,9	77 %	—
 
 CDM
 Crédit du Maroc
 	A	57,6	Banques	
 11,9	
 13,3	
-7,2	100 %	↑ B → A
+7,2	100 %	—
 
-BOA
-BANK OF AFRICA
-	B	57,2	Banques	
-8,9	
-13,3	
-12,8	100 %	—
+ATL
+AtlantaSanad
+	B	57,2	Assurances	
+9,7	
+10,8	
+16,2	100 %	↑ D → B
 
 CAP
 Cash Plus
@@ -292,20 +299,6 @@ ALM
 15,0	
 8,3	73 %	—
 
-CIH
-CIH
-	B	55,7	Banques	
-6,7	
-16,7	
-8,9	93 %	—
-
-ATL
-AtlantaSanad
-	B	55,6	Assurances	
-9,7	
-10,0	
-16,2	100 %	↑ D → B
-
 OUL
 Oulmès
 	B	55,6	Agroalimentaire	
@@ -315,10 +308,10 @@ Oulmès
 
 MSA
 Marsa Maroc
-	B	55,3	Transport	
+	B	55,1	Transport	
 16,1	
-3,1	
-16,9	82 %	—
+2,9	
+17,1	82 %	—
 
 ZDJ
 Zellidja
@@ -326,6 +319,13 @@ Zellidja
 12,0	
 14,2	
 2,6	100 %	—
+
+CIH
+CIH
+	B	53,5	Banques	
+6,7	
+15,6	
+8,9	93 %	↑ D → B
 
 GAZ
 Afriquia Gaz
@@ -341,19 +341,19 @@ Cosumar
 10,2	
 15,0	82 %	↓ B → C
 
-CTM
-CTM
-	C	52,4	Transport	
-10,0	
-12,6	
-7,2	79 %	—
-
 M2M
 M2M
 	C	52,3	Informatique	
 12,5	
 10,6	
 6,1	95 %	—
+
+CTM
+CTM
+	C	51,9	Transport	
+10,0	
+12,4	
+7,1	79 %	—
 
 NEJ
 Auto Nejma
@@ -362,19 +362,19 @@ Auto Nejma
 5,8	
 8,9	100 %	—
 
+T2S
+T2S
+	C	51,9	Santé	
+14,6	
+5,2	
+12,3	100 %	—
+
 TGCC
 TGCC
 	C	51,5	Construction	
 11,7	
 6,7	
 14,7	82 %	↑ D → C
-
-T2S
-T2S
-	C	51,4	Santé	
-14,6	
-5,0	
-12,2	100 %	—
 
 CFG
 CFG
@@ -385,9 +385,9 @@ CFG
 
 AGM
 AGMA
-	D	49,9	singleton	
+	D	50,1	singleton	
 12,9	
-8,9	
+9,0	
 6,3	100 %	—
 
 SRM
@@ -399,31 +399,31 @@ SRM
 
 AKT
 AKT
-	D	49,1	Santé	
+	D	48,7	Santé	
 14,0	
-4,4	
+4,2	
 12,3	82 %	—
-
-SOT
-Sothema
-	D	49,1	Santé	
-13,1	
-5,5	
-11,9	82 %	—
 
 ADH
 ADDOHA
-	D	48,1	Promotion immobilière	
+	D	48,3	Promotion immobilière	
 11,1	
-7,2	
+7,3	
 11,5	82 %	—
+
+SOT
+Sothema
+	D	48,3	Santé	
+13,1	
+5,8	
+10,5	82 %	—
 
 BCP
 Banque Populaire
 	D	47,8	Banques	
 4,2	
 11,1	
-17,2	93 %	—
+17,2	93 %	↓ C → D
 
 WAA
 Wafa Assurance
@@ -446,13 +446,6 @@ Maroc Leasing
 15,0	
 3,3	100 %	—
 
-SID
-Sonasid
-	D	45,5	Matériaux	
-8,4	
-8,0	
-12,7	100 %	—
-
 JET
 Jet Contractors
 	D	45,0	Construction	
@@ -462,10 +455,24 @@ Jet Contractors
 
 MNG
 Managem
-	D	44,6	Mines	
+	D	44,5	Mines	
 16,0	
 1,9	
-8,8	100 %	—
+8,7	100 %	—
+
+SID
+Sonasid
+	D	44,3	Matériaux	
+8,4	
+7,4	
+12,7	100 %	—
+
+CMT
+CMT
+	D	41,8	Mines	
+14,3	
+2,4	
+8,4	100 %	—
 
 SNA
 Stokvis
@@ -473,13 +480,6 @@ Stokvis
 9,2	
 5,8	
 11,7	55 %	↑ E → D
-
-CMT
-CMT
-	D	41,6	Mines	
-14,3	
-2,3	
-8,4	100 %	—
 
 ATH
 Auto Hall
@@ -497,10 +497,10 @@ HPS
 
 MOX
 Maghreb Oxygène
-	E	36,1	Chimie	
+	E	36,4	Chimie	
 5,8	
-10,0	
-4,5	100 %	—
+10,1	
+4,6	100 %	—
 
 FBR
 Fenie Brossette
@@ -511,9 +511,9 @@ Fenie Brossette
 
 RDS
 DAR SAADA
-	E	35,8	Promotion immobilière	
+	E	35,6	Promotion immobilière	
 5,3	
-7,2	
+7,1	
 10,8	77 %	—
 
 SGTM
@@ -532,9 +532,9 @@ TAQA
 
 SNP
 SNEP
-	E	31,8	Chimie	
+	E	32,6	Chimie	
 1,6	
-10,4	
+10,8	
 7,8	74 %	—
 
 SAH
@@ -614,7 +614,7 @@ RENTABLE, CHÈRE
 PEU RENTABLE, BON MARCHÉ
 RENTABLE, BON MARCHÉ
 médiane ROE 14,5 %
-médiane P/B 2,66×
+médiane P/B 2,62×
 ATW
 MNG
 IAM
@@ -626,9 +626,9 @@ SGTM
 TQM
 TGCC
 A
-19
+21
 B
-11
+9
 C
 7
 D
@@ -647,52 +647,52 @@ GROUPE	SOCIÉTÉS	LETTRES	NOTE MÉDIANE	1 AN	ÉCART AU MASI
 Banques	7	
 A
 A
-B
+A
 B
 D
 D
 E
-	55,7	−10,7 %	+1,9 pts
+	53,5	−11,7 %	+1,7 pts
 Assurances	3	
 B
 D
 E
-	47,0	−0,3 %	+12,3 pts
+	47,0	−2,1 %	+11,4 pts
 Foncières	2	
 A
 A
-	68,3	−1,2 %	+11,4 pts
+	66,7	+0,5 %	+13,9 pts
 Promotion immobilière	3	
 B
 D
 E
-	48,1	−11,6 %	+1,0 pts
+	48,3	−14,4 %	−1,0 pts
 Construction	5	
 A
 B
 C
 D
 E
-	51,5	−37,3 %	−24,7 pts
+	51,5	−38,8 %	−25,4 pts
 Matériaux	4	
 A
 A
 A
 D
-	66,4	−19,6 %	−7,1 pts
+	66,6	−20,6 %	−7,2 pts
 Santé	4	
 A
 C
 D
 D
-	50,3	−18,6 %	−6,0 pts
+	50,3	−19,4 %	−6,0 pts
 Informatique	5	
 A
 B
 C
 D
 E
-	52,3	−12,1 %	+0,5 pts
+	52,3	−12,2 %	+1,2 pts
 Agroalimentaire	7	
 A
 A
@@ -701,17 +701,17 @@ B
 C
 E
 E
-	55,6	−14,8 %	−2,2 pts
+	55,6	−16,0 %	−2,6 pts
 Mines	3	
 A
 D
 D
-	44,6	+67,0 %	+79,5 pts
+	44,5	+65,9 %	+79,3 pts
 Énergie	3	
 A
 C
 E
-	53,5	−32,2 %	−19,6 pts
+	53,5	−32,2 %	−18,8 pts
 Distribution	7	
 A
 B
@@ -720,16 +720,16 @@ C
 D
 D
 E
-	49,9	−24,4 %	−11,8 pts
+	49,9	−23,0 %	−9,6 pts
 Transport	2	
 B
 C
-	53,9	−18,9 %	−6,3 pts
+	53,5	−18,0 %	−4,6 pts
 Chimie	3	
 A
 E
 E
-	36,1	−34,1 %	−21,6 pts
+	36,4	−31,0 %	−17,6 pts
 DIVERGENCES
 Chère pour qui ?
 
@@ -747,14 +747,14 @@ D
 AKT
 AKT
 Cherté face à la cote
-78 / 100
+79 / 100
 Cherté face à son histoire
 25 / 100
-E
-SNP
-SNEP
+C
+M2M
+M2M
 Cherté face à la cote
-48 / 100
+47 / 100
 Cherté face à son histoire
 0 / 100
 Bon marché face à la cote, chères face à leur histoire
@@ -772,13 +772,13 @@ Cherté face à la cote
 44 / 100
 Cherté face à son histoire
 79 / 100
-B
-ALM
-ALM
+E
+RDS
+DAR SAADA
 Cherté face à la cote
-25 / 100
+65 / 100
 Cherté face à son histoire
-58 / 100
+100 / 100
 COMPRENDRE LA NOTE
 Quatre questions
 Pourquoi une lettre change-t-elle sans publication ?
@@ -799,7 +799,7 @@ Non. La note décrit une entreprise à une date, selon une méthode publiée ; e
 
 La note MarocBoursier décrit une entreprise à une date : rentabilité, prix relatif, solidité. Elle est calculée selon une méthode publiée, sur des données vérifiées, avec une couverture affichée. Elle est relative aux 67 sociétés de la base à cette date. Elle n'est pas une recommandation d'achat ou de vente, ne prédit aucun cours, et ne remplace pas la lecture du dossier de l'entreprise. Les chiffres, sans recommandation.
 
-Photo du 30/12/2026 · 66 sociétés notées sur 67 · bornes calibrées le 21/09/2026
+Photo du 31/12/2026 · 66 sociétés notées sur 67 · bornes calibrées le 21/09/2026
 i
 Méthode
 MAROCBOURSIER

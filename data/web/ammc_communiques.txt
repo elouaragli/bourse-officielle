@@ -1,5 +1,5 @@
 Source : https://www.ammc.ma/fr/communiques-presse-emetteurs
-Collecte (UTC) : 2026-12-31T10:48:38+00:00
+Collecte (UTC) : 2026-12-31T21:32:00+00:00
 
 ENGLISHالعربية
 Actualités
@@ -23,6 +23,26 @@ Date (début)
 Date (fin) 
 Emetteur 
 - Tout -
+31/12/2026
+CDG Capital - CP relatif à une émission obligataire par placement privée de 200 MDH
+CDG CAPITAL CP 31122026.PDF
+(220.29 KO)
+ 
+31/12/2026
+Aradei Capital - CP relatif à une émission obligataire par placement privé de 650 MDH
+ARADEI-CAPITAL-CP.PDF
+(129.66 KO)
+ 
+31/12/2026
+Cartier Saada - Résultats financiers du 1er semestre de l'exercice à cheval 2026-2027
+CARTIER-SAADA-COMMUNICATION-FINANCIERE-RESULTATS-SEMESTRIELS-AU-30092026-145745.PDF
+(788.69 KO)
+ 
+31/12/2026
+Attijariwafa Bank - CP relatif à la publication des résultats de l'emprunt obligataire subordonné d'un montant global de 1 milliard de dhs
+ATTIJARIWAFA-BANK-COMMUNIQUE-DE-PRESSE-6-125103.PDF
+(106.17 KO)
+ 
 30/12/2026
 Label Vie Groupe - CP relatif à la révision du taux facial des obligations à taux révisable tranches "A" et "C" (EO décembre 2024)
 CP_LBG_REVISION TAUX EO DEC2024.PDF
@@ -32,6 +52,11 @@ CP_LBG_REVISION TAUX EO DEC2024.PDF
 MARSA MAROC - CP relatif à la finalisation de l'acquisition de la SNTL et de la SODIPO
 CP_MARSA MAROC_FINALISATION SNTL SODIPO.PDF
 (2.44 MO)
+ 
+30/12/2026
+CIH Bank - CP relatif à la réalisation d'une émission obligataire subordonnée par placement privé de 1 milliard de dhs
+6B35481C8F096_COMMUNIQUÉ EMPRUNT OBLIGATAIRE SUBORDONNÉ 2026.PDF
+(137.21 KO)
  
 28/12/2026
 Eqdom - Avis de convocation à l'AGO du 29 janvier 2027
@@ -47,31 +72,6 @@ CP_WATEC_RÉSULTATS IPO.PDF
 Cosumar - CP relatif à la conclusion d’un accord de cession à WARPL de la participation de COSUMAR dans la joint-venture Wilmaco
 CP_COSUMAR_CESSION_WILMACO.PDF
 (711.92 KO)
- 
-24/12/2026
-Managem - CP suite au visa de l'AMMC sur la mise à jour annuelle du dossier d’information relatif au programme d’émission de billets de trésorerie
-CP_MANAGEM_MAJ_BT.PDF
-(263.8 KO)
- 
-23/12/2026
-Cartier Saada - Avis modificatif de convocation à l'AGM du 9 janvier 2027
-AVIS_MODIFICATIF_CARTIER_SAADA_AGM_09_01_27.PDF
-(375.65 KO)
- 
-23/12/2026
-Maroc Telecom - CP relatif à une alliance stratégique entre Moov Africa Bénin et la Société Béninoise d'Infrastructures Numériques (SBIN)
-CP_IAM_ALLIANCE_STRATEGIQUE_SBIN.PDF
-(192.52 KO)
- 
-23/12/2026
-Maroc Telecom - CP relatif à la signature d'un accord en vue d'acquérir le contrôle de Dataprotect
-CP_IAM_ACCORD_CONTROLE_DATAPROTECT.PDF
-(219.7 KO)
- 
-22/12/2026
-Auto Hall - CP post CA du 17 décembre 2026
-CP_AUTO_HALL_POST_CA_17_12_26.PDF
-(989.19 KO)
 Pagination
 1
 Page
@@ -101,6 +101,8 @@ Communiqué de presse de l'émetteur
 Etats Financiers
 RAPPELS & ALERTES
 ACTUALITÉS
+31/12/2026
+L’AMMC met sur son site internet les publications réalisées par les émetteurs du 31 décembre 2026
 30/12/2026
 L’AMMC met sur son site internet les publications réalisées par les émetteurs en date du 30 décembre 2026
 30/12/2026
@@ -119,8 +121,6 @@ L’AMMC met sur son site internet les publications réalisées par les émetteu
 L’AMMC publie le communiqué de presse relatif à la vingt- quatrième réunion du Comité de Coordination et de Surveillance des Risques Systémiques (CCSRS)
 22/12/2026
 L’AMMC met sur son site internet les publications réalisées par les émetteurs en date du 22 décembre 2026
-22/12/2026
-Communiqué de presse - L’AMMC et l’UAE CMA renforcent leur coopération
 Toute l'actualité
 ACCÈS RAPIDE
  

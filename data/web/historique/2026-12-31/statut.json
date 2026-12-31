@@ -1,63 +1,63 @@
 {
-  "collecte_utc": "2026-12-31T10:48:38+00:00",
+  "collecte_utc": "2026-12-31T21:32:00+00:00",
   "jour_maroc": "2026-12-31",
   "pages": {
     "casablancabourse_accueil": {
       "url": "https://www.casablancabourse.com/",
       "http": 200,
-      "caracteres": 15194,
+      "caracteres": 15169,
       "lignes_tableaux": 24,
       "ok": true
     },
     "casablancabourse_dividendes": {
       "url": "https://www.casablancabourse.com/classement-entreprises-marocaines-par-dividendes-yield-2026/",
       "http": 200,
-      "caracteres": 6713,
+      "caracteres": 6741,
       "lignes_tableaux": 85,
       "ok": true
     },
     "marocboursier_accueil": {
       "url": "https://marocboursier.com/",
       "http": 200,
-      "caracteres": 6202,
+      "caracteres": 6184,
       "lignes_tableaux": 23,
       "ok": true
     },
     "marocboursier_notes": {
       "url": "https://marocboursier.com/note/",
       "http": 200,
-      "caracteres": 10050,
+      "caracteres": 10068,
       "lignes_tableaux": 84,
       "ok": true
     },
     "ammc_communiques": {
       "url": "https://www.ammc.ma/fr/communiques-presse-emetteurs",
       "http": 200,
-      "caracteres": 4363,
+      "caracteres": 4478,
       "lignes_tableaux": 0,
       "ok": true
     },
     "ammc_actualites": {
       "url": "https://www.ammc.ma/fr/actualites",
       "http": 200,
-      "caracteres": 4671,
+      "caracteres": 4864,
       "lignes_tableaux": 0,
       "ok": true
     },
     "ammc_etats_financiers": {
       "url": "https://www.ammc.ma/fr/liste-etats-financiers-emetteurs",
       "http": 200,
-      "caracteres": 3449,
+      "caracteres": 3460,
       "lignes_tableaux": 16,
       "ok": true
     }
   },
   "masi": {
     "source": "casablancabourse_accueil",
-    "valeur": 16374.24,
-    "variation_pct": 0.39,
-    "extrait": "MASI 16 374,24 ▲ +0,39 %",
-    "historique": "non ajoute (hors soir de bourse)"
+    "valeur": 16321.97,
+    "variation_pct": 0.07,
+    "extrait": "MASI 16 321,97 ▲ +0,07 %",
+    "historique": "MASI 16321.97 (0.07 %) ajoute pour le 2026-12-31"
   },
   "ok": true,
   "liens_pdf_ammc": 10
