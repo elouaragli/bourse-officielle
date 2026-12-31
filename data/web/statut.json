@@ -1,32 +1,32 @@
 {
-  "collecte_utc": "2026-12-30T20:53:33+00:00",
-  "jour_maroc": "2026-12-30",
+  "collecte_utc": "2026-12-31T10:48:38+00:00",
+  "jour_maroc": "2026-12-31",
   "pages": {
     "casablancabourse_accueil": {
       "url": "https://www.casablancabourse.com/",
       "http": 200,
-      "caracteres": 15187,
+      "caracteres": 15194,
       "lignes_tableaux": 24,
       "ok": true
     },
     "casablancabourse_dividendes": {
       "url": "https://www.casablancabourse.com/classement-entreprises-marocaines-par-dividendes-yield-2026/",
       "http": 200,
-      "caracteres": 6686,
+      "caracteres": 6713,
       "lignes_tableaux": 85,
       "ok": true
     },
     "marocboursier_accueil": {
       "url": "https://marocboursier.com/",
       "http": 200,
-      "caracteres": 6181,
+      "caracteres": 6202,
       "lignes_tableaux": 23,
       "ok": true
     },
     "marocboursier_notes": {
       "url": "https://marocboursier.com/note/",
       "http": 200,
-      "caracteres": 10055,
+      "caracteres": 10050,
       "lignes_tableaux": 84,
       "ok": true
     },
@@ -40,7 +40,7 @@
     "ammc_actualites": {
       "url": "https://www.ammc.ma/fr/actualites",
       "http": 200,
-      "caracteres": 4669,
+      "caracteres": 4671,
       "lignes_tableaux": 0,
       "ok": true
     },
@@ -54,10 +54,10 @@
   },
   "masi": {
     "source": "casablancabourse_accueil",
-    "valeur": 16310.72,
-    "variation_pct": 0.44,
-    "extrait": "MASI 16 310,72 ▲ +0,44 %",
-    "historique": "MASI 16310.72 (0.44 %) ajoute pour le 2026-12-30"
+    "valeur": 16374.24,
+    "variation_pct": 0.39,
+    "extrait": "MASI 16 374,24 ▲ +0,39 %",
+    "historique": "non ajoute (hors soir de bourse)"
   },
   "ok": true,
   "liens_pdf_ammc": 10

@@ -1,16 +1,16 @@
 Source : https://marocboursier.com/note/
-Collecte (UTC) : 2026-12-30T20:53:33+00:00
+Collecte (UTC) : 2026-12-31T10:48:38+00:00
 
 MAROCBOURSIER
 MOROCCO VERIFIED INVESTING
-SÉANCE TERMINÉE
-Reprise jeudi à 9 h 30
+SÉANCE EN COURS
+Clôture à 16 h 00
 MASI
-16 310,72
-+0.44%
+16 401,44
++0.56%
 MASI 20
-1 214,62
-+0.49%
+1 219,34
++0.39%
 Graphiques & Actions
 Actualités
 Advanced Charts

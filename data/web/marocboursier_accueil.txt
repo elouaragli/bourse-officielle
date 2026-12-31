@@ -1,16 +1,16 @@
 Source : https://marocboursier.com/
-Collecte (UTC) : 2026-12-30T20:53:33+00:00
+Collecte (UTC) : 2026-12-31T10:48:38+00:00
 
 MAROCBOURSIER
 MOROCCO VERIFIED INVESTING
-SÉANCE TERMINÉE
-Reprise jeudi à 9 h 30
+SÉANCE EN COURS
+Clôture à 16 h 00
 MASI
-16 310,72
-+0.44%
+16 401,44
++0.56%
 MASI 20
-1 214,62
-+0.49%
+1 219,34
++0.39%
 Graphiques & Actions
 Actualités
 Advanced Charts
@@ -65,6 +65,7 @@ MASI Fear & Greed Index
 Indicateur composite de peur et d'avidité du marché actions marocain. Inspiré du VIX et du Fear & Greed Index, calibré sur vingt années d'historique du MASI — de la crise financière de 2008 à aujourd'hui.
 
 AS OF 30 DEC 2026 · 16:00 WET
+NEXT UPDATE · TODAY 16:00
 0
 20
 40
@@ -135,7 +136,7 @@ Performance mensuelle & annuelle du MASI
 
 Rendements calendaires du MASI depuis 2006. Chaque cellule représente la variation du mois. La colonne annuelle cumule les douze mois par composition géométrique.
 
-AS OF 30 DEC 2026
+AS OF 31 DEC 2026
 21 YEARS · SOURCE BVC
 ANNÉE	JAN	FÉV	MAR	AVR	MAI	JUIN	JUIL	AOÛT	SEP	OCT	NOV	DÉC	ANNUEL
 2026	-0,95	-2,82	-5,40	+8,29	+1,57	-3,48	-2,05	+4,53	-4,93	-6,74	+1,29	-2,63	-13,45

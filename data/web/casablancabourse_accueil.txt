@@ -1,5 +1,5 @@
 Source : https://www.casablancabourse.com/
-Collecte (UTC) : 2026-12-30T20:53:33+00:00
+Collecte (UTC) : 2026-12-31T10:48:38+00:00
 
 CasablancaBourse.com
 La Bourse Pour Tous
@@ -28,39 +28,34 @@ Google Play
 
 ★ 4,7 / 5 sur Google Play · 4,6 / 5 sur l'App Store · Gratuit
 
-Mercredi 30 décembre 2026 · clôture
-MASI 16 310,72 ▲ +0,44 %
-Depuis le 1er janvier −13,45 %
-34 hausses · 17 baisses · 33 inchangées
-Capitalisation 1 373,02 Md DH
+Jeudi 31 décembre 2026 · séance en cours, 11 h 41
+MASI 16 374,24 ▲ +0,39 %
+Depuis le 1er janvier −13,12 %
+33 hausses · 17 baisses · 34 inchangées
+Capitalisation 956,67 Md DH
 
 Voir plus
 bourse de Casablanca
-Bourse de Casablanca
 Bourse de casablanca
+Suivre les marchés
 LA BOURSE DE CASABLANCA AUJOURD'HUI
 
-LA SÉANCE DU JOUR
+LA SÉANCE EN COURS
 
-Le MASI progresse pour la 3e séance d'affilée
+Le MASI progresse pour la 4e séance d'affilée
 
-CasablancaBourse.com · mis à jour le 30 décembre 2026 à 16 h 58
+CasablancaBourse.com · mis à jour le 31 décembre 2026 à 11 h 41
 
-Le MASI a gagné 0,44 % ce mercredi, à 16 310,72 points. C'est sa 3e séance de hausse d'affilée.
+À 11 h 41, le MASI gagne 0,39 %, à 16 374,24 points. C'est sa 4e séance de hausse d'affilée.
 
-Depuis le 1er janvier, l'indice recule de 13,45 %. Depuis son plus haut de l'année, mardi 6 janvier (19 568,44 points), la baisse atteint 16,6 %.
+Depuis le 1er janvier, l'indice recule de 13,12 %. Depuis son plus haut de l'année, mardi 6 janvier (19 568,44 points), la baisse atteint 16,3 %.
 
-Voir plus
-Investir en bourse
-action
-actions
+La hausse est large : 33 valeurs progressent, 17 reculent. Les secteurs les plus en hausse : Transport (+2,04 % en moyenne), Technologie (+1,33 %) et Placement Immobilier (+0,74 %). IB Maroc.com (+7,52 %) mène la plus forte hausse.
 
-La hausse a été large : 34 valeurs ont progressé, 17 ont reculé. Les secteurs les plus en hausse : Chimie (+5,39 % en moyenne), Distributeurs (+1,48 %) et Holdings (+1,20 %). Maghreb Oxygène (+9,46 %) signe la plus forte hausse.
-
-À l'inverse, Rebab (−5,42 %), SBM (−4,21 %) et Salafin (−3,49 %) finissent dans le rouge. Les échanges se sont concentrés sur BCP (59,09 M DH) et Maroc Telecom (55,68 M DH).
+À l'inverse, Med Paper (−4,14 %), Wafa Assurance (−2,42 %) et Risma (−2,22 %) sont dans le rouge. Les échanges se concentrent sur SBM (3,84 M DH) et Marsa Maroc (2,66 M DH).
 
 Le MASI en 2026, à la clôture
-Points · du 31 déc. 2025 au 30 déc.
+Points · du 31 déc. 2025 au 31 déc.
 Plus haut : 19 568 (6 janv.)
 Plus bas : 16 120 (16 déc.)
 16 000
@@ -84,25 +79,31 @@ Le palmarès →
 
 Les chiffres de la séance
 PLUS FORTES HAUSSES	VARIATION
-Maghreb Oxygène	+9,46 %
-Fenie Brossette	+7,61 %
-Cosumar	+4,24 %
-Wafa Assurance	+2,98 %
+IB Maroc.com	+7,52 %
+CTM	+3,16 %
+Holcim Maroc	+2,80 %
+SMI	+2,80 %
 PLUS FORTES BAISSES	VARIATION
-Rebab	−5,42 %
-SBM	−4,21 %
-Salafin	−3,49 %
-Watec	−3,39 %
+Med Paper	−4,14 %
+Wafa Assurance	−2,42 %
+Risma	−2,22 %
+Cartier Saada	−1,37 %
 Suivez vos actions sur mobile
 
 Portefeuille, alertes de cours et dividendes dans l'application CasaBourse. Gratuite, notée 4,7/5 sur Google Play.
 
 Télécharger l'application
 Voir plus
-Suivre les marchés
 Actu des marchés
+Bourse de Casablanca
 Trouver courtier
 Les séances précédentes
+
+MERCREDI 30 DÉCEMBRE
+
+MAGHREB OXYGENE se démarque, REBAB ferme la marche
+
+Le MASI gagne +0,44 % et clôture à 16 310,72 points, avec 34 hausses, 17 baisses et 14 titres inchangés. La plus forte hausse revient à MAGHREB OXYGENE (+9,46 %).
 
 MARDI 29 DÉCEMBRE
 
@@ -116,14 +117,12 @@ SBM dans le vert, IB-MAROC.COM marque le pas
 
 Le MASI termine à 16 197,29 points, en hausse de +0,31 %, avec 32 hausses, 21 baisses et 15 titres inchangés. SBM termine en tête des hausses (+5,50 %).
 
-VENDREDI 25 DÉCEMBRE
-
-STOCKVIS NORD AFRI marque des points, CIH lanterne rouge
-
-Le MASI cède 0,23 % et clôture à 16 147,27 points, avec 33 hausses, 23 baisses et 7 titres inchangés. STOCKVIS NORD AFRI termine en tête des hausses (+4,58 %).
-
 Introductions en bourse
 
+Voir plus
+actions
+Investir en bourse
+action
 Watec, 4e introduction en bourse de 2026
 
 Introduite au prix de 255 DH, Watec rejoint la cote après T2S Group, Jet Energy et Laprophan.
@@ -157,14 +156,14 @@ Attijariwafa bank : perspectives 2027 →
 Cours des valeurs : les plus échangées aujourd'hui
 Voir les 84 sociétés cotées →
 SOCIÉTÉ	COURS	VARIATION	MONTANT ÉCHANGÉ	CAPITALISATION
-BCP BCP	261,00 DH	+0,58 %	59,09 M DH	53,06 Md DH
-Maroc Telecom IAM	91,80 DH	+0,99 %	55,68 M DH	80,70 Md DH
-Watec WTC	260,85 DH	−3,39 %	17,61 M DH	1,47 Md DH
-Attijariwafa bank ATW	668,00 DH	+0,60 %	14,47 M DH	143,71 Md DH
-Addoha ADH	37,99 DH	−1,32 %	12,91 M DH	15,29 Md DH
-Minière de Touissit CMT	3 960,00 DH	−1,00 %	12,33 M DH	6,66 Md DH
-SBM SBM	1 820,00 DH	−4,21 %	10,76 M DH	5,15 Md DH
-Laprophan LPH	330,00 DH	0,00 %	10,65 M DH	5,71 Md DH
+SBM SBM	1 823,00 DH	+0,16 %	3,84 M DH	5,16 Md DH
+Marsa Maroc MSA	777,00 DH	+0,91 %	2,66 M DH	57,03 Md DH
+Watec WTC	264,00 DH	+1,21 %	1,45 M DH	1,49 Md DH
+Minière de Touissit CMT	3 913,00 DH	−1,19 %	1,40 M DH	6,58 Md DH
+Afriquia Gaz GAZ	3 600,00 DH	0,00 %	1,18 M DH	12,38 Md DH
+Maroc Telecom IAM	92,00 DH	+0,22 %	948 922 DH	80,88 Md DH
+Laprophan LPH	329,00 DH	−0,30 %	594 504 DH	5,70 Md DH
+T2S Group T2S	208,00 DH	+0,97 %	529 474 DH	699,55 M DH
 
 Cours différés. Autres classements : palmarès, heatmap, rendements des dividendes 2026.
 
@@ -249,7 +248,7 @@ Aucun dividende 2027 annoncé pour l'instant. En 2026, 59 sociétés ont versé 
 Comprendre la Bourse de Casablanca
 Qu'est-ce que la capitalisation boursière ?
 
-C'est la valeur en bourse d'une société : son cours multiplié par le nombre de ses actions. Ce mercredi, les 84 sociétés cotées valaient ensemble 1 373,02 milliards de dirhams.
+C'est la valeur en bourse d'une société : son cours multiplié par le nombre de ses actions. Ce jeudi, les 84 sociétés cotées valaient ensemble 956,67 milliards de dirhams.
 
 La capitalisation expliquée →
 Quand la Bourse est-elle ouverte ?
