@@ -144,3 +144,16 @@ RFA 2025 (p. 6, 12, 17, 46, 48-51, 66-67, 72, 76, 78-86 PDF, pages doubles) ; RF
 - Cours officiel du 22/12/2026 : data/officiel/cours_officiels.csv
 
 Liste complète des 65 PDF lus : voir lecture_rows dans out/lecture_AKT.json. Trois CP émis par Aradei Capital (Akdital Immo) ont été consultés mais non attribués à AKT.
+
+## Compléments de relecture du 2026-12-31 (statut inchangé : Lu, à vérifier)
+
+PDF relus en entier ce jour (passés « Vérifié » dans la feuille, onglet Lecture PDF) : RFS S1 2026 (28/28 p.), RFA 2025 (94/94), RFS S1 2025 (27/27), RFS S1 2024 (27/27), RFA 2023 (77/77), RFS S1 2023 (26/26), RFA 2022 (72/72). Il reste à vérifier les autres PDF 2021-2026 de la société (communiqués, avis).
+
+- **Correction** : dette nette 2022 = 330 MDH (RFA 2022 p. 18 PDF, gearing 26 %), et non 336 MDH (CP T4 2022) ; dette nette / fonds propres 0,263 → 0,258.
+- **Hors bilan donné** (MDH) : 733,7 (2021), 1 049,6 (2022), 1 366,6 (2023), 1 667,6 (2024), 3 302,0 (2025), 3 200,4 (30/06/2026) ; reçu : 15,4 (2025). Sûretés : nantissements de fonds de commerce et de matériel, hypothèque de 3e rang au profit de CIH, BCP, CFG, CDM, SOGE, BOA, jusqu'à 300 MDH par ligne (RFA 2025 p. 69, 84) ; cautions solidaires sur crédits-bails et cautions personnelles du PDG (RFA 2023 p. 51-53).
+- **Conventions réglementées** (R. Talib, A. Akdim, J. Zakaria, Tazak Invest) : management fees 2,5 % du CA des filiales (108,3 MDH HT en 2025), maîtrise d'ouvrage déléguée 3 % (24,9 MDH HT), prêts aux filiales 2 869 MDH dont 43,95 MDH d'intérêts facturés, 13,8 MDH sur Akdital Investment LLC, aucun encaissé (RFA 2025 p. 52-60, 87-92).
+- **Commissaires aux comptes** : sans réserve ni observation sur les comptes annuels 2022, 2023, 2025 (points clés : créances clients ; titres de participation au social 2025) ; examens limités sans observation pour tous les semestriels (S1 2023 à S1 2026).
+- **Fiscalité** : rappel d'IS de 3,31 MDH comptabilisé en 2023 après contrôle (RFA 2023 p. 44, 46) ; exercices 2023-2025 contrôlables, CNSS 2022-2025 (RFA 2025 p. 75).
+- **Dépréciations** : dotation 2025 sur titres 14,3 MDH, stock cumulé 25,4 MDH (RFA 2025 p. 49, 70) ; la perte de 26,1 MDH de CIO Bengrir n'est pas une dépréciation.
+- **Litiges** : aucun litige significatif ; 5 à 6 litiges sociaux par an.
+- **Flux** : le TFT du S1 2026 déduit 198,7 MDH de dividendes payés le 02/09/2026 et gonfle le CFO publié (RFS S1 2026 p. 15, 23).

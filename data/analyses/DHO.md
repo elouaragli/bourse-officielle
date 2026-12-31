@@ -155,3 +155,13 @@ RFA 2025 (p. 5-6, 10-27, 40-48, 52-62, 81, 109) ; RFA 2024 (p. 10-13, 16, 22-24,
 - Avis 071/24 (dividende 2023) : https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2024/av-2024-071_fr.pdf
 - Avis 065/23 (dividende 2022) : https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2023/av-2023-065_fr.pdf
 - Avis 059/22 (dividende 2021) : https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2022/AV_059_22_Fr_fr.pdf
+
+## Compléments de relecture du 2026-12-31 (statut inchangé : Lu, à vérifier)
+
+Relus en entier ce jour : RFS S1 2024 (39/39 p.), S1 2023 (37/37), S1 2021 (28/28). RFS S1 2022 : 37/37 p. parcourues, p. 24, 25, 27, 28 et 31 lues par extraits seulement, donc non vérifié. Examens limités sans observation.
+
+- **Litige CDE (Cameroun)** : contrat d'affermage échu le 02/05/2018, saisine du CIRDI, provision de 31 MDH constituée en 2020, dépréciation des titres CDE de 18,29 MDH (S1 2021 p. 21, 23, 24 ; provision de 31 MDH encore au S1 2023 p. 26).
+- **Autres provisions pour risques et charges** consolidées : 248,7 MDH (S1 2021), 285,2 (S1 2022), 328,4 (S1 2023), 359,3 (S1 2024), nature non détaillée.
+- Dividendes 2022 (122,64 MDH, 1,40 MAD) et 2023 (131,4 MDH, 1,50 MAD) restés en comptes d'associés au passif au 30/06 (S1 2023 p. 10, 17 ; S1 2024 p. 23, 25).
+- S1 2024 : résultat non courant +55,4 MDH grâce aux cessions ISOSIGN/STI (69,8 MDH) ; RNPG 142,4 MDH dont ce gain (S1 2024 p. 11, 19).
+- Hors bilan social : « néant » ; crédit-bail 819 MDH brut au consolidé (S1 2024 p. 16, 30).
