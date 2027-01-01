@@ -11,14 +11,14 @@ Statuts : « Lu, à vérifier » (première lecture) puis « Vérifié » (tous 
 | [LHM](LHM.md) | HOLCIM MAROC S.A (ex-LafargeHolcim Maroc) | Vérifié | 2026-12-21 | 2026-12-25 | 69 |
 | [CIH](CIH.md) | CREDIT IMMOBILIER ET HOTELIER (CIH Bank) | Lu, à vérifier | 2026-12-21 | – | 114 |
 | [AFI](AFI.md) | AFRIC INDUSTRIES S.A. | Lu, à vérifier | 2026-12-21 | – | 62 |
-| [IAM](IAM.md) | ITISSALAT AL-MAGHRIB (Maroc Telecom) | Lu, à vérifier | 2026-12-22 | – | 157 (3 relus en entier : 2 le 2026-12-27, DEU 2024 le 2026-12-30) |
+| [IAM](IAM.md) | ITISSALAT AL-MAGHRIB (Maroc Telecom) | Vérifié | 2026-12-22 | 2027-01-01 | 157 (3 relus en entier : 2 le 2026-12-27, DEU 2024 le 2026-12-30) |
 | [VCN](VCN.md) | VICENNE | Vérifié | 2026-12-22 | 2026-12-25 | 20 |
 | [MUT](MUT.md) | MUTANDIS SCA | Vérifié | 2026-12-22 | 2026-12-25 | 120 |
-| [CMG](CMG.md) | CMGP GROUP | Lu, à vérifier | 2026-12-22 | – | 35 |
-| [CMA](CMA.md) | CIMENTS DU MAROC | Lu, à vérifier | 2026-12-23 | – | 139 |
-| [DHO](DHO.md) | DELTA HOLDING | Lu, à vérifier | 2026-12-23 | – | 126 (6 relus en entier : RFS S1 2026, RFA 2025, RFS S1 2025 le 2026-12-29 ; RFS S1 2024, S1 2023, S1 2021 le 2026-12-31) |
-| [AKT](AKT.md) | AKDITAL | Lu, à vérifier | 2026-12-23 | – | 65 (7 relus en entier le 2026-12-31 : RFA 2022, 2023, 2025 ; RFS S1 2023 à S1 2026) |
-| [TMA](TMA.md) | TOTALENERGIES MARKETING MAROC | Lu, à vérifier | 2026-12-23 | – | 123 |
+| [CMG](CMG.md) | CMGP GROUP | Vérifié | 2026-12-22 | 2027-01-01 | 35 |
+| [CMA](CMA.md) | CIMENTS DU MAROC | Vérifié | 2026-12-23 | 2027-01-01 | 139 |
+| [DHO](DHO.md) | DELTA HOLDING | Vérifié | 2026-12-23 | 2027-01-01 | 126 (6 relus en entier : RFS S1 2026, RFA 2025, RFS S1 2025 le 2026-12-29 ; RFS S1 2024, S1 2023, S1 2021 le 2026-12-31) |
+| [AKT](AKT.md) | AKDITAL | Vérifié | 2026-12-23 | 2027-01-01 | 65 (7 relus en entier le 2026-12-31 : RFA 2022, 2023, 2025 ; RFS S1 2023 à S1 2026) |
+| [TMA](TMA.md) | TOTALENERGIES MARKETING MAROC | Vérifié | 2026-12-23 | 2027-01-01 | 123 |
 | [NKL](NKL.md) | ENNAKL AUTOMOBILES | Lu, à vérifier | 2026-12-24 | – | 134 |
 | [ARD](ARD.md) | ARADEI CAPITAL | Lu, à vérifier | 2026-12-24 | – | 163 |
 | [ATL](ATL.md) | ATLANTASANAD | Lu, à vérifier | 2026-12-24 | – | 158 |
