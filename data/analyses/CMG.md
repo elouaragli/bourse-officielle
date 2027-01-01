@@ -125,3 +125,9 @@ Incohérences du 22/12 reconfirmées : BPA 2025 de la note 17 (14,87 au lieu de 
 - Ref 022/25 - CMG : Actualisation de la taille minimum de blocs (2025-03-17, p. 1) : https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2025/av-2025-022_fr.pdf
 - Ref 120/25 - CMG : Détachement du dividende (2025-07-11, p. 1) : https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2025/av-2025-120_fr.pdf
 - Ref 118/26 - CMG : Détachement du dividende (2026-09-07, p. 1) : https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2026/av-2026-118_fr.pdf
+
+## Relecture complète du 01/01/2027 (04 h 30 UTC) : RFA 2025 (91/91) et RFS S1 2025 (29/29)
+- Aucune valeur fausse. Fonds propres part du groupe 2 788 MDH (p. 7, 16) contre 2 887,4 total ; ROE publié 8,7 % (p. 16) ; investissements 2025 : 975 MDH contre 94 (p. 16).
+- CAC BDO et KPMG : sans réserve (RFA 2025 p. 65-66, 83-85 ; examen limité S1 2025 p. 13, 26).
+- Nouveau : contrôle fiscal 2021-2024 ouvert en 2025, issue non précisée (p. 62) ; engagements reçus 376,7 MDH contre 258,6 (p. 81) ; conventions 2025 : assistance 2,5 % du CA (CAS 16,1 MDH, CMGP SA 10,6 MDH), avance à CAS 65,7 MDH, avances à CMGP SA 155,5 MDH (p. 86-89).
+- RFA 2025 et RFS S1 2025 désormais « Vérifié ». Ligne Analyses inchangée : compléments à intégrer.

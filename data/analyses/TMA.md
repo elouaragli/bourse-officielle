@@ -126,3 +126,9 @@ RFA 2025 (https://github.com/elouaragli/bourse-officielle/releases/download/ammc
 - S1 2024 : observation sur le contrôle fiscal ouvert le 13/06/2024 (IS, TVA, IR 2020-2023).
 - S1 2026 : examen limité sans réserve ; écart de 18 MDH entre variation des FP (1 450,3) et bilan (1 468,3) (p. 14, 10) ; dettes financières courantes 841,2 contre 373,6 fin 2025 ; RNPG 285,0, -12 %.
 - RFA 2021 à 2025 restent à relire. Statut de la ligne inchangé : Lu, à vérifier.
+
+## Relecture du 01/01/2027 (04 h 30 UTC) : RFA 2021 (lu 124/124, ESG p. 109-123 seulement parcourues : reste « Lu, à vérifier »)
+- Chiffres 2021 confirmés (CA 12 869,8 ; RNPG 934,9 ; dette nette -747 ; dividende 56 MAD = 501,76 MDH). Zahid 30 % fin 2021 (p. 89).
+- CAC EY et FINACS (25/04/2022) : AVEC RÉSERVE sur la procédure du Conseil de la concurrence (sans provision, p. 17, 26) ; observation Office des changes (p. 18, 27).
+- Conventions (p. 69-81) : assistance TotalEnergies Marketing Afrique 76,5 MDH ; six conventions de détachement non autorisées par le conseil, soumises à ratification (p. 71-73). Hors bilan : cautions données 108,1 MDH (p. 14, 65).
+- RFA 2022 à 2025 restent à relire.

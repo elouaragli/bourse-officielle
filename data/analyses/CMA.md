@@ -152,3 +152,12 @@ RFA 2025 (p. 6-13, 30, 40-42, 52, 60-69 ; pages PDF doubles) ; comptes consolid�
 - CAC : sans réserve 2024 et 2025 ; observation sur écarts d'acquisition provisoires (Asment de Témara, Grabemaro) en 2025 et au S1 2026.
 - S1 2021 à S1 2023 : RNPG 575,1 ; 473,9 ; 438,0 ; examens limités sans observation.
 - RFA 2021 à 2023 restent à relire. Statut de la ligne inchangé : Lu, à vérifier.
+
+## Relecture complète du 01/01/2027 (04 h 30 UTC) : RFA 2021, 2022 et 2023 (588 pages, 100 % lues)
+- Aucune correction de chiffre financier. Précisions : dividende 2023 = 60 MAD dans le RFA 2023 (866,16 MMAD, p. 46, 74) ; les 10 MAD exceptionnels (70 au total) n'y figurent pas, à recouper avec l'avis de détachement 2024. Africim : dissolution décidée par l'AGE du 18/10/2023 (p. 80, 89). Centrales BPE fin 2023 : 23 (p. 9, 24).
+- CAC Mazars et PwC : sans réserve ni observation sur les comptes 2021, 2022 et 2023 (points clés : titres de participation, Suez Cement).
+- Conventions : avances sans rémunération aux SCI liées au dirigeant ≈ 52,1 MMAD (2021), 67,7 (2022), 78,8 (2023) (rapports spéciaux, p. 101-112 / 100-107 / 101-106). Licence Heidelberg Materials AG 39,2 / 48,1 / 39,9 MMAD ; aucune convention nouvelle en 2021 et 2022.
+- Hors bilan consolidé : cautions données 122,0 (2021), 125,1 (2022), 167,3 (2023) ; engagements reçus 713,9, 754,9, 835,8.
+- Passif éventuel : exercices non prescrits (IS, TVA, IR, CNSS) ; rappel CSS 2019 de 35,9 MMAD (2021, p. 72, 74) ; 75,2 MMAD de CSS en charges non courantes 2022 (p. 71).
+- Événement postérieur 2023 : libération de la livre égyptienne le 06/03/2024 (Suez Cement).
+- RFA 2021 à 2023 désormais « Vérifié » ; RFA 2024 et 2025 déjà vérifiés. Ligne Analyses inchangée (Lu, à vérifier) : compléments à intégrer.
