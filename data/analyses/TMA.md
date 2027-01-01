@@ -120,3 +120,9 @@ RFA 2025 (https://github.com/elouaragli/bourse-officielle/releases/download/ammc
 - [Avis 038/21 (dividende 2020)](https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2021/AV_038_21_Fr_fr.pdf) : p. 1
 - [Avis 110/21 (dénomination)](https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2021/AV_110_21_fr_fr.pdf) : p. 1
 - Cours et nombre de titres : data/officiel/cours_officiels.csv (séance du 22/12/2026)
+
+## Relecture complète du 01/01/2027 (RFS S1 2021, 2022, 2023, 2024, 2026 et CP T2 2021)
+- Examens limités S1 2021, S1 2022 et S1 2023 avec RÉSERVE des CAC sur la procédure du Conseil de la concurrence (griefs du 22/05/2019, 3e notification du 21/07/2023), sans provision ; observation sur l'Office des changes (exercices 2019-2022 non prescrits).
+- S1 2024 : observation sur le contrôle fiscal ouvert le 13/06/2024 (IS, TVA, IR 2020-2023).
+- S1 2026 : examen limité sans réserve ; écart de 18 MDH entre variation des FP (1 450,3) et bilan (1 468,3) (p. 14, 10) ; dettes financières courantes 841,2 contre 373,6 fin 2025 ; RNPG 285,0, -12 %.
+- RFA 2021 à 2025 restent à relire. Statut de la ligne inchangé : Lu, à vérifier.

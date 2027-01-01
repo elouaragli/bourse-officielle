@@ -143,3 +143,12 @@ RFA 2025 (p. 6-13, 30, 40-42, 52, 60-69 ; pages PDF doubles) ; comptes consolid�
 - CP post AGM 28/05/2020 : https://github.com/elouaragli/bourse-officielle/releases/download/ammc-cp-2020/CP_Ciments_du_Maroc_post_AGM_28_05_20.pdf
 - CP cession de 7,8 % par HeidelbergCement 22/02/2019 (OCR) : https://github.com/elouaragli/bourse-officielle/releases/download/ammc-cp-2019/CP_heidelberg_participations_actions_cimar.pdf
 - CP OPA HeidelbergCement 05/08/2016 : https://github.com/elouaragli/bourse-officielle/releases/download/ammc-cp-2016/CP_cimentdumaroc_090816.pdf
+
+## Relecture complète du 01/01/2027 (RFA 2024, 2025 ; RFS S1 2021 à 2026 ; 415 pages, toutes lues)
+- Correction : CA proforma S1 2025 2 864,5 → 2 884,5 MDH (RFS S1 2026 p. 25) ; CA S1 2026 -6,6 % et non -5,9 %.
+- Emprunt d'acquisition 2 368,7 MDH en autres dettes de financement, à moins d'un an (RFA 2025 PDF 46, 52). Asment de Témara 62,62 % (PDF 40, 69) ou 62,69 % (annexes).
+- CAF 2024 du TFT 1 191,1 contre 1 315 annoncés (RFA 2024 p. 80 contre p. 7). RNPG 2024 914,2 (note 17 p. 86).
+- Avances non rémunérées aux SCI liées à M. Boujanoui ≈ 79,6 MDH (RFA 2024 p. 97-104) ; 14 nouvelles conventions 2025 (RFA 2025 PDF 69-74).
+- CAC : sans réserve 2024 et 2025 ; observation sur écarts d'acquisition provisoires (Asment de Témara, Grabemaro) en 2025 et au S1 2026.
+- S1 2021 à S1 2023 : RNPG 575,1 ; 473,9 ; 438,0 ; examens limités sans observation.
+- RFA 2021 à 2023 restent à relire. Statut de la ligne inchangé : Lu, à vérifier.

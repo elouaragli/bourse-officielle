@@ -120,3 +120,12 @@ Sources : DEU 2021 p. 146 ; DEU 2022 p. 146 ; RFA 2024 p. 9, 16 ; RFA 2025 p. 9,
 - CP SBIN 23/12/2026 (p. 1) : https://github.com/elouaragli/bourse-officielle/releases/download/ammc-cp-2026-2/CP_IAM_alliance_strategique_SBIN.pdf
 
 Faits et arguments chiffrés tirés des documents officiels, sans recommandation d'achat ou de vente.
+
+## Relecture complète du 01/01/2027 (DEU 2021, 2022, 2023 ; 248 + 248 + 254 pages, toutes lues)
+Aucune correction de chiffre. Compléments (statut de la ligne inchangé : Lu, à vérifier ; intégration aux rubriques à faire) :
+- Goodwill : 9 389 MDH fin 2022, sensibilité très faible pour Sotelma (+0,2 pt de taux, DEU 2022 p. 171) ; fin 2023 : Tchad +0,2 pt, Onatel et Sotelma +0,7 pt (DEU 2023 p. 174). Dépréciation de 86 MDH sur Moov Africa RCA en 2021 (DEU 2021 p. 170).
+- Rapport ANRT du 10/01/2022 : 5 injonctions sur 13 partiellement non respectées (DEU 2021 p. 143).
+- Engagements donnés consolidés : 4 342 MDH (2021), 2 728 (2022), 3 503 (2023).
+- Wana : jugement du 29/01/2024 à 6,37 Md, seulement 0,5 Md provisionné au 31/12/2023 ; CAC sans réserve avec observation (DEU 2023 p. 155-157).
+- Événements postérieurs déclarés « néant » en 2022 malgré la décision REMACOTEM du 13/03/2023 (DEU 2022 p. 196, 222). Dette nette/EBITDA 0,9x (tableau) et 0,8x (texte) en 2022 (p. 142).
+- Aucune convention réglementée nouvelle en 2022 et 2023 ; nouvelles en 2021 : licences Moov Africa, First Abu Dhabi Bank, FRMA, Maroc Cultures.

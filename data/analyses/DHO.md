@@ -165,3 +165,6 @@ Relus en entier ce jour : RFS S1 2024 (39/39 p.), S1 2023 (37/37), S1 2021 (28/2
 - Dividendes 2022 (122,64 MDH, 1,40 MAD) et 2023 (131,4 MDH, 1,50 MAD) restés en comptes d'associés au passif au 30/06 (S1 2023 p. 10, 17 ; S1 2024 p. 23, 25).
 - S1 2024 : résultat non courant +55,4 MDH grâce aux cessions ISOSIGN/STI (69,8 MDH) ; RNPG 142,4 MDH dont ce gain (S1 2024 p. 11, 19).
 - Hors bilan social : « néant » ; crédit-bail 819 MDH brut au consolidé (S1 2024 p. 16, 30).
+
+## Relecture complète du 01/01/2027 (RFA 2022 et 2023 ; 115 + 115 pages, toutes lues)
+Aucune correction de chiffre. Écart de définition : endettement financier net commenté par la direction 106 MDH (2023) et 386 MDH (2022) contre 18,7 et 303,5 calculés ici (RFA 2023 p. 82 ; RFA 2022 p. 82). Nouvelle convention 2023 avec HF International : ligne de crédit jusqu'à 200 MDH, charge 3,36 MDH (p. 45-47). Litige CDE Cameroun, provision 31,2 MDH. CAC sans réserve en 2022 (Horwath, IGREC) et 2023 (H2B, World Conseil). Statut de la ligne inchangé : Lu, à vérifier.
