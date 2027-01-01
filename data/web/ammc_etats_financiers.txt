@@ -1,5 +1,5 @@
 Source : https://www.ammc.ma/fr/liste-etats-financiers-emetteurs
-Collecte (UTC) : 2026-12-31T21:32:00+00:00
+Collecte (UTC) : 2027-01-01T21:50:09+00:00
 
 ENGLISHالعربية
 Actualités
@@ -164,7 +164,7 @@ Activités soumises à l'agrément de l'AMMC
 AUTRES PROFESSIONNELS
 Avis & Recommandations
 Actualités comptables
- © Copyright 2011-2026 AMMC.
+ © Copyright 2011-2027 AMMC.
 Plan du site
 Contact
 Mentions légales

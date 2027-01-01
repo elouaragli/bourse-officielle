@@ -1,10 +1,10 @@
 Source : https://marocboursier.com/note/
-Collecte (UTC) : 2026-12-31T21:32:00+00:00
+Collecte (UTC) : 2027-01-01T21:50:09+00:00
 
 MAROCBOURSIER
 MOROCCO VERIFIED INVESTING
-SÉANCE TERMINÉE
-Reprise vendredi à 9 h 30
+MARCHÉ FERMÉ — NOUVEL AN
+Reprise lundi à 9 h 30
 MASI
 16 321,97
 +0.07%
@@ -13,6 +13,7 @@ MASI 20
 -0.06%
 Graphiques & Actions
 Actualités
+MarocBoursier Radio
 Advanced Charts
 Notes MarocBoursier
 Sentiment
@@ -27,6 +28,7 @@ MAROCBOURSIER
 CONNEXION / INSCRIPTION
 Graphiques & Actions
 Actualités
+MarocBoursier Radio
 Advanced Charts
 Notes MarocBoursier
 Sentiment
@@ -38,10 +40,10 @@ Contact
 MAROCBOURSIER · NOTES
 Tableau des notes
 
-67 sociétés cotées, notées sur la même grille : qualité, prix, risque. Méthode publiée, couverture affichée.
+68 sociétés cotées, notées sur la même grille : qualité, prix, risque. Méthode publiée, couverture affichée.
 
 Photo du 31/12/2026
-66 sociétés notées sur 67
+67 sociétés notées sur 68
 MASI 16 321,97 · −13,4 % sur un an
 RÉPARTITION DES LETTRES
 Cliquez une lettre pour filtrer
@@ -54,7 +56,7 @@ C
 D
 15
 E
-12
+13
 Rechercher une société
 Filtrer par groupe
 Tous les groupes
@@ -73,7 +75,7 @@ Distribution
 Transport
 Chimie
 Singleton
-67 sociétés
+68 sociétés
 Vue d’ensemble
 Valorisation
 Rentabilité
@@ -117,19 +119,19 @@ SMI
 15,2	
 11,4	100 %	—
 
-ARD
-ARADEI
-	A	75,6	Foncières	
-17,4	
-15,0	
-10,8	100 %	—
-
 NKL
 Ennakl
 	A	75,5	Distribution	
 11,1	
 17,6	
 18,1	82 %	—
+
+ARD
+ARADEI
+	A	75,3	Foncières	
+16,5	
+15,6	
+11,1	100 %	—
 
 SBM
 Boissons du Maroc
@@ -201,6 +203,13 @@ S2M
 10,6	
 8,9	95 %	—
 
+MAB
+Maghrebail
+	A	62,3	singleton	
+8,3	
+18,5	
+8,7	100 %	—
+
 CMG
 CMGP
 	A	61,0	singleton	
@@ -222,12 +231,12 @@ TotalEnergies
 14,0	
 13,1	100 %	—
 
-MAB
-Maghrebail
-	A	59,5	singleton	
-7,8	
-18,3	
-7,3	100 %	—
+IMO
+Immorente
+	A	59,5	Foncières	
+9,7	
+13,3	
+13,5	100 %	↑ B → A
 
 BOA
 BANK OF AFRICA
@@ -236,6 +245,13 @@ BANK OF AFRICA
 14,4	
 12,8	100 %	—
 
+CAP
+Cash Plus
+	B	59,2	singleton	
+16,1	
+5,9	
+15,2	100 %	↑ C → B
+
 DRI
 Dari Couspate
 	A	59,0	Agroalimentaire	
@@ -243,19 +259,19 @@ Dari Couspate
 10,3	
 12,6	100 %	—
 
+ATL
+AtlantaSanad
+	B	58,9	Assurances	
+10,0	
+11,1	
+16,7	100 %	↑ D → B
+
 ADI
 ALLIANCES
 	B	58,5	Promotion immobilière	
 10,1	
 13,4	
 11,5	69 %	—
-
-IMO
-Immorente
-	A	57,8	Foncières	
-8,2	
-12,5	
-16,4	100 %	↑ B → A
 
 COL
 Colorado
@@ -270,20 +286,6 @@ Crédit du Maroc
 11,9	
 13,3	
 7,2	100 %	—
-
-ATL
-AtlantaSanad
-	B	57,2	Assurances	
-9,7	
-10,8	
-16,2	100 %	↑ D → B
-
-CAP
-Cash Plus
-	B	57,0	singleton	
-16,2	
-5,0	
-14,6	100 %	↑ C → B
 
 DYT
 Disty
@@ -397,6 +399,20 @@ SRM
 12,9	
 7,9	100 %	—
 
+WAA
+Wafa Assurance
+	D	49,9	Assurances	
+10,1	
+8,9	
+11,9	100 %	↑ E → D
+
+MLE
+Maroc Leasing
+	D	49,4	singleton	
+6,5	
+15,6	
+5,2	100 %	—
+
 AKT
 AKT
 	D	48,7	Santé	
@@ -425,26 +441,12 @@ Banque Populaire
 11,1	
 17,2	93 %	↓ C → D
 
-WAA
-Wafa Assurance
-	D	47,0	Assurances	
-10,6	
-7,5	
-10,8	100 %	↑ E → D
-
 DWY
 Disway
 	D	46,5	Informatique	
 6,2	
 11,2	
 11,7	100 %	—
-
-MLE
-Maroc Leasing
-	D	46,1	singleton	
-6,4	
-15,0	
-3,3	100 %	—
 
 JET
 Jet Contractors
@@ -523,6 +525,13 @@ SGTM
 1,7	
 6,7	69 %	—
 
+SAH
+Sanlam Maroc
+	E	33,7	Assurances	
+11,2	
+2,2	
+6,9	93 %	—
+
 TQM
 TAQA
 	E	33,6	Énergie	
@@ -537,12 +546,12 @@ SNEP
 10,8	
 7,8	74 %	—
 
-SAH
-Sanlam Maroc
-	E	31,4	Assurances	
-11,4	
-1,7	
-5,2	93 %	—
+BAL
+Balima
+	E	31,2	Foncières	
+8,5	
+3,7	
+6,8	100 %	—
 
 UMR
 UMR
@@ -551,19 +560,19 @@ UMR
 6,1	
 4,4	87 %	—
 
+EQD
+EQDOM
+	E	23,1	singleton	
+3,5	
+5,2	
+5,7	100 %	—
+
 BMCI
 BMCI
 	E	21,8	Banques	
 2,8	
 7,8	
 0,6	100 %	—
-
-EQD
-EQDOM
-	E	18,6	singleton	
-3,0	
-4,2	
-4,2	100 %	—
 
 LES
 Lesieur
@@ -634,9 +643,9 @@ C
 D
 14
 E
-12
+13
 
-63 points sur 67 sociétés. Hors carte : CMG (P/B n.d.), CTM (P/B n.d.), IBC (ROE n.d.), SNA (ROE n.s.) — ROE ou P/B sans objet ou non disponible.
+64 points sur 68 sociétés. Hors carte : CMG (P/B n.d.), CTM (P/B n.d.), IBC (ROE n.d.), SNA (ROE n.s.) — ROE ou P/B sans objet ou non disponible.
 
 PAR GROUPE
 Les quatorze groupes de la cote
@@ -657,11 +666,12 @@ Assurances	3
 B
 D
 E
-	47,0	−2,1 %	+11,4 pts
-Foncières	2	
+	49,9	−2,1 %	+11,4 pts
+Foncières	3	
 A
 A
-	66,7	+0,5 %	+13,9 pts
+E
+	59,5	−0,6 %	+12,8 pts
 Promotion immobilière	3	
 B
 D
@@ -783,7 +793,7 @@ COMPRENDRE LA NOTE
 Quatre questions
 Pourquoi une lettre change-t-elle sans publication ?
 
-La note est relative : elle situe chaque société par rapport aux 65 autres, et les cours bougent à chaque séance. Une lettre peut aussi changer quand une voisine de groupe est réévaluée.
+La note est relative : elle situe chaque société par rapport aux 66 autres, et les cours bougent à chaque séance. Une lettre peut aussi changer quand une voisine de groupe est réévaluée.
 
 Que veut dire « n.d. » ?
 
@@ -797,9 +807,9 @@ Est-ce une recommandation ?
 
 Non. La note décrit une entreprise à une date, selon une méthode publiée ; elle ne prédit aucun cours et ne dit ni d’acheter ni de vendre.
 
-La note MarocBoursier décrit une entreprise à une date : rentabilité, prix relatif, solidité. Elle est calculée selon une méthode publiée, sur des données vérifiées, avec une couverture affichée. Elle est relative aux 67 sociétés de la base à cette date. Elle n'est pas une recommandation d'achat ou de vente, ne prédit aucun cours, et ne remplace pas la lecture du dossier de l'entreprise. Les chiffres, sans recommandation.
+La note MarocBoursier décrit une entreprise à une date : rentabilité, prix relatif, solidité. Elle est calculée selon une méthode publiée, sur des données vérifiées, avec une couverture affichée. Elle est relative aux 68 sociétés de la base à cette date. Elle n'est pas une recommandation d'achat ou de vente, ne prédit aucun cours, et ne remplace pas la lecture du dossier de l'entreprise. Les chiffres, sans recommandation.
 
-Photo du 31/12/2026 · 66 sociétés notées sur 67 · bornes calibrées le 21/09/2026
+Photo du 31/12/2026 · 67 sociétés notées sur 68 · bornes calibrées le 21/09/2026
 i
 Méthode
 MAROCBOURSIER
@@ -842,4 +852,4 @@ X
 
 Les contenus et les outils de MarocBoursier sont fournis à titre informatif. Ils ne constituent ni un conseil en investissement, ni une recommandation d’acheter, de conserver ou de vendre. L’investissement comporte des risques, dont un risque de perte en capital.
 
-© 2026 MarocBoursier SARL AU · RC Casablanca 730287 · ICE 003969389000051
+© 2027 MarocBoursier SARL AU · RC Casablanca 730287 · ICE 003969389000051

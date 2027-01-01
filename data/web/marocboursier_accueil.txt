@@ -1,10 +1,10 @@
 Source : https://marocboursier.com/
-Collecte (UTC) : 2026-12-31T21:32:00+00:00
+Collecte (UTC) : 2027-01-01T21:50:09+00:00
 
 MAROCBOURSIER
 MOROCCO VERIFIED INVESTING
-SÉANCE TERMINÉE
-Reprise vendredi à 9 h 30
+MARCHÉ FERMÉ — NOUVEL AN
+Reprise lundi à 9 h 30
 MASI
 16 321,97
 +0.07%
@@ -13,6 +13,7 @@ MASI 20
 -0.06%
 Graphiques & Actions
 Actualités
+MarocBoursier Radio
 Advanced Charts
 Notes MarocBoursier
 Sentiment
@@ -27,6 +28,7 @@ MAROCBOURSIER
 CONNEXION / INSCRIPTION
 Graphiques & Actions
 Actualités
+MarocBoursier Radio
 Advanced Charts
 Notes MarocBoursier
 Sentiment
@@ -65,6 +67,7 @@ MASI Fear & Greed Index
 Indicateur composite de peur et d'avidité du marché actions marocain. Inspiré du VIX et du Fear & Greed Index, calibré sur vingt années d'historique du MASI — de la crise financière de 2008 à aujourd'hui.
 
 AS OF 31 DEC 2026 · 16:00 WET
+NEXT UPDATE · MON 4 JAN · 16:00
 0
 20
 40
@@ -135,7 +138,7 @@ Performance mensuelle & annuelle du MASI
 
 Rendements calendaires du MASI depuis 2006. Chaque cellule représente la variation du mois. La colonne annuelle cumule les douze mois par composition géométrique.
 
-AS OF 31 DEC 2026
+AS OF 1 JAN 2027
 21 YEARS · SOURCE BVC
 ANNÉE	JAN	FÉV	MAR	AVR	MAI	JUIN	JUIL	AOÛT	SEP	OCT	NOV	DÉC	ANNUEL
 2026	-0,95	-2,82	-5,40	+8,29	+1,57	-3,48	-2,05	+4,53	-4,93	-6,74	+1,29	-2,57	-13,40
@@ -231,4 +234,4 @@ X
 
 Les contenus et les outils de MarocBoursier sont fournis à titre informatif. Ils ne constituent ni un conseil en investissement, ni une recommandation d’acheter, de conserver ou de vendre. L’investissement comporte des risques, dont un risque de perte en capital.
 
-© 2026 MarocBoursier SARL AU · RC Casablanca 730287 · ICE 003969389000051
+© 2027 MarocBoursier SARL AU · RC Casablanca 730287 · ICE 003969389000051

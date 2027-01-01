@@ -1,0 +1,64 @@
+{
+  "collecte_utc": "2027-01-01T21:50:09+00:00",
+  "jour_maroc": "2027-01-01",
+  "pages": {
+    "casablancabourse_accueil": {
+      "url": "https://www.casablancabourse.com/",
+      "http": 200,
+      "caracteres": 15099,
+      "lignes_tableaux": 24,
+      "ok": true
+    },
+    "casablancabourse_dividendes": {
+      "url": "https://www.casablancabourse.com/classement-entreprises-marocaines-par-dividendes-yield-2026/",
+      "http": 200,
+      "caracteres": 6741,
+      "lignes_tableaux": 85,
+      "ok": true
+    },
+    "marocboursier_accueil": {
+      "url": "https://marocboursier.com/",
+      "http": 200,
+      "caracteres": 6261,
+      "lignes_tableaux": 23,
+      "ok": true
+    },
+    "marocboursier_notes": {
+      "url": "https://marocboursier.com/note/",
+      "http": 200,
+      "caracteres": 10170,
+      "lignes_tableaux": 85,
+      "ok": true
+    },
+    "ammc_communiques": {
+      "url": "https://www.ammc.ma/fr/communiques-presse-emetteurs",
+      "http": 200,
+      "caracteres": 4478,
+      "lignes_tableaux": 0,
+      "ok": true
+    },
+    "ammc_actualites": {
+      "url": "https://www.ammc.ma/fr/actualites",
+      "http": 200,
+      "caracteres": 4864,
+      "lignes_tableaux": 0,
+      "ok": true
+    },
+    "ammc_etats_financiers": {
+      "url": "https://www.ammc.ma/fr/liste-etats-financiers-emetteurs",
+      "http": 200,
+      "caracteres": 3460,
+      "lignes_tableaux": 16,
+      "ok": true
+    }
+  },
+  "masi": {
+    "source": "casablancabourse_accueil",
+    "valeur": 16321.97,
+    "variation_pct": 0.07,
+    "extrait": "MASI 16 321,97 ▲ +0,07 %",
+    "historique": "MASI 16321.97 (0.07 %) ajoute pour le 2027-01-01"
+  },
+  "ok": true,
+  "liens_pdf_ammc": 10
+}
