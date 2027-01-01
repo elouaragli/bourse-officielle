@@ -1,10 +1,10 @@
 # AKDITAL (AKT)
 
-Statut : Lu, à vérifier (relecture intégrale à faire)
+Statut : Vérifié (tous les PDF 2021-2026 d'AKT relus en entier ; PDF antérieurs à 2021 non revérifiés)
 
 Lu le 2026-12-23
 
-Vérifié le 2026-12-24 (ancienne méthode partielle)
+Vérifié le 2027-01-01 (précédemment 2026-12-24, ancienne méthode partielle)
 
 Comptes consolidés (normes marocaines), RNPG. Montants en MDH. Société cotée depuis le 14/12/2022. Les pages citées pour les RFA sont des pages PDF (une page PDF = deux pages imprimées).
 
@@ -145,9 +145,9 @@ RFA 2025 (p. 6, 12, 17, 46, 48-51, 66-67, 72, 76, 78-86 PDF, pages doubles) ; RF
 
 Liste complète des 65 PDF lus : voir lecture_rows dans out/lecture_AKT.json. Trois CP émis par Aradei Capital (Akdital Immo) ont été consultés mais non attribués à AKT.
 
-## Compléments de relecture du 2026-12-31 (statut inchangé : Lu, à vérifier)
+## Compléments de relecture du 2026-12-31 (statut passé à Vérifié le 2027-01-01)
 
-PDF relus en entier ce jour (passés « Vérifié » dans la feuille, onglet Lecture PDF) : RFS S1 2026 (28/28 p.), RFA 2025 (94/94), RFS S1 2025 (27/27), RFS S1 2024 (27/27), RFA 2023 (77/77), RFS S1 2023 (26/26), RFA 2022 (72/72). Il reste à vérifier les autres PDF 2021-2026 de la société (communiqués, avis).
+PDF relus en entier ce jour (passés « Vérifié » dans la feuille, onglet Lecture PDF) : RFS S1 2026 (28/28 p.), RFA 2025 (94/94), RFS S1 2025 (27/27), RFS S1 2024 (27/27), RFA 2023 (77/77), RFS S1 2023 (26/26), RFA 2022 (72/72). Les autres PDF 2021-2026 de la société (communiqués, avis) sont également « Vérifié » : les 65 PDF d'AKT sont vérifiés dans Lecture PDF (RFA 2025 lu à 94/94, dont p. 81-82). PDF antérieurs à 2021 non revérifiés.
 
 - **Correction** : dette nette 2022 = 330 MDH (RFA 2022 p. 18 PDF, gearing 26 %), et non 336 MDH (CP T4 2022) ; dette nette / fonds propres 0,263 → 0,258.
 - **Hors bilan donné** (MDH) : 733,7 (2021), 1 049,6 (2022), 1 366,6 (2023), 1 667,6 (2024), 3 302,0 (2025), 3 200,4 (30/06/2026) ; reçu : 15,4 (2025). Sûretés : nantissements de fonds de commerce et de matériel, hypothèque de 3e rang au profit de CIH, BCP, CFG, CDM, SOGE, BOA, jusqu'à 300 MDH par ligne (RFA 2025 p. 69, 84) ; cautions solidaires sur crédits-bails et cautions personnelles du PDG (RFA 2023 p. 51-53).
@@ -157,3 +157,4 @@ PDF relus en entier ce jour (passés « Vérifié » dans la feuille, onglet Lec
 - **Dépréciations** : dotation 2025 sur titres 14,3 MDH, stock cumulé 25,4 MDH (RFA 2025 p. 49, 70) ; la perte de 26,1 MDH de CIO Bengrir n'est pas une dépréciation.
 - **Litiges** : aucun litige significatif ; 5 à 6 litiges sociaux par an.
 - **Flux** : le TFT du S1 2026 déduit 198,7 MDH de dividendes payés le 02/09/2026 et gonfle le CFO publié (RFS S1 2026 p. 15, 23).
+- **Bilan consolidé 2025 (RFA 2025 p. 81-82)** : immobilisations corporelles 5 336 MDH (3 672 en 2024), immobilisations en cours 1 100 (495), terrains 522 (75), charges à répartir 136,6 (28,3) ; 15 entités entrées dans le périmètre en 2025.

@@ -24,3 +24,4 @@ Statuts : « Lu, à vérifier » (première lecture) puis « Vérifié » (tous 
 | [ATL](ATL.md) | ATLANTASANAD | Lu, à vérifier | 2026-12-24 | – | 158 |
 | [DYT](DYT.md) | DISTY TECHNOLOGIES | Lu, à vérifier | 2026-12-24 | – | 42 |
 | [AFM](AFM.md) | AFMA | Lu, à vérifier | 2026-12-24 | – | 109 |
+| [CSR](CSR.md) | COSUMAR | Lu, à vérifier | 2027-01-01 | – | 80 |
