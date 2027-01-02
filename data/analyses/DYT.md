@@ -1,8 +1,10 @@
 # DISTY TECHNOLOGIES (DYT)
 
-Statut : Lu, à vérifier
+Statut : Vérifié
 
 Lu le 2026-12-24
+
+Vérifié le 2027-01-02
 
 Comptes sociaux (pas de consolidation). Montants en MDH.
 
@@ -54,6 +56,8 @@ Créances échues de plus de 90 jours : 33,8 MDH fin 2023, 15,3 fin 2024 (RFA 20
 
 Audit : comptes 2022 à 2025 certifiés sans réserve ; créances et stocks sont chaque année les points clés. Examens limités du S1 2022 au S1 2026 sans réserve (RFS S1 2026 p. 10).
 
+Vérification du 02/01/2027 : créances échues de plus de 90 jours de 28,35 MDH fin 2022 (16,03 % des créances, 14,85 fin 2021 ; RFA 2022 p. 16) et 33,75 fin 2023 (RFA 2023 p. 20). Dettes fournisseurs échues de plus de 90 jours : 0,19 MDH fin 2023 puis 4,35 fin 2024, pour un total échu de 16,98 MDH contre 9,88 (RFA 2024 p. 20). Provision sur stocks : 0,20 MDH fin 2024 puis 1,17 fin 2025 (dotation 1,38, reprise 0,41 ; RFA 2025 p. 29, 33) ; provision sur créances inchangée à 12,52 MDH. Impôt : 43,6 % du résultat avant impôt en 2022 (31 % du résultat fiscal de 10,33 MDH ; RFA 2022 p. 20) ; IS 2023 (2 928 870 MAD) et 2024 (2 929 158) quasi identiques malgré un résultat avant impôt différent (21,71 et 22,29 MDH) ; IS 2025 de 3,74 MDH, soit 11,4 % du résultat fiscal de 32,87 MDH, sans vente exonérée déclarée : écart inexpliqué (RFA 2025 p. 27, 31). TVA due : 21,46 MDH fin 2022, 21,7 fin 2024, 22,96 fin 2025. Les RFA ne contiennent pas d'ETIC : engagements hors bilan, sûretés et cautions non publiés (crédit-bail : néant). Aucun litige ni contrôle fiscal cité ; les CAC ont circularisé les avocats sans résultat publié.
+
 ## Événements
 
 2011 : création par M. Younès El Himdy. 2013 : entrée du fonds PME Croissance. Décembre 2021 : conversion d'avances d'actionnaire (12,25 MDH) et d'obligations convertibles (13 MDH) en capital (RFA 2022 p. 30). 2022 : augmentation de capital de 12,25 MDH réservée au fondateur (RFA 2022 p. 14).
@@ -65,6 +69,8 @@ Audit : comptes 2022 à 2025 certifiés sans réserve ; créances et stocks sont
 2025 : certification ISO 9001, contrat Acer, premier Disty IT Pro Day (RFA 2025 p. 11). M. El Himdy monte à 297 347 actions, M. Chami réduit de 45 393 à 26 915 (p. 30). Pénalités sur marchés de 2,5 MDH (p. 28).
 
 21/05/2026 : l'AGO vote 19,5 MAD et nomme Mme Lamia Rida administratrice indépendante à la place de Mme Myriem Tazi, démissionnaire ; l'information n'est publiée que le 02/10/2026 (CP daté du 01/10/2026). 26/09/2026 : résultats du S1 2026, RN +28 %, dette nette 153,6 MDH.
+
+Vérification du 02/01/2027 : avis 122/22 du 20/10/2022 : taille minimale de bloc portée à 13 500 titres (12 400 à l'introduction) ; contrat de liquidité Attijari Intermédiation du 20/07/2022 au 19/07/2024 (250 titres, 90 000 MAD ; avis 089/22), renouvellement non documenté. IPO servie à 74,64 % de la demande, 1 364 souscripteurs (avis 094/22). Dates de détachement et de paiement : 28/07/2023 et 08/08/2023 (exercice 2022, avis 088/23) ; 09/07/2024 et 18/07/2024 (exercice 2023, avis 070/24) ; 09/07/2025 et 18/07/2025 (exercice 2024, avis 087/25). Dividende 2024 : le RFA 2024 (p. 18-19) propose 14 468 815 MAD (14,50 MAD) et un report de 20 628 118,72, alors que 16,5 MAD, soit 16 468 815 MAD, ont été votés (avis d'AGO du 05/06/2025 ; avis 087/25) : erreur du document, 16,5 MAD fait foi. Jetons de présence : 600 000 MAD fixés en 2023 et 2024, 400 000 en 2025 (comptabilisés : 500 000 en 2024, 400 000 en 2025), 600 000 pour 2026 (avis AGO 21/05/2026 p. 1). Perspectives annoncées par la direction : croissance de 2 à 5 % pour 2023 (RFA 2022 p. 16 ; réalisé +8,9 %), pour 2024 (RFA 2023 p. 20 ; réalisé +1,3 %) et pour 2025 (RFA 2024 p. 20 ; réalisé +16,3 %). Le CP du 01/10/2026 précise que la composition du conseil reste conforme aux règles légales.
 
 ## Risques
 
@@ -78,6 +84,8 @@ Audit : comptes 2022 à 2025 certifiés sans réserve ; créances et stocks sont
 8) Fournisseurs : dépendance aux agréments de quelques constructeurs, non chiffrée.
 9) Homme clé et parties liées : le fondateur est PDG ; sa société NSYGEM a facturé 0,82 MDH en 2022, 1,42 en 2023, 2,30 en 2024 et 1,92 en 2025, dont une part variable, et il loue un bureau à Disty (0,42 MDH par an) (RFA 2022 p. 30 ; RFA 2023 p. 34 ; RFA 2024 p. 33 ; RFA 2025 p. 36).
 10) Liquidité du titre : environ 0,28 MDH échangés par séance en 2026 (historique officiel des cours).
+
+Vérification du 02/01/2027 : 11) Conventions : seules conventions poursuivies (aucune nouvelle en 2022-2025) : bail de bureau du PDG (164 m2, 35 000 MAD par mois TTC, révision de 5 % tous les 3 ans prévue ; 0,42 MDH par an) et conseil NSYGEM (forfait 35 000 MAD HT par mois plus part variable : 0,82 MDH en 2022, 1,420 en 2023, 2,304 en 2024 avec 2,404 décaissés, 1,920 en 2025 avec 1,704 décaissés) ; PME Croissance avait aussi un compte courant de 15,25 MDH à 6 % et 13 MDH d'obligations convertibles à 4 %, convertis en capital le 28/12/2021. 12) Engagements hors bilan, sûretés et cautions : non publiés (pas d'ETIC dans les RFA 2022 à 2025). 13) Provision sur stocks relevée de 0,20 à 1,17 MDH en 2025 ; pénalités sur marchés de 2,49 MDH et créances irrécouvrables de 0,80 MDH en 2025 (avis AGO 2026 p. 4). 14) Postes sans explication en 2025 : achats de travaux, études et prestations de 3,05 à 11,94 MDH, locations de 6,73 à 1,17 MDH (RFA 2025 p. 28).
 
 ## Arguments pour
 
@@ -105,6 +113,8 @@ Audit : comptes 2022 à 2025 certifiés sans réserve ; créances et stocks sont
 8) Qualité de l'information : le CA communiqué ne correspond pas au CPC (638,3 contre 637,4 MDH en 2025 ; 335,0 contre 337,1 au S1 2026). La balance âgée 2023 reproduit exactement la répartition en pourcentage de 2022. Aucune balance âgée en 2025. Les comptes de régularisation actif montent de 53,7 à 91,2 MDH sans explication (RFA 2025 p. 24).
 9) Prestations de NSYGEM, société du PDG : 1,9 MDH en 2025, soit 7 % du RN.
 10) Petite capitalisation et faibles échanges. L'introduction a surtout servi aux vendeurs (64 % de l'opération).
+
+Vérification du 02/01/2027 : 11) Incohérences internes des documents : RFA 2024, dividende proposé 14,47 MDH contre 16,47 voté (p. 18-19) ; RFA 2023, résultat avant impôt de 27 713 KMAD (p. 18) contre 21 713 au CPC et RN de 18,7 (p. 3) contre 18,78 ; le CA 2025 du CP (638,3, total des produits d'exploitation) et celui du S1 2026 (335,0, ventes de marchandises seules) diffèrent du CPC (637,4 ; 337,1) ; pied de page « RFS au 30 juin 2024 » sur le RFS S1 2026 ; CP S1 2024 et S1 2025 avec date « xx septembre » non renseignée ; HDID affiche 150 000 MAD d'honoraires en 2023 alors qu'il a été nommé pour 2024-2026 ; l'avis d'AGO 2026 cite la reconduction du commissaire aux comptes sans résolution correspondante. 12) Impôt : 43,6 % du résultat avant impôt en 2022, IS 2023 et 2024 identiques (2,93 MDH), IS 2025 de 11,4 % du résultat fiscal (32,9 MDH) sans explication. 13) Balance âgée : créances échues de plus de 90 jours de 28,3 MDH fin 2022 et 33,8 fin 2023 ; dettes fournisseurs échues de plus de 90 jours passées à 4,35 MDH fin 2024. 14) Visibilité limitée : la direction a annoncé +2 à 5 % de croissance pour 2023, 2024 et 2025 ; le réalisé a été de +8,9 %, +1,3 % et +16,3 %. 15) Absence d'ETIC dans les RFA : hors bilan et litiges non documentés.
 
 ## Synthèse
 
@@ -153,6 +163,8 @@ Au cours du 23/12/2026, la capitalisation est de 337,4 MDH, soit 13,0 fois le RN
 
 42 PDF lus. Rapports financiers annuels 2022, 2023, 2024 et 2025 ; rapports semestriels S1 2022, S1 2023, S1 2024, S1 2025 et S1 2026 ; communiqués et publications de comptes du 29/06/2022 au 02/10/2026 ; 9 avis de la Bourse de Casablanca (069/22, 089/22, 094/22, 104/22, 122/22, 088/23, 070/24, 087/25, 058/26). Il n'y a pas de rapport annuel 2021 dans la base, car la société n'était pas cotée : les chiffres 2021 viennent des colonnes comparatives du RFA 2022 (p. 14, 17-19). Les pages renvoient à la pagination des PDF, dont chaque page contient souvent deux pages imprimées. Cours et nombre d'actions : cours officiels du 23/12/2026. Méthode : comptes sociaux ; dette nette = dettes de financement + trésorerie passif - trésorerie actif ; ROE sur fonds propres de clôture ; flux d'exploitation = capacité d'autofinancement - variation du besoin de financement global (calcul, la société ne publiant pas de tableau de flux) ; jours calculés sur les soldes de clôture, base 360 jours. Manquent : exercice 2020, engagements hors bilan, balance âgée 2025, répartition du CA par marque, note du prospectus d'introduction, communiqué post-AGO du 21/05/2026.
 
+41 PDF 2021-2026 relus en entier le 02/01/2027 (246 pages ; le 42e, RFS S1 2023 de 13 pages, était déjà vérifié).
+
 ## Sources
 
 - Ref 058/26 - DYT : Détachement du dividende (2026-06-08) : https://github.com/elouaragli/bourse-officielle/releases/download/bvc-avis-2026/av-2026-058_fr.pdf
@@ -197,3 +209,15 @@ Au cours du 23/12/2026, la capitalisation est de 337,4 MDH, soit 13,0 fois le RN
 - Disty Technologies - 2023 - Rapports 1er semestre (2023) : https://github.com/elouaragli/bourse-officielle/releases/download/ammc-ef-2023/DISTY_RFS_2023_0.pdf
 - Disty Technologies - 2022 - Rapports annuels (2022) : https://github.com/elouaragli/bourse-officielle/releases/download/ammc-ef-2022/Disty_RFA_2022.pdf
 - Disty Technologies - 2022 - Rapports 1er semestre (2022) : https://github.com/elouaragli/bourse-officielle/releases/download/ammc-ef-2022/Disty_RFS_juin_22.pdf
+
+## Vérification du 02/01/2027
+
+Statut : Vérifié. 41 PDF 2021-2026 relus en entier (246 pages), aucun resté « Lu, à vérifier ». Aucune correction de chiffre financier (fiches inchangées).
+
+Pages lues : RFA 2022 31/31, RFA 2023 35/35, RFA 2024 34/34, RFA 2025 37/37 (rapports des CAC en images, lus par OCR) ; RFS S1 2022 12/12, S1 2024 13/13, S1 2025 13/13, S1 2026 13/13 ; 33 communiqués, avis de Bourse et avis d'AGO de 1 à 7 pages lus en entier (CP_Disty_resultats_2022.pdf : scan lu par OCR et vérifié à l'image).
+
+Commissaires aux comptes : opinion sans réserve sur 2022, 2023, 2024 et 2025 (Forvis Mazars et HDID & Associés ; Mazars et Orsia pour 2022), points clés créances clients (40 à 45 % du bilan) et stocks, sans observation ni incertitude sur la continuité. Examens limités : S1 2022 sans réserve avec deux observations (augmentation de capital de 62 MMAD de l'introduction en bourse ; comptes du S1 2021 non audités, RFS juin 2022 p. 9) ; S1 2024, S1 2025 (Mazars seul) et S1 2026 sans réserve ni observation.
+
+Écarts de définition ou d'arrondi (pas de correction) : CA 2025 638,3 (CP) contre 637,4 (CPC) ; CA S1 2026 335,0 (CP) contre 337,1 (CPC) ; RN S1 2024 -14,3 % contre -14,4 % ; flottant 67,26 % (p. 30) contre 67,51 % (p. 3).
+
+Informations nouvelles : voir les compléments ajoutés aux sections Événements, Risques, Arguments pour, Synthèse (conventions, fiscal, créances et dettes échues, dividende 2024 du RFA, jetons 2026, perspectives, ETIC absent).

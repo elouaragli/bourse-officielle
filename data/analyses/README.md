@@ -22,6 +22,6 @@ Statuts : « Lu, à vérifier » (première lecture) puis « Vérifié » (tous 
 | [NKL](NKL.md) | ENNAKL AUTOMOBILES | Lu, à vérifier | 2026-12-24 | – | 134 |
 | [ARD](ARD.md) | ARADEI CAPITAL | Lu, à vérifier | 2026-12-24 | – | 163 |
 | [ATL](ATL.md) | ATLANTASANAD | Lu, à vérifier | 2026-12-24 | – | 158 |
-| [DYT](DYT.md) | DISTY TECHNOLOGIES | Lu, à vérifier | 2026-12-24 | – | 42 |
+| [DYT](DYT.md) | DISTY TECHNOLOGIES | Vérifié | 2026-12-24 | 2027-01-02 | 42 (41 relus en entier le 2027-01-02, 246 pages) |
 | [AFM](AFM.md) | AFMA | Vérifié | 2026-12-24 | 2027-01-02 | 109 |
 | [CSR](CSR.md) | COSUMAR | Vérifié | 2027-01-01 | 2027-01-02 | 80 |
