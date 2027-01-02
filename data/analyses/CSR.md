@@ -1,15 +1,17 @@
 # COSUMAR (CSR)
 
-Statut : Lu, à vérifier
+Statut : Vérifié
 
 Lu le 2027-01-01
+
+Vérifié le 2027-01-02
 
 Comptes consolidés IFRS. Montants en MDH. RN = part du groupe (RNPG). Faits et arguments chiffrés, sans recommandation. Première lecture : 80 PDF officiels (11 rapports financiers, 69 communiqués). Pages : pages PDF des fichiers (chaque page PDF d'un RFA est une double page imprimée).
 
 ## Activité
 
 Cosumar est le seul producteur de sucre du Maroc (RFA 2024 p. PDF 95) et un groupe agro-industriel intégré (RFA 2025 p. PDF 5, 7). Il compte 7 sucreries (betterave et canne) et 2 raffineries (Casablanca, et Sidi Bennour mise en service en septembre 2024, 500 000 t/an). Capacité 2,5 Mt de sucre blanc par an, stockage 950 kt (RFA 2025 p. PDF 5, 14, 20, 54). Modèle : achat de betteraves et de cannes à environ 80 000 agriculteurs sous contrat d'agrégation (RFA 2025 p. PDF 13), raffinage de sucre brut importé, vente sur le marché national (demande 1,23 Mt, part de marché Cosumar 88,9 % en 2025, RFA 2025 p. PDF 128) et export en admission temporaire hors compensation (851 kt en 2025, record ; RFA 2025 p. PDF 18, 22, 54). Marque ENMER. Le marché national est encadré par la caisse de compensation : subventions d'exploitation de 3 652,1 MDH en 2025 au social (RFA 2025 p. PDF 138).
-Filiales consolidées : Suta, Sunabel, Surac (et Sucrunion au social). Participation de 45 % dans Wilmaco (JV avec Wilmar, huiles et graisses végétales), non consolidée, dont la cession a été annoncée le 25/12/2026. Effectif permanent 1 149 en 2025 (1 380 en 2021). Capital 944 871 430 MAD = 94 487 143 actions de 10 MAD (RFA 2025 p. PDF 147). Actionnariat au 31/12/2025 (RFA 2025 p. PDF 15) : MAMDA/MCMA 19,97 %, CIMR 18,20 %, RCAR 10,45 %, Sucden 10 % (Sucden Maroc 8 % + Sucres et Denrées 2 %), Wafa Assurance 7,26 %, autres dont flottant environ 31 %. Président du CA : Hicham Belmrah ; DG : Imad Ghammad depuis le 23/09/2025 (cp_2025_11). Comptes consolidés IFRS, montants en MDH, RN = part du groupe (RNPG).
+Filiales consolidées : Suta, Sunabel, Surac (et Sucrunion au social). Participation de 45 % dans Wilmaco (JV avec Wilmar, huiles et graisses végétales), non consolidée, dont la cession a été annoncée le 25/12/2026. Effectif permanent 1 149 en 2025 (1 380 en 2021). Capital 944 871 430 MAD = 94 487 143 actions de 10 MAD (RFA 2025 p. PDF 147). Actionnariat au 31/12/2025 (RFA 2025 p. PDF 15) : MAMDA/MCMA 16,49 % en direct (19,97 % selon le graphique Groupe), CIMR 18,20 %, RCAR 10,45 %, Sucden 10 % (Sucden Maroc 8 % + Sucres et Denrées 2 %), Wafa Assurance 7,26 %, autres dont flottant environ 31 %. Président du CA : Hicham Belmrah ; DG : Imad Ghammad depuis le 23/09/2025 (cp_2025_11). Comptes consolidés IFRS, montants en MDH, RN = part du groupe (RNPG).
 
 ## Tendance sur 5 ans
 
@@ -55,6 +57,10 @@ Couverture du dividende : par le bénéfice, 0,75 fois en 2025 (RNPG 703,7 / 944
 - 2026 : inondations du Gharb et du Loukkos, perturbations portuaires au T1 (cp_2026_05). AGO du 22/06/2026 : dividende 9 + 1 MAD et programme de rachat d'actions de 120 MDH au plus (cp_2026_06, cp_2026_04). Dette nette en hausse au S1 2026.
 - PROJET CO2 : captage et liquéfaction du CO2 de la raffinerie de Casablanca (CO2 liquide alimentaire, 20 000 t/an), plus de 500 MDH, mise en service prévue au T1 2027 (RFS S1 2026 p. 5, 7 ; RFA 2025 p. PDF 18).
 - 25/12/2026 : accord de cession à Wilmar Africa Resources Pte (WARPL) de la participation de 45 % dans Wilmaco pour environ 107 MDH, sous conditions suspensives (autorisation du Conseil de la concurrence), dernière étape du désengagement réciproque avec Wilmar (cp_2026_68). Valeur comptable 68,985 MDH (RFA 2025 p. PDF 142 ; cp_2026_07 p. 2). Plus-value indicative d'environ 38 MDH avant impôt au social, soit 0,40 MAD par action et environ 5 % du RNPG 2025 : calcul non publié ; effet consolidé n.d.
+- Compléments (relecture intégrale du 02/01/2027, 80 PDF) : changement de cabinet d'audit en 2023 : Ernst & Young (signataire des rapports du 22/04/2022 et du 17/04/2023) remplacé par Fidaroc Grant Thornton, aux côtés de Deloitte Audit (RFS S1 2023 p. 11 et 19 ; RFA 2023 p. PDF 113-116). Commissaires aux comptes : opinion sans réserve sur tous les comptes 2021-2025, question clé au social sur les titres de participation (2 053 MMAD en 2021, 2 052 en 2022, 1 604 de 2023 à 2025), aucune au consolidé ; une observation au seul S1 2025 (contrôle fiscal 2021-2024).
+- Effectif permanent : 1 380 (2021), 1 326 (2022), 1 248 (2023), 1 128 (2024), 1 149 (2025). Export : 587 kt (2023, RFA 2023 ; 593 kt selon le RFA 2025 et le CP T4 2024), 653 kt (2024), 851 kt (2025 ; 853 kt selon le RFS S1 2026 p. 4).
+- Subventions d'exploitation sociales : 2 580,4 (2022), 3 303,3 (2023), 3 704,1 (2024) puis 3 652,1 MDH (2025).
+- Perspectives (RFS S1 2026, CP T3 2026) : rebond des cours mondiaux depuis début août, raffinage supérieur à 7 000 t/jour, plus de 60 000 ha de cultures sucrières en 2026/27, CO2 liquide au T1 2027 (le RFA 2025 p. PDF 18 disait « fin 2026 »).
 
 ## Risques
 
@@ -68,6 +74,14 @@ Couverture du dividende : par le bénéfice, 0,75 fois en 2025 (RNPG 703,7 / 944
 - Engagements hors bilan : avals et cautions de 977,1 MDH, bénéficiaires non précisés (RFA 2025 p. PDF 144).
 - Gouvernance : trois nominations de DG entre octobre 2021 et septembre 2025 ; actionnariat recomposé depuis la sortie de Wilmar.
 - Dépendance au sucre brut importé et aux cours internationaux (RFA 2024 p. PDF 7, 11) ; risque cyber : 3 incidents détectés en 2025 sans impact, ISO 27001 obtenue (RFA 2025 p. PDF 99).
+- Compléments (relecture intégrale du 02/01/2027, 80 PDF) :
+- Rappels d'impôts (hors IS) au social : 169,9 MDH en 2025 contre 79,4 en 2024 (environ 2,1 fois, calcul), pénalités 9,3 contre 4,6 (RFA 2025 p. PDF 145) ; montant total du contrôle, impôts et exercices visés n.d. Le paragraphe d'attention des CAC au S1 2025 vise le contrôle fiscal en cours de COSUMAR SA (IS, IR, TVA 2021-2024) sans mentionner les filiales (RFS S1 2025 p. 11 et 19).
+- Actionnariat : MAMDA 6,64 % + MCMA 9,85 % = 16,49 % en détention directe (RFA 2025 p. PDF 147) contre 19,97 % au graphique « Groupe MAMDA/MCMA » (p. PDF 15) ; écart non détaillé, à lire avec prudence.
+- Dette nette publiée par la société différente de la dette recalculée sur le bilan : 1 062 (CP T2 2024) contre 185,0 (RFS S1 2024 p. 14) au 30/06/2024 ; 1 608 contre 857,4 au 30/06/2025 (dont 118,3 de dérivés) ; définition non donnée.
+- Hors bilan social (engagements donnés) : 906,8 MDH (2021), 339,3 (2022), 473,1 (2023), 1 140,0 (2024), 1 067,8 (2025) ; engagements reçus 98,2 (2025) ; aucune sûreté réelle ; hors bilan consolidé non publié (notes IFRS 1-2 seulement).
+- Conventions réglementées : 16 (2021), 17 (2022), 19 (2023), 8 nouvelles et 10 poursuivies (2025) ; Sucden, Wilmaco (avance de trésorerie : solde débiteur 69 000 KMAD fin 2025 à taux directeur + 3,75 %, intérêts de 4 130,5 KMAD non encaissés), filiales (0,425 % du CA + 40 MAD/t), CDG Capital, Wafa Assurance, MCMA, CIMR (RFA 2021 p. 88-92, 2022 p. 95-98, 2023 p. 116-120, 2024 p. 131-135, 2025 p. PDF 157-160) ; Wilmar, partie liée jusqu'en 2023, détenait 27,41 % du capital au 31/12/2022.
+- Aucune dépréciation des titres à fin 2025 : la situation nette de Suta (568,6) reste inférieure à la valeur comptable (849,3) (RFA 2025 p. PDF 142).
+- Calendrier du projet CO2 : « fin 2026 » (RFA 2025 p. PDF 18) puis « T1 2027 » (CP 2026, RFS S1 2026).
 
 ## Arguments pour
 
@@ -95,12 +109,13 @@ Couverture du dividende : par le bénéfice, 0,75 fois en 2025 (RNPG 703,7 / 944
 - Valorisation : PER de 23,6 au 31/12/2026 sur un RNPG 2025 en baisse (onglet Classement) ; production locale exposée au climat (191 kt en 2024 contre 526 kt en 2020).
 - Titres de filiales : situation nette de Suta et Surac inférieure à la valeur comptable fin 2024 (849,3 et 401,0) ; Suta en perte (-54,1 MDH en 2024).
 - Engagements donnés de 1 067,8 MDH (avals et cautions de 977,1, plus du double de 2023) (RFA 2025 p. PDF 144).
+- Compléments (relecture intégrale du 02/01/2027) : rappels d'impôts de 169,9 MDH en 2025 contre 79,4 en 2024 ; écart d'actionnariat MAMDA/MCMA (16,49 % en direct contre 19,97 % au graphique Groupe) ; dette nette publiée par la société non rapprochable de la dette recalculée sur bilan (1 062 contre 185,0 au 30/06/2024 ; 1 608 contre 857,4 au 30/06/2025 ; 2 333 contre 1 465,7 au 30/06/2026) ; observation des CAC sur le contrôle fiscal 2021-2024 au S1 2025 ; engagements hors bilan donnés de 1 140,0 MDH (2024) et 1 067,8 (2025) contre 339,3 en 2022 ; nombreuses conventions réglementées (Sucden, Wilmaco, filiales, CDG Capital, Wafa Assurance, MCMA, CIMR) ; effectif passé de 1 380 (2021) à 1 149 (2025) ; subventions d'exploitation sociales de 2 580,4 (2022), 3 303,3 (2023) et 3 704,1 MDH (2024) ; perspectives S1 2026 conditionnées au rebond des cours (depuis août) et à la normalisation portuaire.
 
 ## Synthèse complète
 
 SYNTHÈSE (première lecture du 01/01/2027, 80 PDF ; faits et arguments chiffrés, aucune recommandation d'ordre).
 
-1. Ce que fait la société. Cosumar est le seul sucrier du Maroc : sept sucreries de betterave et de canne, deux raffineries (Casablanca et, depuis septembre 2024, Sidi Bennour), 2,5 Mt de capacité, environ 80 000 agriculteurs partenaires, 88,9 % du marché national (1,23 Mt) et un export en croissance (851 kt en 2025). Le prix du sucre local est encadré par l'État et financé par la caisse de compensation : 3 652,1 MDH de subventions d'exploitation en 2025, soit 37 % du CA social. L'actionnariat est institutionnel (MAMDA/MCMA 19,97 %, CIMR 18,20 %, RCAR 10,45 %, Sucden 10 %, Wafa Assurance 7,26 %).
+1. Ce que fait la société. Cosumar est le seul sucrier du Maroc : sept sucreries de betterave et de canne, deux raffineries (Casablanca et, depuis septembre 2024, Sidi Bennour), 2,5 Mt de capacité, environ 80 000 agriculteurs partenaires, 88,9 % du marché national (1,23 Mt) et un export en croissance (851 kt en 2025). Le prix du sucre local est encadré par l'État et financé par la caisse de compensation : 3 652,1 MDH de subventions d'exploitation en 2025, soit 37 % du CA social. L'actionnariat est institutionnel (MAMDA/MCMA 16,49 % en direct (19,97 % selon le graphique Groupe), CIMR 18,20 %, RCAR 10,45 %, Sucden 10 %, Wafa Assurance 7,26 %).
 
 2. Cinq ans de résultats (RNPG, MDH). 763,0 (2021), 825,9 (2022), 1 009,2 (2023), 850,4 (2024), 703,7 (2025). Le pic de 2023 inclut la plus-value de cession de Durrah (non courant +211,9) ; la baisse de 2025 (-17,2 %) vient d'un redressement fiscal de 152,4 MDH en charges non courantes. Le CA progresse de 15,1 % sur la période (9 112,5 à 10 487,1) mais le résultat d'exploitation courant recule de 7,8 % (1 408,1 à 1 297,8) et l'EBE passe de 1 847,4 à 1 668,0. Le BPA calculé tombe de 10,68 (2023) à 7,45 MAD (2025). Au S1 2026, le CA baisse de 10,0 % et le RNPG de 14,1 % (baisse des cours mondiaux, inondations, perturbations portuaires).
 
@@ -117,6 +132,8 @@ SYNTHÈSE (première lecture du 01/01/2027, 80 PDF ; faits et arguments chiffré
 ## Documents utilisés
 
 Documents utilisés : 80 PDF officiels (11 rapports financiers et 69 communiqués, AMMC / Bourse de Casablanca, copies dans les releases GitHub ; lien complet = https://github.com/elouaragli/bourse-officielle/releases/download/ + le chemin indiqué après chaque fichier). Lecture complète page par page sauf limites ci-dessous.
+
+80 PDF 2021-2026 relus en entier le 02/01/2027 (849 pages ; décompte exact : RFA 610, semestriels 132, communiqués 107) ; PDF antérieurs à 2021 non revérifiés.
 
 LIMITES DE LECTURE : cp_2025_10 (résultats financiers S1 2025) et cp_2025_17 (RFA 2024, communiqué financier) lus seulement par extraction de texte filtrée sur les lignes clés, non ligne à ligne ; les notes IFRS consolidées des RFA (2021 à 2025) se limitent aux notes 1-2 (méthodes et périmètre) : dette, impôts différés, litiges, parties liées et engagements hors bilan consolidés non lus car absents ; pages image (CAC, communiqués scannés) lues par OCR.
 
