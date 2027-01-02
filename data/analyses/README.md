@@ -7,7 +7,7 @@ Statuts : « Lu, à vérifier » (première lecture) puis « Vérifié » (tous 
 | Ticker | Société | Statut | Lu le | Vérifié le | PDF lus |
 |---|---|---|---|---|---|
 | [RIS](RIS.md) | RISMA | Vérifié | 2026-12-21 | 2026-12-25 | 80 |
-| [SMI](SMI.md) | SOCIETE METALLURGIQUE D'IMITER | Lu, à vérifier | 2026-12-21 | – | 61 |
+| [SMI](SMI.md) | SOCIETE METALLURGIQUE D'IMITER | Vérifié | 2026-12-21 | 2027-01-02 | 61 |
 | [LHM](LHM.md) | HOLCIM MAROC S.A (ex-LafargeHolcim Maroc) | Vérifié | 2026-12-21 | 2026-12-25 | 69 |
 | [CIH](CIH.md) | CREDIT IMMOBILIER ET HOTELIER (CIH Bank) | Lu, à vérifier | 2026-12-21 | – | 114 |
 | [AFI](AFI.md) | AFRIC INDUSTRIES S.A. | Vérifié | 2026-12-21 | 2027-01-02 | 62 |
