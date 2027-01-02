@@ -10,7 +10,7 @@ Statuts : « Lu, à vérifier » (première lecture) puis « Vérifié » (tous 
 | [SMI](SMI.md) | SOCIETE METALLURGIQUE D'IMITER | Lu, à vérifier | 2026-12-21 | – | 61 |
 | [LHM](LHM.md) | HOLCIM MAROC S.A (ex-LafargeHolcim Maroc) | Vérifié | 2026-12-21 | 2026-12-25 | 69 |
 | [CIH](CIH.md) | CREDIT IMMOBILIER ET HOTELIER (CIH Bank) | Lu, à vérifier | 2026-12-21 | – | 114 |
-| [AFI](AFI.md) | AFRIC INDUSTRIES S.A. | Lu, à vérifier | 2026-12-21 | – | 62 |
+| [AFI](AFI.md) | AFRIC INDUSTRIES S.A. | Vérifié | 2026-12-21 | 2027-01-02 | 62 |
 | [IAM](IAM.md) | ITISSALAT AL-MAGHRIB (Maroc Telecom) | Vérifié | 2026-12-22 | 2027-01-01 | 157 (3 relus en entier : 2 le 2026-12-27, DEU 2024 le 2026-12-30) |
 | [VCN](VCN.md) | VICENNE | Vérifié | 2026-12-22 | 2026-12-25 | 20 |
 | [MUT](MUT.md) | MUTANDIS SCA | Vérifié | 2026-12-22 | 2026-12-25 | 120 |
@@ -23,5 +23,5 @@ Statuts : « Lu, à vérifier » (première lecture) puis « Vérifié » (tous 
 | [ARD](ARD.md) | ARADEI CAPITAL | Lu, à vérifier | 2026-12-24 | – | 163 |
 | [ATL](ATL.md) | ATLANTASANAD | Lu, à vérifier | 2026-12-24 | – | 158 |
 | [DYT](DYT.md) | DISTY TECHNOLOGIES | Lu, à vérifier | 2026-12-24 | – | 42 |
-| [AFM](AFM.md) | AFMA | Lu, à vérifier | 2026-12-24 | – | 109 |
+| [AFM](AFM.md) | AFMA | Vérifié | 2026-12-24 | 2027-01-02 | 109 |
 | [CSR](CSR.md) | COSUMAR | Lu, à vérifier | 2027-01-01 | – | 80 |
