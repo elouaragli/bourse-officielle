@@ -9,7 +9,7 @@ Statuts : « Lu, à vérifier » (première lecture) puis « Vérifié » (tous 
 | [RIS](RIS.md) | RISMA | Vérifié | 2026-12-21 | 2026-12-25 | 80 |
 | [SMI](SMI.md) | SOCIETE METALLURGIQUE D'IMITER | Vérifié | 2026-12-21 | 2027-01-02 | 61 |
 | [LHM](LHM.md) | HOLCIM MAROC S.A (ex-LafargeHolcim Maroc) | Vérifié | 2026-12-21 | 2026-12-25 | 69 |
-| [CIH](CIH.md) | CREDIT IMMOBILIER ET HOTELIER (CIH Bank) | Lu, à vérifier | 2026-12-21 | – | 114 |
+| [CIH](CIH.md) | CREDIT IMMOBILIER ET HOTELIER (CIH Bank) | Vérifié | 2026-12-21 | 2027-01-02 | 114 |
 | [AFI](AFI.md) | AFRIC INDUSTRIES S.A. | Vérifié | 2026-12-21 | 2027-01-02 | 62 |
 | [IAM](IAM.md) | ITISSALAT AL-MAGHRIB (Maroc Telecom) | Vérifié | 2026-12-22 | 2027-01-01 | 157 (3 relus en entier : 2 le 2026-12-27, DEU 2024 le 2026-12-30) |
 | [VCN](VCN.md) | VICENNE | Vérifié | 2026-12-22 | 2026-12-25 | 20 |
